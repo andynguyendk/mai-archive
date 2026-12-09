@@ -1,0 +1,456 @@
+{
+ "aspect": [
+  1728.0,
+  985.0
+ ],
+ "background": "/assets/bg.webp",
+ "source": {
+  "figmaFrame": "69:64",
+  "fileKey": "9EoRi21SUqrCLZGhBVny7s",
+  "frameName": "HOME-TRANG1",
+  "version": "2430483764380150525",
+  "lastModified": "2026-12-08T05:18:29Z"
+ },
+ "objects": [
+  {
+   "id": "lucrezia-cua",
+   "x": 83.652,
+   "y": 40.2541,
+   "w": 16.8333,
+   "h": 29.5309,
+   "rot": 0,
+   "opacity": 1,
+   "z": 1,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Cửa",
+    "en": "Door"
+   },
+   "hover": "/assets/obj/lucrezia-cua.hover.webp"
+  },
+  {
+   "id": "mai-non-la",
+   "x": 80.0926,
+   "y": 66.0914,
+   "w": 19.5602,
+   "h": 34.1117,
+   "rot": 0,
+   "opacity": 1,
+   "z": 2,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Nón lá",
+    "en": "Conical hat"
+   },
+   "hover": "/assets/obj/mai-non-la.hover.webp"
+  },
+  {
+   "id": "lucrezia-luoi-danh-ca",
+   "x": 0.0,
+   "y": 6.7005,
+   "w": 22.2801,
+   "h": 59.2893,
+   "rot": 0,
+   "opacity": 1,
+   "z": 3,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Lưới đánh cá",
+    "en": "Fishing net"
+   },
+   "hover": "/assets/obj/lucrezia-luoi-danh-ca.hover.webp"
+  },
+  {
+   "id": "lucrezia-giay-to",
+   "x": 60.706,
+   "y": 71.269,
+   "w": 19.2477,
+   "h": 30.415,
+   "rot": 0,
+   "opacity": 1,
+   "z": 4,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Túi nhựa đựng giấy tờ",
+    "en": "Plastic folder holding identity documents"
+   },
+   "hover": "/assets/obj/lucrezia-giay-to.hover.webp"
+  },
+  {
+   "id": "lucrezia-vong",
+   "x": 45.3125,
+   "y": 16.2437,
+   "w": 21.5264,
+   "h": 18.0781,
+   "rot": 0,
+   "opacity": 1,
+   "z": 5,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Võng",
+    "en": "Hammock"
+   },
+   "hover": "/assets/obj/lucrezia-vong.hover.webp"
+  },
+  {
+   "id": "lucrezia-tien-dong-duong",
+   "x": 1.4084,
+   "y": 80.1456,
+   "w": 17.1819,
+   "h": 16.8059,
+   "rot": 0,
+   "opacity": 1,
+   "z": 6,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Tiền Đông Dương",
+    "en": "Currency from French Indochina"
+   },
+   "hover": "/assets/obj/lucrezia-tien-dong-duong.hover.webp"
+  },
+  {
+   "id": "lucrezia-lu-nuoc",
+   "x": 75.9259,
+   "y": 49.2386,
+   "w": 11.4583,
+   "h": 16.8528,
+   "rot": 0,
+   "opacity": 1,
+   "z": 7,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Lu nước",
+    "en": "Big jar"
+   },
+   "hover": "/assets/obj/lucrezia-lu-nuoc.hover.webp"
+  },
+  {
+   "id": "mai-vuon-mini",
+   "x": 63.0787,
+   "y": 5.7868,
+   "w": 17.5347,
+   "h": 20.9137,
+   "rot": 0,
+   "opacity": 1,
+   "z": 8,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Vườn mini",
+    "en": "Mini garden"
+   },
+   "hover": "/assets/obj/mai-vuon-mini.hover.webp"
+  },
+  {
+   "id": "mai-mo-neo",
+   "x": 79.0509,
+   "y": 21.5228,
+   "w": 4.6296,
+   "h": 16.3452,
+   "rot": 0,
+   "opacity": 1,
+   "z": 9,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Mỏ neo",
+    "en": "The anchor"
+   },
+   "hover": "/assets/obj/mai-mo-neo.hover.webp"
+  },
+  {
+   "id": "mai-cay-mahat",
+   "x": 17.5926,
+   "y": -0.9137,
+   "w": 30.2662,
+   "h": 47.8173,
+   "rot": 0,
+   "opacity": 1,
+   "z": 10,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Cây Ma Hát",
+    "en": "The Ma Hát tree"
+   },
+   "hover": "/assets/obj/mai-cay-mahat.hover.webp"
+  },
+  {
+   "id": "mai-muoi",
+   "x": 26.9676,
+   "y": 37.665,
+   "w": 12.9756,
+   "h": 18.5308,
+   "rot": 0,
+   "opacity": 1,
+   "z": 11,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Muối",
+    "en": "Salt"
+   },
+   "hover": "/assets/obj/mai-muoi.hover.webp"
+  },
+  {
+   "id": "lucrezia-bep-ca-rang",
+   "x": 38.0787,
+   "y": 78.4772,
+   "w": 10.8944,
+   "h": 21.8154,
+   "rot": 0,
+   "opacity": 1,
+   "z": 12,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Nồi đất",
+    "en": "Clay cooking pot"
+   },
+   "hover": "/assets/obj/lucrezia-bep-ca-rang.hover.webp"
+  },
+  {
+   "id": "mai-dinh-bua",
+   "x": 18.9815,
+   "y": 55.3299,
+   "w": 13.2433,
+   "h": 23.1674,
+   "rot": 0,
+   "opacity": 1,
+   "z": 13,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Đinh búa",
+    "en": "Nails and hammer"
+   },
+   "hover": "/assets/obj/mai-dinh-bua.hover.webp"
+  },
+  {
+   "id": "mai-loi-ru",
+   "x": 48.9005,
+   "y": 21.5228,
+   "w": 13.1085,
+   "h": 10.2916,
+   "rot": 0,
+   "opacity": 1,
+   "z": 14,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Lời ru",
+    "en": "Lullaby"
+   },
+   "hover": "/assets/obj/mai-loi-ru.hover.webp"
+  },
+  {
+   "id": "lucrezia-ca",
+   "x": 15.9144,
+   "y": 42.2335,
+   "w": 12.7315,
+   "h": 14.0102,
+   "rot": 0,
+   "opacity": 1,
+   "z": 15,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Cá",
+    "en": "Fish"
+   },
+   "hover": "/assets/obj/lucrezia-ca.hover.webp"
+  },
+  {
+   "id": "mai-ca-go",
+   "x": 32.2917,
+   "y": 42.5381,
+   "w": 26.7252,
+   "h": 25.0451,
+   "rot": 0,
+   "opacity": 1,
+   "z": 16,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Cá gỗ",
+    "en": "Wooden fish lure"
+   },
+   "hover": "/assets/obj/mai-ca-go.hover.webp"
+  },
+  {
+   "id": "mai-khan-chang",
+   "x": 36.169,
+   "y": 0.7107,
+   "w": 11.6722,
+   "h": 20.971,
+   "rot": 0,
+   "opacity": 1,
+   "z": 17,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Khăn chàng",
+    "en": "The khăn chàng scarf"
+   },
+   "hover": "/assets/obj/mai-khan-chang.hover.webp"
+  },
+  {
+   "id": "mai-nap-xoong",
+   "x": 48.7269,
+   "y": 67.6142,
+   "w": 14.6991,
+   "h": 31.269,
+   "rot": 0,
+   "opacity": 1,
+   "z": 18,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Nắp xoong",
+    "en": "Pot lid"
+   },
+   "hover": "/assets/obj/mai-nap-xoong.hover.webp"
+  },
+  {
+   "id": "mai-ruot-ngua",
+   "x": 65.2199,
+   "y": 50.6599,
+   "w": 17.7009,
+   "h": 32.5757,
+   "rot": 0,
+   "opacity": 1,
+   "z": 19,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Ruột ngựa",
+    "en": "The horse-gut sash"
+   },
+   "hover": "/assets/obj/mai-ruot-ngua.hover.webp"
+  },
+  {
+   "id": "lucrezia-nuoc",
+   "x": 3.0671,
+   "y": 5.7868,
+   "w": 6.9444,
+   "h": 13.5025,
+   "rot": 0,
+   "opacity": 1,
+   "z": 20,
+   "crop": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scaleMode": "RECOVERED",
+   "title": {
+    "vi": "Nước",
+    "en": "Water"
+   },
+   "hover": "/assets/obj/lucrezia-nuoc.hover.webp"
+  }
+ ]
+}

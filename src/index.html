@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GIỮA DÒNG — AFLOAT</title>
+<meta name="description" content="Kho lưu trữ sống của người Việt tại Campuchia · A living archive of Vietnamese communities in Cambodia">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellota+Text:ital,wght@0,300;0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,600;1,7..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GIỮA DÒNG — AFLOAT">
+<meta property="og:description" content="Kho lưu trữ sống của người Việt tại Campuchia">
+<meta property="og:image" content="/assets/bg.webp">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<main class="scene-wrap">
+  <!-- Controls live on the painting rather than in a bar above it. A header would push
+       the artwork down and leave a strip of empty paper; floating them over the canvas
+       keeps the painting full-bleed, and the same row of objects has somewhere to sit. -->
+  <div id="stage" role="group" aria-label="Bức tranh tổng · The scene">
+    <img class="bg" src="/assets/bg.webp" alt="" decoding="async" fetchpriority="high" draggable="false">
+
+    <div class="chrome" role="group" aria-label="Điều hướng · Navigation">
+      <button class="lang" id="lang" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
+      <button class="menu-btn" id="menu-btn" type="button" aria-haspopup="true" aria-expanded="false"
+              aria-controls="menu" aria-label="Mở menu · Open menu" title="Menu">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h12M2 8h12M2 11.5h12"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Main" hidden>
+        <a class="nav-item" id="nav-home" href="/">Home</a>
+        <a class="nav-item" id="nav-about" href="/about/">About</a>
+      </nav>
+    </div>
+  </div>
+</main>
+<p class="hint" id="hint">Rê để xem · Bấm để đọc</p>
+
+<!-- Portrait phones leave a tall empty band under the painting, because the composition
+     is fixed 16:10 and fits the width. Rather than let that space sit blank, it carries a
+     note asking the visitor to turn the phone, which is how the gallery is meant to be
+     seen. Hidden everywhere else by CSS. -->
+<p class="rotate-note" id="rotate-note" aria-live="polite"></p>
+
+<!-- Quiet build stamp, bottom right, over the painting. Small enough to stay out of the
+     way of the artwork, present enough that a version can be identified from a screen. -->
+<p class="build-stamp" id="build-stamp">v1.0.10</p>
+
+<!-- The object under the pointer is named here. Without it a visitor has to guess which
+     of several overlapping plates they are about to open, which is the other half of the
+     overlap problem: the picking is right, but nothing says so. -->
+<p class="pickname" id="pickname" aria-live="polite"></p>
+
+<dialog id="reader" aria-labelledby="r-title">
+  <div class="dlg-head">
+    <div class="dlg-titles">
+      <span class="id" id="r-id"></span>
+      <h2 id="r-title"></h2>
+      <span class="by" id="r-by" hidden></span>
+    </div>
+    <button class="lang" id="r-lang" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
+    <button class="close" id="r-close" type="button" aria-label="Đóng · Close">×</button>
+  </div>
+  <div class="dlg-body">
+    <p class="tl-note" id="r-note" hidden></p>
+    <div id="r-body"></div>
+  </div>
+</dialog>
+
+<audio id="amb" loop preload="none">
+  <source src="/assets/audio/paddle.opus" type="audio/ogg; codecs=opus">
+  <source src="/assets/audio/paddle.mp3" type="audio/mpeg">
+</audio>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# build output — `npm run build` regenerates it
+dist/
+
+# dependencies and the image-processing venv
+node_modules/
+.venv-img/
+
+# local safety copies taken before a re-layout. Kept on disk, not in history.
+.bak_layout_*/
+.bak_pre_v104/
+
+# scratch screenshots used while checking a layout
+shots/
+
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp

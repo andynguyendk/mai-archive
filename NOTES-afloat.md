@@ -1,0 +1,100 @@
+# AFLOAT handoff — what is built and how it is built
+
+Updated 2026-12-04, after the Figma file became reachable. This supersedes the
+earlier note that said coordinates were blocked.
+
+## The composition comes from Figma, not from guesswork
+
+Frame `HOME-TRANG1` (`69:64`) in file `9EoRi21SUqrCLZGhBVny7s`, 1728x985. Every
+object's position, size, rotation, crop and opacity is read from that frame:
+
+```
+.venv-img/bin/python scripts/from_figma.py      # rewrite scene.json + assets
+npm run build
+```
+
+The script needs a token in `~/.hermes/.env` as `FIGMA=figd_...`. It caches the
+document payload in `drive_assets/figma/tree-d3.json` for an hour, because Figma
+throttles repeat reads hard (429 after a handful of calls). `--fresh` forces a refetch.
+
+Four things in the file are easy to get wrong, and each cost a debugging pass:
+
+- **The bounding box is not the size.** `absoluteBoundingBox` is the box around the
+  *rotated* shape. The script inverts it; without that, every tilted object drifts.
+- **Each fill has its own `imageTransform`.** It crops and scales the plate inside the
+  rectangle. Ignore it and every plate stretches edge to edge, which is what made the
+  net 30% short and the door oversized.
+- **`scaleMode` matters.** `STRETCH` fills the rect, `FILL` cover-crops and keeps the
+  plate's aspect. The door is `FILL`; the rest are `STRETCH`.
+- **Backgrounds are a stack.** Paper, then the painting at 50% opacity with a multiply
+  blend. Compositing it opaquely made the whole page a shade too dark.
+
+## A re-layout is not the same as a resize
+
+After the 2026-12-08 edit fifteen objects moved, and Figma changed some *boxes* while
+keeping the *art* the same size on canvas: it re-crops the fill as the box changes, so
+`Cá`'s box went from 324x213 to 220x138 while its painted body stayed 324 px wide. The
+art is what the reader sees, so treat a box change with a matching `imageTransform`
+change as a move, not a resize.
+
+The recovery was rebuilt around that. It now takes each object's painted pixels from
+"recovered value below white AND the frame departs from the bare background", instead of
+trusting the delivered sheet or the fill transform. Both halves are needed: without the
+second test the plate absorbs the background model's error as paint, and a whole-frame
+check cannot catch it, because wherever the plate is blank it writes multiply's identity
+and the composite still matches. Nails, lullaby and the scarf came out blank exactly that
+way. With the new rule the composite lands within 2.29/255 of the render, and the built
+page within 4.2/255. The plates must then go through `bake_rest_tint.py`, which reads the
+untinted originals in `assets/obj/src/` — deleting that folder before a re-run is what
+applies the new geometry to the tint.
+
+`Lời ru`, `Khăn chàng` and `Muối` have no alpha in their saved plates; the recovery
+rebuilds them from scratch, so never use `assets/obj/*.webp` as a shape source.
+
+`lucrezia-nuoc` is the exception. Its layer in the file no longer holds the water
+painting: it holds a 120x133 dashed placeholder rectangle, moved to the top-left corner.
+Its art and its old box are kept, and the plate is refit into the box by width. The file
+is currently wrong for that object, so ask before trusting anything about it.
+
+## The plates are used exactly as delivered
+
+`assets/obj/<id>.webp` are the delivered plates with their own alpha and their fill
+crop baked in. No trimming, no paper removal: Figma blends them `MULTIPLY`, so the
+white paper falls away into the painting on its own. That is also why there is no
+halo to chase, and why `mix-blend-mode: multiply` at rest plus `normal` on hover is
+the "colour restore" the handoff asks for, with no filter invented on top.
+
+`scripts/cutouts.py` (the old alpha pipeline) is now unused. It remains only as a
+record of an approach that turned out to be wrong.
+
+## Fidelity
+
+`scripts/verify_scene.py` composites the scene at Figma's resolution and diffs it
+against a render of the same frame. On the live site the mean absolute error against
+Figma is about 13/255 with 14% of pixels off by more than 25, which is resampling and
+antialiasing, not layout. Fifteen of seventeen measurable objects agree on width and
+height within 5%.
+
+## About page
+
+`content/about.{vi,en}.md` follow frame `ABOUT-TRANG3`: TEAM (Mai, Lu) in the left
+column, the essay in two paragraphs in the right, both under small uppercase kickers.
+The third paragraph of Lu's introduction is not in the design and is not published.
+
+## Still open
+
+- `20. Lời ru` has no text document in the delivery. The item is on the canvas and
+  opens a short notice saying the text is being written, rather than invented copy.
+  Its title and plate come from `TITLES` and the plate map in `scripts/from_figma.py`.
+- The `STORIES-TRANG2` frame (1280x5500) exists in the file but nothing reads it yet.
+- Translations want a native read, especially the dialect-heavy English passages.
+- Site is still `noindex`, and there is no `404.html`.
+
+## Deploy
+
+```
+CLOUDFLARE_API_TOKEN="$CLOUDFLARE_PAGES_TOKEN" npx wrangler pages deploy dist \
+  --project-name mai-archive --branch main --commit-dirty=true
+```
+
+Live at `https://mai.cuteforge.win/`. Latest deployment `7099daa3`.

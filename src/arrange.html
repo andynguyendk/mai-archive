@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrange — GIỮA DÒNG</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .scene-wrap { overflow: visible; }
+  #stage { max-height: none; }
+  .obj.edit { touch-action: none; }
+  .obj.edit.sel { outline: 1px dashed var(--ink); outline-offset: 8px; }
+  .obj.edit.sel::after {
+    content: ""; position: absolute; left: 50%; top: 50%;
+    width: 6px; height: 6px; margin: -3px 0 0 -3px;
+    background: var(--ink); border-radius: 50%;
+  }
+  .panel {
+    position: fixed; left: 12px; bottom: 12px; z-index: 60;
+    width: min(340px, calc(100vw - 24px));
+    background: var(--paper-2); border: 1px solid var(--line);
+    padding: 14px 16px; box-shadow: 0 12px 30px rgba(20,14,8,.25);
+    font-size: .82rem;
+  }
+  .panel[hidden] { display: none; }
+  .panel h3 { margin: 0 0 10px; font: 500 1rem/1.2 var(--f-read); }
+  .panel .row { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+  .panel label { flex: 0 0 64px; color: #6b5f50; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; }
+  .panel input[type=range] { flex: 1; accent-color: var(--ink); }
+  .panel .val { width: 46px; text-align: right; font-variant-numeric: tabular-nums; color: #6b5f50; }
+  .panel .btns { display: flex; gap: 6px; margin-top: 10px; }
+  .panel button {
+    flex: 1; border: 1px solid var(--ink); background: transparent; color: inherit;
+    padding: 7px 6px; font: 600 .72rem var(--f-ui); letter-spacing: .06em; cursor: pointer; border-radius: 2px;
+  }
+  .panel button:hover { background: var(--ink); color: var(--paper-2); }
+  .save { border: 1px solid var(--ink); background: var(--ink); color: var(--paper-2); padding: 8px 14px; font: 600 .72rem var(--f-ui); letter-spacing: .1em; cursor: pointer; border-radius: 2px; }
+  .save:disabled { opacity: .5; cursor: default; }
+  .status { font-size: .74rem; color: #6b5f50; margin-left: 10px; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <h1>Arrange</h1>
+  <span class="sub">Kéo để di chuyển · phím mũi tên để chỉnh · bấm ra ngoài để bỏ chọn</span>
+  <span class="spacer"></span>
+  <button class="save" id="save" type="button">Lưu lên GitHub</button>
+  <span class="status" id="status"></span>
+</header>
+
+<div class="scene-wrap">
+  <div id="stage"></div>
+</div>
+
+<div class="panel" id="panel" hidden>
+  <h3 id="p-name"></h3>
+  <div class="row">
+    <label for="p-rot">Xoay</label>
+    <input id="p-rot" type="range" min="-180" max="180" step="1">
+    <span class="val" id="p-rot-v"></span>
+  </div>
+  <div class="row">
+    <label for="p-size">Cỡ</label>
+    <input id="p-size" type="range" min="2" max="40" step="0.5">
+    <span class="val" id="p-size-v"></span>
+  </div>
+  <div class="btns">
+    <button id="p-up" type="button">Lên lớp</button>
+    <button id="p-down" type="button">Xuống lớp</button>
+    <button id="p-desel" type="button">Bỏ chọn</button>
+  </div>
+</div>
+
+<script type="module" src="/arrange.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+---
+id: mai-vuon-mini
+title: Mini garden
+author: Mai
+lang: en
+---
+
+> “Back then grandmother was already old, and when children were ill there was no Western pharmacy for us, not much of one, so she picked this leaf and that leaf and steeped and boiled them for you to drink, and the illness went away. I was young then, I lived down there with my grandmother, and I remember that plant, that medicine, and now I can remember a dozen kinds. Children back then, their eyes were not that pale white, and their bellies were not that bloated and heavy. Grandmother gave them two or three pots of it and it purged them, the belly flattened, and then they ate rice, you could not feed them fast enough. Grandmother had the gift of preparing herbs. She was only just past 45. Children with measles, with this and that, with no money for the hospital, were brought to her. And back then a hospital was hard to find. Then as time went on, my mother worked as a midwife. That midwife business, I am telling you, there were women who were pregnant and sometimes passed blood when they urinated and did not have a single bottle of saline to give her. And who knew what medicine. The mother in those days boiled southern herbs for her to drink, and that was it. So my mother's family and my mother knew this herb business very well. Nobody taught them. They understood the medicine themselves and made it up, and that is how it was passed on. Our grandparents were in Vietnam before, they came up here and remembered the old ways and did the same, and then passed them on to the children and grandchildren. And grandmother lived to a hundred before she died.”
+
+The Vietnamese treated illness mainly with southern herbs. Women after childbirth drank the water of the Cà Dăm plant, Cỏ Cú and Kiến Diều. Mắc Cỡ Gai was used for salty urine, aching limbs and swelling of the body. Húng Quế to reduce fat, and so on. They usually planted around the house a number of plants that are good for health, such as lemongrass, ginger, húng quế, black turmeric, snake plant and others.

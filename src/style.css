@@ -1,0 +1,568 @@
+:root {
+  --ink: #1d1a16;
+  --paper: #efe6d6;
+  --paper-2: #f7f1e6;
+  --line: #b9a98e;
+  --f-read: "Bellota Text", "Palatino Linotype", Palatino, Georgia, serif;
+  --f-about: "Literata", Georgia, serif;
+  --f-ui: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; background: #efe6d6; color: var(--ink); }
+
+body {
+  font: 16px/1.65 var(--f-ui);
+  -webkit-font-smoothing: antialiased;
+  /* sampled from the painting's own paper so letterboxing never shows a hard band */
+  background: linear-gradient(#f2ece0 0%, #cdbfa6 100%) fixed;
+  min-height: 100dvh;
+}
+
+/* ---------- chrome ---------- */
+
+/* The controls float over the painting at its top-left, in the empty wash above the
+   scene, rather than sitting in a bar of their own. The bar cost 56px of height and a
+   strip of bare paper across the top; the painting now runs edge to edge and the buttons
+   sit on its own pale corner, which is where the composition is emptiest. */
+.chrome {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1200;   /* above .obj.picked, which bumps to 1000 while hovered */
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;   /* language left, menu right */
+  gap: 8px;
+  padding: clamp(10px, 1.6vw, 18px) clamp(12px, 3vw, 28px);
+  /* the group is only as big as its buttons, so the painting stays clickable between them */
+  pointer-events: none;
+}
+.chrome > * { pointer-events: auto; }
+
+.lang {
+  display: inline-flex;
+  align-items: center;
+  /* No box. The control is the word itself, sitting directly on the paper. An outline
+     plus a wash on hover made a chip that competed with the painting; the label alone is
+     legible against the pale top corner (measured L 234) and takes less room. */
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 600 0.66rem/1 var(--f-ui);
+  letter-spacing: 0.12em;
+  padding: 6px 2px;
+  cursor: pointer;
+  border-radius: 0;
+  opacity: 0.72;
+  transition: opacity 150ms ease;
+}
+.lang:hover, .lang:focus-visible {
+  background: transparent;
+  opacity: 1;
+}
+
+/* Home and About fold into one menu button. Two links do not earn a permanent row of
+   their own on a page whose subject is the painting, and hiding them removes the "which
+   page am I on" pressure from the top-right corner. Drawn as a bare glyph, no box: an
+   outlined square at this size read as a button competing with the artwork, and the
+   hamburger is legible on its own against the pale corner. */
+.menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-left: auto;   /* pinned to the right edge, away from the language button */
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  opacity: 0.72;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+.menu-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+/* States answer with weight of ink now that there is no box to outline. */
+.menu-btn:hover {
+  background: transparent;
+  opacity: 1;
+}
+.menu-btn:focus-visible {
+  background: transparent;
+  opacity: 1;
+  outline: 2px solid rgba(29, 26, 22, 0.5);
+  outline-offset: 3px;
+}
+.menu-btn:active,
+.menu-btn[aria-expanded="true"] {
+  background: transparent;
+  opacity: 1;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% - 2px);
+  right: clamp(12px, 3vw, 28px);
+  left: auto;
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+  padding: 6px;
+  gap: 2px;
+  background: rgba(247, 241, 230, 0.97);
+  border: 1px solid rgba(185, 169, 142, 0.9);
+  border-radius: 3px;
+  box-shadow: 0 10px 24px rgba(60, 40, 20, 0.18);
+}
+.menu[hidden] { display: none; }
+
+.nav-item {
+  display: block;
+  padding: 10px 12px;
+  color: inherit;
+  text-decoration: none;
+  font: 500 0.74rem/1 var(--f-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.nav-item:hover, .nav-item:focus-visible { background: rgba(29, 26, 22, 0.07); }
+.nav-item[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+
+/* ---------- scene ---------- */
+
+.scene-wrap {
+  /* The stage is sized to fit the viewport, so nothing should ever pan. Leaving this
+     scrollable let the oversized stage drift under the cursor, which read as the
+     gallery being draggable inside its frame. `clip` rather than `hidden` because
+     hidden still creates a scroll container that can be nudged; clip cannot. */
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: clip;
+  height: 100dvh;
+  overscroll-behavior: none;
+}
+
+#stage {
+  position: relative;
+  /* Size by height and let the aspect ratio derive the width. Setting a width and
+     clamping max-height instead would squash the painting, because the ratio breaks
+     as soon as one axis is clamped. min() keeps it inside both viewport axes: on a
+     large monitor it fills the height, on a narrow window the width wins. */
+  height: min(100dvh, calc(100vw / var(--ar, 1.7773)));
+  aspect-ratio: var(--ar, 1.7773);
+  max-width: 100%;
+  margin: 0 auto;
+  /* A 64x36 copy of the background, inlined at build time and scaled up. It arrives
+     with the HTML, so on a slow link the visitor sees the painting's blue wash
+     immediately instead of a blank paper, the objects. This is only a stand-in: the
+     real background paints over it as soon as it decodes. */
+  background: var(--bg-lqip, none) center / 100% 100% no-repeat;
+}
+
+/* The objects wait for the background. On a slow connection the plates are small and
+   arrive long before the painting does; without this the collage appeared scattered on
+   empty paper, the background. visibility rather than opacity: opacity is in .obj's
+   transition list, and a transition that begins before the element has been laid out
+   can sit stuck at 0. visibility is not transitioned here, so the swap is instant and
+   cannot get caught half-way. */
+#stage[data-bg="pending"] .obj { visibility: hidden; }
+#stage[data-bg="ready"] .obj { visibility: visible; }
+
+#stage > img.bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  user-select: none;
+  pointer-events: none;
+  /* Sit above the inline wash so the sharp background covers it the moment it paints. */
+  z-index: 0;
+}
+
+/* Objects are cut-outs: everything that is not paint is transparent, so the painting
+   simply shows through the gaps and no blend mode is involved. */
+.obj {
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform: rotate(var(--rot)) scale(1);
+  transform-origin: center;
+  transition: transform 180ms ease, filter 220ms ease, opacity 220ms ease;
+  /* No blend mode. Each plate stores its own paint already tinted by the paper it sits
+     on, and every part of it that is not paint is transparent, so it simply draws over
+     the painting and the paper below shows through. The old multiply existed only to
+     make white paper vanish; baking the tint does that job in the file instead, and
+     measures the same against Figma (2.60/255 against multiply's 2.58/255). */
+  -webkit-tap-highlight-color: transparent;
+}
+.obj img { display: block; width: 100%; height: 100%; pointer-events: none; }
+
+/* The box is layout, not a hit area. Every plate is a cut-out, and the rectangles around
+   them are generous: the salt's box sits entirely inside the tree's, and two boxes are
+   wholly nested in another. Letting the rectangle take pointer events made hover and
+   click disagree with the picker, which works from the painted silhouette — hovering
+   blank paper inside a box lifted an object, and clicking that same blank paper opened
+   it. With the box inert, `:hover` cannot fire on unpainted space and the only thing
+   that resolves a pointer is `.picked`, set from the mask. The editor is exempt: it
+   drags the plates by their boxes on purpose. */
+.obj:not(.edit) {
+  pointer-events: none;
+}
+
+/* Cursor now has to be carried by the stage, since the objects no longer take events.
+   `over-obj` is toggled by the picker when something is actually under the pointer. */
+#stage.over-obj {
+  cursor: pointer;
+}
+
+/* The object's own art, cut from the artist's plate. Hidden at rest so the canvas stays
+   exactly as Figma drew it; on hover it replaces the recovered plate, which by then has
+   faded out, so the lift shows this object and nothing borrowed from its neighbours. */
+.obj .hover-art {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  /* Normal blending, deliberately. The lift's paper tint is baked into the file, the
+     same way the rest plates' tint is baked, so there is nothing to blend at runtime.
+     Multiply would give the same pixels in theory, but the hover state carries
+     filter: drop-shadow(), which isolates the element's compositing group; multiply
+     then has no backdrop and falls back to looking like normal. Baking survives the
+     filter, and measures within 3.3/255 of the resting plate across all 20 objects. */
+  mix-blend-mode: normal;
+}
+
+/* Both states now draw the same way: the paper tint is baked into the plates and into
+   the lifts, so there is no blending to switch and no discrepancy between them. */
+.obj:hover, .obj:focus-visible, .obj.picked {
+  mix-blend-mode: normal;
+}
+/* A toggle, not a stack. On hover the resting plate goes out and the lifted art comes in,
+   so exactly one of them is on screen at any moment. This is only safe because the lift
+   now carries the plate's own silhouette: the two are the same shape, so the object does
+   not change outline or lose an edge as they cross. Both fade over the same duration, so
+   the swap reads as one object changing, not two overlapping. */
+.obj .hover-art { z-index: 1; }
+.obj:hover > img:not(.hover-art), .obj:focus-visible > img:not(.hover-art),
+.obj.picked > img:not(.hover-art) { opacity: 0; }
+.obj:hover .hover-art, .obj:focus-visible .hover-art,
+.obj.picked .hover-art { opacity: 1; }
+/* These objects sit beneath one that overlaps them, so the hover lift's z-index bump
+   is not enough on its own: the overlaying object is a sibling with a higher z. Raise
+   the whole stage's stacking for a hovered object that has stand-in art. */
+.obj:has(.hover-art):hover, .obj:has(.hover-art):focus-visible,
+.obj.picked { z-index: 1000 !important; }
+.obj { overflow: visible; }
+/* The plates are <img> elements, which the browser makes draggable by default. Without
+   this, pressing and moving dragged a ghost of the artwork out of the painting. The
+   stage is a fixed composition, so nothing in it should ever be draggable. */
+.obj, .obj img, #stage, #stage img { -webkit-user-drag: none; user-select: none; }
+
+.obj:hover, .obj:focus-visible, .obj.picked {
+  transform: rotate(var(--rot)) scale(1.09);
+  filter: drop-shadow(0 8px 14px rgba(60, 40, 20, 0.35));
+  opacity: 1;
+  outline: none;
+  z-index: 999 !important;
+}
+.obj:focus-visible { outline: 1px dashed var(--ink); outline-offset: 4px; }
+
+body:has(dialog[open]) { overflow: hidden; }
+body:has(dialog[open]) #stage { filter: saturate(0.7) brightness(0.82); transition: filter 300ms; }
+
+/* ---------- reader ---------- */
+
+dialog {
+  border: 0;
+  padding: 0;
+  width: min(660px, 94vw);
+  max-height: 88dvh;
+  background: var(--paper-2);
+  color: var(--ink);
+  font-family: var(--f-read);
+  box-shadow: 0 30px 80px rgba(20, 14, 8, 0.5);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: rgba(26, 22, 19, 0.42);
+  backdrop-filter: blur(2px);
+}
+
+.dlg-head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 22px 26px 14px;
+  background: var(--paper-2);
+  border-bottom: 1px solid rgba(185, 169, 142, 0.55);
+}
+.dlg-titles { min-width: 0; }
+.dlg-head h2 {
+  margin: 0;
+  font: 400 clamp(1.25rem, 3vw, 1.7rem)/1.2 var(--f-read);
+  letter-spacing: -0.01em;
+}
+.dlg-head .id {
+  display: block;
+  font: 600 0.66rem/1 var(--f-ui);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #8a7b66;
+  margin-bottom: 8px;
+}
+.close {
+  margin-left: 4px;
+  border: 0;
+  background: none;
+  font: 400 1.5rem/1 var(--f-ui);
+  cursor: pointer;
+  color: #6b5f50;
+  padding: 2px 6px;
+}
+/* The reader's own language button sits on the dialog's cream paper, not on the painting,
+   so it keeps a hairline outline: the bare label used on the floating controls would be
+   invisible against paper of almost the same colour. */
+.dlg-head .lang {
+  margin-left: auto;
+  font-family: var(--f-ui);
+  background: transparent;
+  padding: 6px 8px;
+  opacity: 1;
+  border: 1px solid rgba(29, 26, 22, 0.5);
+}
+.dlg-head .lang:hover, .dlg-head .lang:focus-visible {
+  background: rgba(29, 26, 22, 0.06);
+  border-color: var(--ink);
+}
+.dlg-head .by {
+  display: block;
+  margin-top: 6px;
+  font: 400 0.82rem/1.3 var(--f-ui);
+  color: #8a7b66;
+}
+.tl-note {
+  margin: 0 0 1em;
+  font: 400 0.86rem/1.45 var(--f-ui);
+  color: #8a7b66;
+  border-left: 2px solid rgba(185, 169, 142, 0.7);
+  padding-left: 0.8em;
+}
+.close:hover, .close:focus-visible { color: var(--ink); }
+
+.dlg-body { padding: 8px 26px 34px; }
+.dlg-body > :first-child { margin-top: 1.1em; }
+.dlg-body p { margin: 0 0 1em; }
+.dlg-body img { max-width: 100%; height: auto; margin: 1.2em 0; }
+.dlg-body blockquote {
+  margin: 1.5em 0;
+  padding: 0.2em 0 0.2em 1.1em;
+  border-left: 2px solid var(--line);
+  color: #6b5f50;
+  font-style: italic;
+}
+.dlg-body a { color: inherit; text-underline-offset: 3px; }
+
+.hint {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  width: max-content;
+  z-index: 5;
+  pointer-events: none;
+  transform: translateX(-50%);
+  font: 500 0.7rem/1 var(--f-ui);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5d5247;
+  background: rgba(247, 241, 230, 0.82);
+  padding: 8px 14px;
+  border-radius: 20px;
+  pointer-events: none;
+  transition: opacity 600ms;
+}
+.hint.gone { opacity: 0; }
+
+/* Build stamp: present for anyone who needs to identify the version on screen, quiet
+   enough to disappear into the bottom corner. Fixed to the viewport, not the stage, so
+   it stays put on every screen shape. */
+.build-stamp {
+  position: fixed;
+  right: 10px;
+  bottom: 8px;
+  z-index: 6;
+  margin: 0;
+  pointer-events: none;
+  font: 400 0.58rem/1 var(--f-ui);
+  letter-spacing: 0.08em;
+  color: #5d5247;
+  opacity: 0.5;
+}
+
+/* Shown only on a phone held upright, in the empty band beneath the painting. The
+   painting fits the width there and is much shorter than the screen, so the note fills
+   space that would otherwise be blank and tells the visitor the composition reads better
+   sideways. Hidden by default so desktop and landscape never see it. */
+.rotate-note {
+  display: none;
+  position: fixed;
+  left: 50%;
+  /* Centred in the band left under the painting. The stage is one viewport-width over the
+     16:10 ratio tall, so the leftover height is the screen minus that; half of it, added
+     to the stage height, is the middle of the gap at any phone size. */
+  top: calc(100vw / 1.7773 + (100dvh - 100vw / 1.7773) / 2);
+  transform: translate(-50%, -50%);
+  width: min(78vw, 30rem);
+  margin: 0;
+  z-index: 4;
+  text-align: center;
+  font: 500 0.86rem/1.55 var(--f-ui);
+  letter-spacing: 0.02em;
+  color: #5d5247;
+}
+@media (max-width: 720px) and (orientation: portrait) {
+  .rotate-note { display: block; }
+  .rotate-note::before {
+    /* A small turning arrow above the words, drawn in CSS so it needs no asset. */
+    content: "↻";
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1;
+    margin-bottom: 0.55rem;
+    opacity: 0.55;
+  }
+}
+
+/* Names the object under the pointer. Sits where the hint was, so the reader learns
+   which item a hover has selected before committing to a click. */
+.pickname {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%) translateY(4px);
+  width: max-content;
+  max-width: 70vw;
+  z-index: 6;
+  margin: 0;
+  pointer-events: none;
+  font: 500 0.78rem/1 var(--f-ui);
+  letter-spacing: 0.06em;
+  color: #3f372f;
+  background: rgba(247, 241, 230, 0.94);
+  padding: 9px 16px;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(60, 40, 20, 0.14);
+  opacity: 0;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+.pickname.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- about ---------- */
+
+/* Two columns, as the ABOUT-TRANG3 frame lays it out: TEAM at 24.6% of the width and the
+   essay running from 42.7% to 98.6%, both under small uppercase kickers. The left ~24%
+   stays empty because that is where the botanicals sit in the background. */
+.about {
+  position: relative;
+  min-height: 100dvh;
+  margin: 0;
+  /* Room at the top for the floating controls, which now sit on the page rather than in
+     a bar of their own. */
+  padding: clamp(64px, 8vw, 92px) 1.4% clamp(60px, 8vw, 96px) 0;
+  font-family: var(--f-about);
+  font-size: clamp(0.86rem, 0.62vw + 0.62rem, 1.02rem);
+  line-height: 1.62;
+  display: grid;
+  grid-template-columns: 42.7% 1fr;
+  gap: 0;
+  align-items: start;
+  color: #247307;
+}
+/* TEAM sits at 24.6% of the page width, which is 57.6% in from the grid cell's edge. */
+.about .ab-team { padding-left: 57.6%; }
+.about .kicker {
+  display: block;
+  font: 600 0.72rem/1 var(--f-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ebe45a;
+  margin: 0 0 0.9em;
+}
+.about h1, .about h2 { display: none; }          /* the kickers carry the headings */
+.about p { margin: 0 0 1.05em; }
+.about .ab-team, .about .ab-about { min-width: 0; }
+.about ul.team { list-style: none; margin: 0; padding: 0; }
+.about ul.team li {
+  font: 400 clamp(1.05rem, 1.5vw, 1.35rem)/1.9 var(--f-about);
+  letter-spacing: 0.01em;
+}
+.about hr { display: none; }
+.about a { color: inherit; text-underline-offset: 3px; }
+
+/* On the About page the document scrolls, and there is no fitted stage to hang the
+   controls on, so they are pinned to the window instead. */
+body.about-page .chrome { position: fixed; }
+
+/* The About page sits on its own scan: blue-grey paper, a cream graph-paper layer and
+   scattered botanicals, multiplied in the same way the home scene multiplies its plates.
+   Painted on the body because about.js swaps out #about's contents on every language
+   change, which would take a child element with it. */
+body.about-page {
+  background: #a2b3b6 url("/assets/about-bg.webp") center top / cover no-repeat fixed;
+}
+
+@media (max-width: 720px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 32px 22px 64px;
+    font-size: 0.92rem;
+  }
+  .about .ab-team { padding-left: 0; }
+}
+
+@media (max-width: 720px) {
+  /* Show the whole composition. Sizing by viewport height made the stage 3.5x the
+     screen width on a phone, so the artwork read as a zoomed fragment rather than the
+     picture. Fit the width instead; the scene keeps its own aspect and stays whole. */
+  #stage {
+    height: auto;
+    width: 100%;
+  }
+  /* With the header gone there is nothing to fill the space above the painting, so on a
+     phone the composition sits at the top of the screen instead of floating in the
+     middle with a band of bare paper above it. */
+  .scene-wrap { place-items: start center; }
+  /* Touch targets stay comfortable on a phone, but with no box drawn: the hit area is
+     grown with padding rather than a visible chip, so the glyph keeps the same small
+     size it has on desktop. */
+  .lang, .menu-btn { min-height: 0; }
+  .lang { padding: 12px 10px; font-size: 0.7rem; }
+  .menu-btn { width: 40px; height: 40px; padding: 0; }
+  .chrome { gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .obj, .hint, body #stage { transition: none; }
+  .obj:hover, .obj:focus-visible { transform: rotate(var(--rot)) scale(1.04); }
+}
