@@ -161,8 +161,19 @@ addEventListener("keydown", startAmbient);
 addEventListener("wheel", startAmbient, { passive: true });
 
 $("#r-close").addEventListener("click", close);
+// Close on the backdrop, but only for a press that both started and ended on it.
+// A tap on the painting opens this dialog from `pointerup`, and the browser follows that
+// with a synthetic click hit-tested against the dialog that now covers the screen. Where
+// the tap point falls outside the panel, that click lands on the backdrop and shut the
+// story again in the same gesture — the reader saw a flash. Requiring the press to have
+// begun on the backdrop separates a real dismiss from that leftover click.
+let backdropDown = false;
+dlg.addEventListener("pointerdown", (e) => { backdropDown = (e.target === dlg); });
+dlg.addEventListener("pointercancel", () => { backdropDown = false; });
 dlg.addEventListener("click", (e) => {
-  if (e.target === dlg) close(); // click the backdrop
+  const wasBackdrop = backdropDown;
+  backdropDown = false;
+  if (e.target === dlg && wasBackdrop) close();
 });
 dlg.addEventListener("close", () => {
   current = null;
