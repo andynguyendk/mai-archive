@@ -97,4 +97,9 @@ CLOUDFLARE_API_TOKEN="$CLOUDFLARE_PAGES_TOKEN" npx wrangler pages deploy dist \
   --project-name mai-archive --branch main --commit-dirty=true
 ```
 
-Live at `https://mai.cuteforge.win/`. Latest deployment `7099daa3`.
+Live at `https://giuadong.com/` (and `www.`). Latest deployment `e8b1494c`.
+
+The project serves both `giuadong.com` and `www.giuadong.com` as custom domains; both
+resolve to the same Pages deployment. `mai.cuteforge.win` used to be a third domain on the
+project and is now detached and its CNAME removed, so it no longer serves the site. Do not
+re-add it. Verify a deploy against `giuadong.com`, not the old hostname.
