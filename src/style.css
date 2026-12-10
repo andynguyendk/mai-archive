@@ -290,7 +290,9 @@ body {
   filter: drop-shadow(0 8px 14px rgba(60, 40, 20, 0.35));
   opacity: 1;
   outline: none;
-  z-index: 999 !important;
+  /* No z-index here. The lift's stacking is set once, above, at 1000 !important; a second
+     declaration at 999 in this later rule silently overrode it and put the hovered object
+     a level below what the chrome (1200) was measured against. */
 }
 .obj:focus-visible { outline: 1px dashed var(--ink); outline-offset: 4px; }
 
