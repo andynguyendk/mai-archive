@@ -51,10 +51,20 @@ applies the new geometry to the tint.
 `Lời ru`, `Khăn chàng` and `Muối` have no alpha in their saved plates; the recovery
 rebuilds them from scratch, so never use `assets/obj/*.webp` as a shape source.
 
-`lucrezia-nuoc` is the exception. Its layer in the file no longer holds the water
-painting: it holds a 120x133 dashed placeholder rectangle, moved to the top-left corner.
-Its art and its old box are kept, and the plate is refit into the box by width. The file
-is currently wrong for that object, so ask before trusting anything about it.
+`lucrezia-nuoc` is a deliberate exception to "follow the file". Its layer holds no
+painting, only a 120x133 blue dashed placeholder rectangle; that outline is the intended
+rest state, so `recover_plates.py` no longer skips it (`KEEP_PLATE` is empty) and
+`scripts/nuoc_placeholder.py` owns the object end to end. It lifts the outline straight
+out of the frame into the object's own plate — the neighbouring `lucrezia-luoi-danh-ca`
+plate overlaps this box and had absorbed the dashes, which made them travel with the net
+on hover — and builds the hover painting from `drive_assets/home/nuoc-art.jpg`, fitted
+inside the box rather than stretched, because it arrives at landscape aspect against a
+portrait box.
+
+The file has since moved that rectangle to the top-right corner (1553,160). That move is
+**not** applied: Andy wants Nước kept on the left at 53,57. Re-running `from_figma.py`
+will overwrite `scene.json` and put it back in the top-right, so after any re-layout,
+restore `"x":3.0671,"y":5.7868` for `lucrezia-nuoc` before building.
 
 ## The plates are used exactly as delivered
 
