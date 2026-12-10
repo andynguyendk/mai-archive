@@ -77,6 +77,28 @@ the "colour restore" the handoff asks for, with no filter invented on top.
 `scripts/cutouts.py` (the old alpha pipeline) is now unused. It remains only as a
 record of an approach that turned out to be wrong.
 
+## The lift is the painting, cut out
+
+On hover the object is lifted as it is painted, not replaced by a second picture. Earlier
+builds swapped in the artist's plate, stretched into the object's box. That failed twice
+over: the plates were never cut out, so six of them shipped as a rectangle of paper with
+the object printed on it (a patch where the graph paper goes missing), and the plate was
+drawn upright while the painting shows the object tilted, so the lift snapped to a
+different pose than the thing it replaced.
+
+`scripts/hover_from_frame.py` builds the lift from the frame instead. The outline comes from
+Figma's node render of the layer, which holds that one object and nothing else, so no
+neighbour can be inside it; the pixels come from the frame itself; ECC puts the outline on
+the object as painted. Then the cut is trimmed to its large connected parts, so a scrap of
+a neighbour's paint cannot ride along, and objects where the outline only reaches 0.45
+agreement or where the cut would cover more than 60% of the box are left as they were
+rather than replaced with a rectangle. Three objects fall back that way today: `lucrezia-ca`,
+`lucrezia-lu-nuoc` and `lucrezia-nuoc`, whose faint art is hard to outline.
+
+The nodes live in `/tmp/noderenders` and are not reproducible from the repo; keep a copy
+with the project if this has to be rebuilt on another machine. `posed_hover.py` and
+`hover_plates.py` built the old plates and are no longer part of the build.
+
 ## Touching the painting
 
 A phone has no hover, so the hover state alone left the cut-outs unreachable there. The
