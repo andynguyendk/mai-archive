@@ -542,6 +542,30 @@ body.about-page {
   .about .ab-team { padding-left: 0; }
 }
 
+@media (max-width: 720px) and (orientation: portrait) {
+  /* The composition starts a third of the way down the screen rather than against the
+     top edge. On a portrait phone the painting fits the width and is far shorter than the
+     screen, so pinning it to the top left all the leftover height in one band below and
+     made the page read as top-heavy. The clamp keeps the stage fully visible: on a short
+     screen it gives back the offset rather than pushing the painting's foot off the page.
+     Declared on :root so the fixed-position note below can share the same number. */
+  :root { --stage-top: clamp(0px, 33.333dvh, calc(100dvh - 100vw / 1.7773)); }
+  .scene-wrap {
+    place-items: start center;
+    padding-top: var(--stage-top);
+  }
+  /* The note keeps its place in the band under the painting, which now begins lower. The
+     min() keeps its foot clear of the hint pill: on a short screen the band can be barely
+     taller than the note, and centring alone would push it onto the hint. 104px is half the
+     note's height plus the hint's own height and margins, measured at the smallest phone. */
+  .rotate-note {
+    top: min(
+      calc(var(--stage-top) + 100vw / 1.7773 + (100dvh - var(--stage-top) - 100vw / 1.7773) / 2),
+      calc(100dvh - 104px)
+    );
+  }
+}
+
 @media (max-width: 720px) {
   /* Show the whole composition. Sizing by viewport height made the stage 3.5x the
      screen width on a phone, so the artwork read as a zoomed fragment rather than the
