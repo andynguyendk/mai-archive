@@ -564,6 +564,17 @@ body.about-page {
       calc(100dvh - 104px)
     );
   }
+  /* The controls move up into the band the painting no longer occupies. On a phone the
+     painting's own top-left corner is where the small Nước rectangle sits, and the
+     language button covered that rectangle whole: measured 0 of 3 probe points reachable,
+     so the object could not be hovered or tapped at all. Lifting the row into the empty
+     band costs nothing — it is blank paper either way — and gives the corner back to the
+     artwork. */
+  .chrome {
+    position: fixed;
+    top: 0;
+    padding-top: max(10px, calc(var(--stage-top) / 2 - 18px));
+  }
 }
 
 @media (max-width: 720px) {

@@ -16,3 +16,4 @@ __pycache__/
 *.pyc
 .DS_Store
 *.tmp
+.bak_nuoc_20261210/

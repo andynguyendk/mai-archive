@@ -49,10 +49,14 @@ RECT_TO_ID = {
 }
 
 # Objects whose layer no longer carries the artwork keep both their plate and their box,
-# because the layer holds something else now. `lucrezia-nuoc` is one: the water painting
-# was replaced by a 120x133 dashed placeholder rectangle, and recovering it would put that
-# placeholder on the page.
-KEEP_PLATE = {"lucrezia-nuoc"}
+# because the layer holds something else now.
+#
+# `lucrezia-nuoc` used to be listed here: the water painting had been replaced in the file
+# by a dashed placeholder rectangle, so recovering it put the placeholder on the page and
+# the site carried the old art instead. That placeholder IS the design now — the rest state
+# is the dashed outline and the hover shows the watercolour the artist delivered separately
+# — so the recovery is back on and it recovers the dashes, which is what the frame shows.
+KEEP_PLATE = set()
 
 # A channel this far below white counts as paint in the recovered plate.
 INK = 250.0
