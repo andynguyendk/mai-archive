@@ -30,6 +30,25 @@ const NAV = {
   vi: { home: "Trang chủ", about: "Về dự án" },
   en: { home: "Home", about: "About the project" },
 };
+// The hint has to describe the gesture the device actually has. A phone cannot hover, and
+// since the first tap now raises an object to show its cut-out, "hover to look, click to
+// read" would be telling a phone user to do something impossible.
+const HINT = {
+  vi: { pointer: "Rê để xem · Bấm để đọc", touch: "Chạm để xem · Chạm lần nữa để đọc" },
+  en: { pointer: "Hover to look · Click to read", touch: "Tap to look · Tap again to read" },
+};
+// Read the device from a capability that a desktop browser cannot fake wrongly. Media
+// queries alone are not enough: a browser can report no hover while a mouse sits in front
+// of it (headless runs and some Linux sessions do exactly that), which would print the
+// touch wording to a mouse user. So trust `pointer: coarse` for the first paint, then let
+// the first real touch correct it either way.
+let inputKind = window.matchMedia("(pointer: coarse)").matches ? "touch" : "pointer";
+const paintHint = () => { $("#hint").textContent = HINT[lang][inputKind]; };
+window.addEventListener("pointerdown", (e) => {
+  if (e.pointerType !== "touch" || inputKind === "touch") return;
+  inputKind = "touch";
+  paintHint();
+}, { capture: true });
 
 function t(key) {
   return scene[key]?.[lang] ?? scene[key]?.vi ?? "";
@@ -58,7 +77,7 @@ function setLang(next) {
   $("#r-lang").textContent = lang === "vi" ? "EN" : "VI";
   $("#nav-home").textContent = NAV[lang].home;
   $("#nav-about").textContent = NAV[lang].about;
-  $("#hint").textContent = lang === "vi" ? "Rê để xem · Bấm để đọc" : "Hover to look · Click to read";
+  paintHint();
   // The footnote under the painting on a portrait phone. Both languages, because the
   // visitor may have switched either way and the note is the only prose on screen.
   $("#rotate-note").textContent = lang === "vi"

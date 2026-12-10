@@ -99,7 +99,12 @@ export function attachPicker(stage, scene, els, onChoose = {}) {
     if (e.target.closest(".chrome")) { setPicked(null); return; }
     setPicked(chooseAt(e.clientX, e.clientY));
   });
-  stage.addEventListener("pointerleave", () => setPicked(null));
+  // A finger leaving the surface fires pointerleave straight after the tap that raised the
+  // object; dropping the raise there would undo the tap before the cut-out could be seen.
+  stage.addEventListener("pointerleave", (e) => {
+    if (e.pointerType === "touch") return;
+    setPicked(null);
+  });
 
   // The decision made on move is applied to the click as well, so the object the
   // visitor saw lift is the one that opens. Keyboard activation still uses the
@@ -123,14 +128,38 @@ export function attachPicker(stage, scene, els, onChoose = {}) {
     onChoose.onPick?.(it.o);
   }, true);
 
-  // Touch has no hover, so a tap opens whatever it lands on by the same rule.
-  // Browsers follow a tap with a synthetic click; the marker below stops the capture-phase
-  // click handler from running the picker again and opening the same story twice.
+  // Touch has no hover, so a first tap raises the object and a second tap on the same
+  // object opens it. Going straight to the reader, as this did, made the cut-out
+  // unreachable on phones and tablets: the whole hover state simply never appeared there.
+  let touchPick = null;
+  let touchDownAt = null;
+
+  stage.addEventListener("pointerdown", (e) => {
+    touchDownAt = e.pointerType === "touch" ? { x: e.clientX, y: e.clientY } : null;
+  });
+
   stage.addEventListener("pointerup", (e) => {
     if (e.pointerType !== "touch") return;
     if (e.target.closest(".chrome")) return;
+    const from = touchDownAt;
+    touchDownAt = null;
+    // A drag is not a tap: scrolling the page must neither raise nor open anything.
+    if (!from || Math.hypot(e.clientX - from.x, e.clientY - from.y) > 12) return;
     const it = chooseAt(e.clientX, e.clientY);
-    if (it) { touchHandledAt = Date.now(); onChoose.onPick?.(it.o); }
+    touchHandledAt = Date.now();      // the synthetic click that follows must stand down
+    if (!it) {
+      touchPick = null;
+      setPicked(null);
+      return;
+    }
+    if (touchPick === it) {           // second tap on the raised object: read it
+      touchPick = null;
+      setPicked(null);                // the reader dims the stage; a lift left under it reads as a stuck state
+      onChoose.onPick?.(it.o);
+    } else {                          // first tap: raise this object, drop any other
+      touchPick = it;
+      setPicked(it);
+    }
   });
 
   return {

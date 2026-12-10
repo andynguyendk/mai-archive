@@ -77,6 +77,21 @@ the "colour restore" the handoff asks for, with no filter invented on top.
 `scripts/cutouts.py` (the old alpha pipeline) is now unused. It remains only as a
 record of an approach that turned out to be wrong.
 
+## Touching the painting
+
+A phone has no hover, so the hover state alone left the cut-outs unreachable there: the
+old code sent a tap straight to the reader and the raised art never appeared. `pick.js`
+now treats a tap as two steps — the first raises the object and shows its name, a second
+tap on the same object opens the story. Tapping elsewhere drops the raise; a drag longer
+than 12px is scrolling, not a tap, and does nothing. Both paths share one rule, so the
+object a visitor sees raised is always the one that opens.
+
+Because the gesture differs, the hint under the painting does too: `Rê để xem · Bấm để đọc`
+with a mouse, `Chạm để xem · Chạm lần nữa để đọc` on touch. The device is read from
+`pointer: coarse` rather than from `hover: hover`, because a browser can report no hover
+while a mouse sits in front of it (headless runs and some Linux sessions do), which would
+print the touch wording to a mouse user; the first real touch corrects it either way.
+
 ## Fidelity
 
 `scripts/verify_scene.py` composites the scene at Figma's resolution and diffs it
