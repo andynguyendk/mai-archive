@@ -22,25 +22,30 @@ body {
 
 /* ---------- chrome ---------- */
 
-/* The controls float over the painting at its top-left, in the empty wash above the
+/* The controls float over the painting at its top-right, in the empty wash above the
    scene, rather than sitting in a bar of their own. The bar cost 56px of height and a
    strip of bare paper across the top; the painting now runs edge to edge and the buttons
-   sit on its own pale corner, which is where the composition is emptiest. */
+   sit on its own pale corner, which is where the composition is emptiest. Menu and
+   language stack in one column there — see .chrome below. */
 .chrome {
   position: absolute;
   top: 0;
-  left: 0;
   right: 0;
   z-index: 1200;   /* above .obj.picked, which bumps to 1000 while hovered */
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;   /* language left, menu right */
-  gap: 8px;
-  padding: clamp(10px, 1.6vw, 18px) clamp(12px, 3vw, 28px);
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  /* Deliberately tight. These are bare glyphs with no box, so any padding here reads as
+     a gap between the mark and the paper's edge: the menu button is meant to sit in the
+     corner rather than near it. */
+  padding: 3px 4px;
   /* the group is only as big as its buttons, so the painting stays clickable between them */
   pointer-events: none;
 }
 .chrome > * { pointer-events: auto; }
+
+.menu-wrap { display: flex; }
 
 .lang {
   display: inline-flex;
@@ -53,7 +58,8 @@ body {
   color: var(--ink);
   font: 600 0.66rem/1 var(--f-ui);
   letter-spacing: 0.12em;
-  padding: 6px 2px;
+  padding: 2px 3px 4px;
+  margin-right: 2px;   /* lines the word up with the glyph's right edge, not the button's */
   cursor: pointer;
   border-radius: 0;
   opacity: 0.72;
@@ -66,16 +72,15 @@ body {
 
 /* Home and About fold into one menu button. Two links do not earn a permanent row of
    their own on a page whose subject is the painting, and hiding them removes the "which
-   page am I on" pressure from the top-right corner. Drawn as a bare glyph, no box: an
-   outlined square at this size read as a button competing with the artwork, and the
-   hamburger is legible on its own against the pale corner. */
+   page am I on" pressure from the top-right corner. The glyph is a supplied three-wave
+   mark, drawn as a mask in currentColor so it takes the ink colour and hover states the
+   rest of the chrome uses. */
 .menu-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
-  margin-left: auto;   /* pinned to the right edge, away from the language button */
+  width: 24px;
+  height: 24px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -85,14 +90,13 @@ body {
   cursor: pointer;
   transition: opacity 150ms ease;
 }
-.menu-btn svg {
-  width: 15px;
-  height: 15px;
-  flex: none;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
+.menu-glyph {
+  display: block;
+  width: 22px;
+  height: 22px;   /* the artwork is near-square, 256x249; keep contain, never stretch */
+  background: currentColor;
+  -webkit-mask: url(/assets/ui/menu-icon.png) center / contain no-repeat;
+  mask: url(/assets/ui/menu-icon.png) center / contain no-repeat;
 }
 /* States answer with weight of ink now that there is no box to outline. */
 .menu-btn:hover {
@@ -112,10 +116,14 @@ body {
 }
 
 .menu {
+  /* Anchored to the whole chrome, not to the button. The language button sits directly
+     under the button now, so a panel hung off the button would open straight through it;
+     opening below the pair keeps the column readable. */
   position: absolute;
-  top: calc(100% - 2px);
-  right: clamp(12px, 3vw, 28px);
+  top: calc(100% + 4px);
+  right: 4px;
   left: auto;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   min-width: 180px;
@@ -564,16 +572,13 @@ body.about-page {
       calc(100dvh - 104px)
     );
   }
-  /* The controls move up into the band the painting no longer occupies. On a phone the
-     painting's own top-left corner is where the small Nước rectangle sits, and the
-     language button covered that rectangle whole: measured 0 of 3 probe points reachable,
-     so the object could not be hovered or tapped at all. Lifting the row into the empty
-     band costs nothing — it is blank paper either way — and gives the corner back to the
-     artwork. */
+  /* The controls move up into the band the painting no longer occupies. The stacked pair
+     is 28 + 4 + 21 tall, so centring it in the band means subtracting half of that, not
+     half of a single row: the old -18px assumed one line and left the pair sitting low. */
   .chrome {
     position: fixed;
     top: 0;
-    padding-top: max(10px, calc(var(--stage-top) / 2 - 18px));
+    padding-top: max(8px, calc((var(--stage-top) - 53px) / 2));
   }
 }
 
@@ -593,9 +598,11 @@ body.about-page {
      grown with padding rather than a visible chip, so the glyph keeps the same small
      size it has on desktop. */
   .lang, .menu-btn { min-height: 0; }
-  .lang { padding: 12px 10px; font-size: 0.7rem; }
-  .menu-btn { width: 40px; height: 40px; padding: 0; }
-  .chrome { gap: 6px; }
+  .lang { padding: 10px 8px 8px; font-size: 0.7rem; }
+  .menu-btn { width: 36px; height: 36px; padding: 0; }
+  /* Only the sides and the base: padding-top is set by the portrait block above to
+     centre the pair in the band over the painting, and a shorthand here would wipe it. */
+  .chrome { gap: 0; padding-inline: 4px; padding-bottom: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .obj, .hint, body #stage { transition: none; }

@@ -24,15 +24,21 @@
     <img class="bg" src="/assets/bg.webp" alt="" decoding="async" fetchpriority="high" draggable="false">
 
     <div class="chrome" role="group" aria-label="Điều hướng · Navigation">
+      <!-- Menu pins to the corner, language sits under it. Stacked rather than split left
+           and right: the two controls are read together, and keeping both on the right
+           leaves the painting's top-left corner — where the Nước rectangle sits — free
+           of anything that can steal a tap. -->
+      <div class="menu-wrap">
+        <button class="menu-btn" id="menu-btn" type="button" aria-haspopup="true" aria-expanded="false"
+                aria-controls="menu" aria-label="Mở menu · Open menu" title="Menu">
+          <span class="menu-glyph" aria-hidden="true"></span>
+        </button>
+        <nav class="menu" id="menu" aria-label="Main" hidden>
+          <a class="nav-item" id="nav-home" href="/">Home</a>
+          <a class="nav-item" id="nav-about" href="/about/">About</a>
+        </nav>
+      </div>
       <button class="lang" id="lang" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
-      <button class="menu-btn" id="menu-btn" type="button" aria-haspopup="true" aria-expanded="false"
-              aria-controls="menu" aria-label="Mở menu · Open menu" title="Menu">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h12M2 8h12M2 11.5h12"/></svg>
-      </button>
-      <nav class="menu" id="menu" aria-label="Main" hidden>
-        <a class="nav-item" id="nav-home" href="/">Home</a>
-        <a class="nav-item" id="nav-about" href="/about/">About</a>
-      </nav>
     </div>
   </div>
 </main>
@@ -46,7 +52,7 @@
 
 <!-- Quiet build stamp, bottom right, over the painting. Small enough to stay out of the
      way of the artwork, present enough that a version can be identified from a screen. -->
-<p class="build-stamp" id="build-stamp">v1.0.14</p>
+<p class="build-stamp" id="build-stamp">v1.0.15</p>
 
 <!-- The object under the pointer is named here. Without it a visitor has to guess which
      of several overlapping plates they are about to open, which is the other half of the
