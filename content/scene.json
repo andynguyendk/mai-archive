@@ -450,7 +450,8 @@
     "vi": "Nước",
     "en": "Water"
    },
-   "hover": "/assets/obj/lucrezia-nuoc.hover.webp"
+   "hover": "/assets/obj/lucrezia-nuoc.hover.webp",
+   "hoverScale": 2
   }
  ]
 }

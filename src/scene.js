@@ -80,6 +80,26 @@ export function renderScene(stage, scene, { onPick, edit = false } = {}) {
       hov.alt = "";
       hov.decoding = "async";
       hov.draggable = false;
+      if (o.hoverScale && o.hoverScale !== 1) {
+        // Some lifts have to be seen larger than the rectangle the object occupies. The
+        // lift grows about the box's centre, then slides back inside the frame if that
+        // would carry it over an edge, so it is never cropped by the canvas. Only the
+        // picture grows: the box, and with it the pick area, stays where the layout put it.
+        const s = o.hoverScale;
+        const spanW = o.w * s;
+        const spanH = o.h * s;
+        // A hair of margin, so a lift that has to give way to an edge sits beside it
+        // rather than kissing it.
+        // The lift also grows 1.09x when it is picked, so the margin has to be a little
+        // wider than the gap it leaves on screen.
+        const pad = 2;
+        const left = Math.min(Math.max(o.x + (o.w - spanW) / 2, pad), 100 - spanW - pad);
+        const top = Math.min(Math.max(o.y + (o.h - spanH) / 2, pad), 100 - spanH - pad);
+        hov.style.width = s * 100 + "%";
+        hov.style.height = s * 100 + "%";
+        hov.style.left = ((left - o.x) / o.w) * 100 + "%";
+        hov.style.top = ((top - o.y) / o.h) * 100 + "%";
+      }
       el.append(hov);
     }
     stage.append(el);

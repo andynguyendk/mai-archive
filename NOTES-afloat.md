@@ -157,3 +157,15 @@ The project serves both `giuadong.com` and `www.giuadong.com` as custom domains;
 resolve to the same Pages deployment. `mai.cuteforge.win` used to be a third domain on the
 project and is now detached and its CNAME removed, so it no longer serves the site. Do not
 re-add it. Verify a deploy against `giuadong.com`, not the old hostname.
+
+## Nước lifts at twice its box
+
+The dashed outline Nước rests in is small — 6.9% by 13.5% of the frame — so its watercolour
+lift was hard to read at the size the placeholder occupies. That one object carries
+`"hoverScale": 2` in `scene.json`: the lift is drawn at twice the box and, if growing about
+the box centre would push it past an edge, it slides back inside the frame with a small
+margin. Only the picture grows. The box stays where the layout puts it, so the pick area is
+still two thirds of the object as laid out, and the resting state is unchanged.
+
+The margin is 2% rather than 1% because a picked object is also scaled 1.09, which grows the
+lift by about 8px on every side and eats a tight gap.
