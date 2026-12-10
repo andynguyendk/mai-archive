@@ -169,3 +169,17 @@ still two thirds of the object as laid out, and the resting state is unchanged.
 
 The margin is 2% rather than 1% because a picked object is also scaled 1.09, which grows the
 lift by about 8px on every side and eats a tight gap.
+
+## Nước's outline comes from its own layer
+
+The dashes used to be lifted out of the composited frame, where they cross the fishing net, so
+the plate stored whatever colour they had at those pixels: grey-green, and barely visible. The
+layer is now an image fill of its own in Figma, so `scripts/nuoc_dash.py` reads it directly —
+`drive_assets/figma/nodes/nuoc-dash.png`, the render of node 274:20 — turns its white into
+alpha, un-mixes the white out of the dash edges so they keep their blue, and stores the plate
+as drawn. No tint bake: every plate is drawn `normal` now, so the stored colour is the colour
+on screen, and tinting these dashes again only darkened them.
+
+That layer also carries the geometry the artist wants for it: 102x100 at 99,41 in the frame,
+still on the left, which supersedes the old 120x133 placeholder at 53,57. The dashes are
+fainter in the old plate partly because they were thinner and lost to the paper key.
