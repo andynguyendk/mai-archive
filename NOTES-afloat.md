@@ -79,18 +79,25 @@ record of an approach that turned out to be wrong.
 
 ## Touching the painting
 
-A phone has no hover, so the hover state alone left the cut-outs unreachable there: the
-old code sent a tap straight to the reader and the raised art never appeared. `pick.js`
-now treats a tap as two steps — the first raises the object and shows its name, a second
-tap on the same object opens the story. Tapping elsewhere drops the raise; a drag longer
-than 12px is scrolling, not a tap, and does nothing. Both paths share one rule, so the
-object a visitor sees raised is always the one that opens.
+A phone has no hover, so the hover state alone left the cut-outs unreachable there. The
+gesture is press and hold: a finger resting on an object for 280ms raises it and shows its
+name, letting go drops it, and a quick tap opens the story it landed on. Sliding the finger
+more than 12px is scrolling, so it cancels the raise — the browser's own `pointercancel`
+does this once a pan starts, and the movement check catches a slow drag before the pan
+does. `pointerleave` is ignored for touch, because a finger lifting fires it immediately
+and would undo the raise.
+
+Two things that are easy to get wrong here. Chrome delivers a `click` after a long press,
+and the guard that suppresses the click after a tap is measured from the last touch, so a
+hold of more than 600ms outlives it and the story opens on release; the hold branch stamps
+`touchHandledAt` again on the way out. And the click handler must never run from a keyboard
+activation, where `clientX`/`clientY` are both 0 and would resolve the top-left of the frame.
 
 Because the gesture differs, the hint under the painting does too: `Rê để xem · Bấm để đọc`
-with a mouse, `Chạm để xem · Chạm lần nữa để đọc` on touch. The device is read from
-`pointer: coarse` rather than from `hover: hover`, because a browser can report no hover
-while a mouse sits in front of it (headless runs and some Linux sessions do), which would
-print the touch wording to a mouse user; the first real touch corrects it either way.
+with a mouse, `Giữ để xem · Bấm để đọc` on touch. The device is read from `pointer: coarse`
+rather than from `hover: hover`, because a browser can report no hover while a mouse sits in
+front of it (headless runs and some Linux sessions do), which would print the touch wording
+to a mouse user; the first real touch corrects it either way.
 
 ## Fidelity
 

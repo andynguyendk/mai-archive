@@ -128,38 +128,71 @@ export function attachPicker(stage, scene, els, onChoose = {}) {
     onChoose.onPick?.(it.o);
   }, true);
 
-  // Touch has no hover, so a first tap raises the object and a second tap on the same
-  // object opens it. Going straight to the reader, as this did, made the cut-out
-  // unreachable on phones and tablets: the whole hover state simply never appeared there.
-  let touchPick = null;
-  let touchDownAt = null;
+  // Touch has no hover, but a finger held on an object is a request to look at it: the
+  // earlier site showed the cut-out that way, and a tap that opens the story directly
+  // leaves the raised art unreachable. So a hold of 280ms raises the object, letting go
+  // drops it, and a quick tap still opens the story it landed on. Moving the finger more
+  // than 12px means the visitor is scrolling, not reading, and cancels the raise.
+  const HOLD_MS = 280;
+  let holdTimer = null;
+  let holdFrom = null;
+  let holdPick = null;
+
+  const cancelHold = () => {
+    if (holdTimer) clearTimeout(holdTimer);
+    holdTimer = null;
+    holdFrom = null;
+  };
 
   stage.addEventListener("pointerdown", (e) => {
-    touchDownAt = e.pointerType === "touch" ? { x: e.clientX, y: e.clientY } : null;
+    if (e.pointerType !== "touch") return;
+    if (e.target.closest(".chrome")) return;
+    const it = chooseAt(e.clientX, e.clientY);
+    if (!it) return;
+    touchHandledAt = Date.now();   // whatever this touch turns into, the click stands down
+    holdFrom = { x: e.clientX, y: e.clientY };
+    holdPick = it;
+    holdTimer = setTimeout(() => {
+      holdTimer = null;
+      setPicked(it);
+    }, HOLD_MS);
   });
 
   stage.addEventListener("pointerup", (e) => {
     if (e.pointerType !== "touch") return;
-    if (e.target.closest(".chrome")) return;
-    const from = touchDownAt;
-    touchDownAt = null;
-    // A drag is not a tap: scrolling the page must neither raise nor open anything.
-    if (!from || Math.hypot(e.clientX - from.x, e.clientY - from.y) > 12) return;
-    const it = chooseAt(e.clientX, e.clientY);
-    touchHandledAt = Date.now();      // the synthetic click that follows must stand down
-    if (!it) {
-      touchPick = null;
+    const held = holdPick && !holdTimer && holdFrom;   // the timer already fired: it was a hold
+    const from = holdFrom;
+    cancelHold();
+    holdPick = null;
+    if (held) {                        // letting go ends the peek; it does not open anything
+      // Chrome still delivers a click after a long press. The guard above it is measured
+      // from the last touch, so a hold of more than 600ms would outlive it and the story
+      // would open on release — exactly what the hold was meant to avoid.
+      touchHandledAt = Date.now();
       setPicked(null);
       return;
     }
-    if (touchPick === it) {           // second tap on the raised object: read it
-      touchPick = null;
-      setPicked(null);                // the reader dims the stage; a lift left under it reads as a stuck state
-      onChoose.onPick?.(it.o);
-    } else {                          // first tap: raise this object, drop any other
-      touchPick = it;
-      setPicked(it);
-    }
+    if (e.target.closest(".chrome")) return;
+    // A drag is not a tap: scrolling the page must neither raise nor open anything.
+    if (!from || Math.hypot(e.clientX - from.x, e.clientY - from.y) > 12) return;
+    const it = chooseAt(e.clientX, e.clientY);
+    if (!it) return;
+    touchHandledAt = Date.now();
+    onChoose.onPick?.(it.o);
+  });
+
+  // A slow drag may not have triggered the browser's own pan yet; without this the timer
+  // could still fire mid-swipe and flash a cut-out over a page that is scrolling.
+  stage.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "touch" || !holdFrom || !holdTimer) return;
+    if (Math.hypot(e.clientX - holdFrom.x, e.clientY - holdFrom.y) > 12) cancelHold();
+  });
+
+  // The browser fires these when the gesture is taken over (a scroll, a system sheet);
+  // without this the raise would stay on screen after the finger is gone.
+  stage.addEventListener("pointercancel", () => { cancelHold(); holdPick = null; setPicked(null); });
+  stage.addEventListener("contextmenu", (e) => {
+    if (e.target.closest("#stage, .stage")) e.preventDefault();   // long press is ours, not the browser's
   });
 
   return {

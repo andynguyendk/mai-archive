@@ -34,8 +34,8 @@ const NAV = {
 // since the first tap now raises an object to show its cut-out, "hover to look, click to
 // read" would be telling a phone user to do something impossible.
 const HINT = {
-  vi: { pointer: "Rê để xem · Bấm để đọc", touch: "Chạm để xem · Chạm lần nữa để đọc" },
-  en: { pointer: "Hover to look · Click to read", touch: "Tap to look · Tap again to read" },
+  vi: { pointer: "Rê để xem · Bấm để đọc", touch: "Giữ để xem · Bấm để đọc" },
+  en: { pointer: "Hover to look · Click to read", touch: "Hold to look · Tap to read" },
 };
 // Read the device from a capability that a desktop browser cannot fake wrongly. Media
 // queries alone are not enough: a browser can report no hover while a mouse sits in front

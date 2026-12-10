@@ -284,6 +284,9 @@ body {
    this, pressing and moving dragged a ghost of the artwork out of the painting. The
    stage is a fixed composition, so nothing in it should ever be draggable. */
 .obj, .obj img, #stage, #stage img { -webkit-user-drag: none; user-select: none; }
+/* A long press on the painting is the visitor asking to see a cut-out, so the browser's own
+   long-press affordances (the iOS callout and text selection) must not appear instead. */
+#stage { -webkit-touch-callout: none; -webkit-user-select: none; touch-action: pan-y; }
 
 .obj:hover, .obj:focus-visible, .obj.picked {
   transform: rotate(var(--rot)) scale(1.09);
