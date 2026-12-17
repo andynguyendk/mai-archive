@@ -5,12 +5,17 @@ author: Mai
 lang: en
 ---
 
-The Khmer call this scarf Cà Ma. The Vietnamese call it khăn chàng. The scarves come in different colours, and men and women tie them around their heads against the sun in different ways. A woman who has just given birth wraps it around her head, neck and ears to keep the wind off in the first months. When the child is bigger she uses the scarf to carry the baby on her chest, so the child lies close against the breast.
+The Vietnamese name for the Cambodian traditional scarf Krama is khăn chàng. The scarf plays a central role in Cambodian culture, but it also holds a deep significance for the Vietnamese minority in the Kingdom. Like their Khmer neighbours, the Vietnamese wear it on their head to block the sun; women wrap it around their head, neck and ears to protect them from the wind in the first months of pregnancy. And when babies are older, they use it to carry them on their chest, keeping them close to their mothers’ breast. The Vietnamese also use the krama to cook rice: Mrs. Năm Hải shared a recipe that had been passed down to her by her great-grandmother, who had fled from Vietnam to Cambodia during the so-called Láng Cháy unrest at the end of the 19th century<sup>1</sup>.
 
-Bà Năm Hải showed me the recipe for cooking rice with this scarf. She had it from her great-grandmother, who fled Vietnam for Cambodia during the Láng Cháy raids towards the end of the nineteenth century.
+The traditional Khmer krama thus features in the daily lives of the Vietnamese minority.
 
-When I laid the drawings above in front of a man, he told me that in 1975 he was still in his mother's womb while she was on the road to Vietnam, during the expulsion of the Vietnamese from Cambodia by the Khmer Rouge.
+Yet, it also carries histories of survival.
 
-His mother traded one khăn chàng scarf for a ride on an ox cart, because her belly was already big and walking was very hard for her. As soon as they reached Vietnam she gave birth to him under a clump of bamboo. Mother and child both fine. People around said she really was “dô mánh”, lucky and quick.
+In 1975, the Khmer Rouge started to expel Vietnamese people to Vietnam. A man recalled a story that his mother had told him. At the time, she was heavily pregnant with him, and she could not walk. Her belly was too big. She thus exchanged her krama for a ride on a cart. As soon as she arrived in Vietnam, she gave birth under a bamboo bush. Both mother and child were healthy. To his mother, the krama carried the memory of forced displacement, but also survival and new life – the life of her son.
 
-His mother named him Dô. Later, when he had his first son, he named the boy Mánh.
+<div class="notes">
+<span class="notes-head">Notes</span>
+<ol>
+<li>We could yet find any official record of this event. According to villagers, it refers to a violent incident that broke out near the border and caused many Vietnamese civilians to flee to Cambodia.</li>
+</ol>
+</div>

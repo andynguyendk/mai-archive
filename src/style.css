@@ -396,6 +396,32 @@ dialog::backdrop {
   font-style: italic;
 }
 .dlg-body a { color: inherit; text-underline-offset: 3px; }
+.dlg-body sup { font-size: 0.68em; vertical-align: super; line-height: 0; }
+/* Sources collected at the foot of a story, set apart by a rule so they read as an
+   appendix to the text rather than another paragraph of it. */
+.dlg-body .notes {
+  margin: 2.2em 0 0;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--line);
+  font: 400 0.8rem/1.55 var(--f-ui);
+  color: #6b5f50;
+}
+.dlg-body .notes-head {
+  display: block;
+  font: 600 0.68rem/1 var(--f-ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.8em;
+}
+.dlg-body .notes ol { margin: 0; padding-left: 1.3em; }
+.dlg-body .notes li { margin: 0 0 0.55em; overflow-wrap: anywhere; }
+/* The lullabies: one set of lines per verse, hung off the same rule as a quote. */
+.dlg-body p.verse {
+  margin: 0 0 1.7em;
+  padding-left: 1em;
+  border-left: 2px solid var(--line);
+  line-height: 1.8;
+}
 
 .hint {
   position: fixed;
@@ -526,6 +552,25 @@ dialog::backdrop {
 .about p { margin: 0 0 1.05em; }
 .about .ab-team, .about .ab-about { min-width: 0; }
 .about ul.team { list-style: none; margin: 0; padding: 0; }
+.about ul.team li .role {
+  display: block;
+  font: 400 0.68rem/1.6 var(--f-ui);
+  letter-spacing: 0.06em;
+  opacity: 0.8;
+}
+/* Who did what. Sits under the names, quieter than them, one line per credit. */
+.about ul.creds { list-style: none; margin: 1.8em 0 0; padding: 0; }
+.about ul.creds li { font: 400 0.82rem/1.8 var(--f-ui); }
+.about ul.creds .what { opacity: 0.72; }
+.about .bio { margin: 0 0 1.5em; }
+.about .bio h3 {
+  font: 600 0.98rem/1.4 var(--f-about);
+  letter-spacing: 0.01em;
+  margin: 0 0 0.35em;
+}
+.about ul.thanks { margin: 0 0 1.3em; padding-left: 1.1em; }
+.about ul.thanks li { margin: 0 0 0.65em; }
+.about .contact { margin-top: 2em; }
 .about ul.team li {
   font: 400 clamp(1.05rem, 1.5vw, 1.35rem)/1.9 var(--f-about);
   letter-spacing: 0.01em;

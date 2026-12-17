@@ -5,34 +5,20 @@ author: Mai
 lang: en
 ---
 
-From the sixth lunar month the water in the Tonle Sap starts to rise, and that is when the fish swim into the thickets to spawn.
+Around the sixth or seventh lunar month, when the waters of Tonle Sap begin to rise, fish swim into the thickets to spawn. In places like Mo Ghiệp and Bưng Xờ Tút the landscape is thick with forests, tangled undergrowth, and a network of canals. In the past, Vietnamese people used to spend their days in elevated, leaf-covered shelters called tum.
 
-Mo Ghiệp and Bưng Xờ Tút are forest country, full of thickets and channels, with no big river. It is the country of the people who once sat in the tum.
+Venturing into the forest, they carried a wooden fish carved from cà chắc (Shorea obtusa) or cứt mọt (Zollingeria dongnaiensis) timber as a decoy to lure the cá bông fish – or giant snakehead. They built their tum on large trees with sturdy branches and thick foliage, making sure that their shadow would not reflect on the water and betray their presence. They then tied the wooden decoy to a fishing line and lowered it into the water as bait. From their shelter, these hunters would wait, armed with a five-pronged spear. Some mimicked bird sounds, as cá bông are known to be drawn to birds - especially egrets. They follow their calls because smaller fish feed on their droppings.
 
-They went into the forest carrying a decoy fish carved from Cà Chắc or Cứt Mọt wood, a wood that sinks in water, and used it as bait to draw in the Bông fish.
+When a cá bông swam within range, the hunters struck. The spear had 5 points, like the fingers of a hand; it could snag two or more fish at once. A single person could sometimes catch 100 kilograms of fish in a day.
 
-They chose a big forest tree with strong branches that were easy to sit on, then built a tum roofed thickly with leaves so their shadow would not fall on the water. Underneath the tum they braced a few poles to sit on steady.
+Cá Bông are a particularly fierce predatory fish also known as ‘tigers of the water’: “once they’ve spawned, they are more protective than a tiger. No other fish would dare come near them to steal their eggs.”
 
-The wooden fish was tied to a line and let down into the water as bait. They sat inside the tum with a five-pronged spear and waited.
+> “They are incredibly devoted to their young; even if they’re speared and left covered in wounds, they won’t abandon them—they’ll circle right back.” Many people avoid this line of work because “they’re afraid of spearing a fish that’s tending to its brood; if you hit the parent, the whole school of young is left to fend for itself.”
 
-When the Bông fish swam into range, the person sitting above drove the spear down hard.
+A man explained, “It’s a sinful trade, because you’re deceiving someone.”
 
-> “A man could spear a hundred kilos of fish in a day. The boat sat quiet there, spear and throw it in the boat, spear and throw it in the boat. Five prongs on the spear, like the fingers of my hand, and one strike might catch two fish, điệp fish, bông fish and so on. Nine, ten years ago, when there was still forest, you would still see people sitting in the tum. Now you do not see it any more.”
+> “Deceiving whom?”
 
-Some people drew the fish in by imitating the calls of the bìm bịp, the coucal and the stork. The Bông fish was especially fond of the stork's call. Wherever the stork called, the Bông fish turned up. It followed the stork because it knew small fish would gather there to eat the stork's droppings.
+> “The fish.”
 
-The Bông fish is famously savage. People call it the water tiger. A ten-kilo Bông fish is said to be as thick as an adult's thigh.
-
-> “In the fifth and sixth months, when the water comes up, it goes into the thicket, into the water hyacinth, into the flooded grass, and it makes its nest and spawns. Once it has spawned, that is certain. It guards its young more than a tiger does. No fish can come near and nibble at its eggs.”
-
-> “It dotes on its young. Stabbed all over its body and it will not leave. It keeps coming back.”
-
-Many people did not want to work this way, because they were “afraid of spearing a fish that is leading its young, and then it abandons the whole brood”.
-
-One man said to me: “That work is full of sin, because you deceive them.”
-
-“Deceive who?” I asked.
-
-“Deceive the fish.”
-
-Today the practice of sitting in the tum no longer exists, because the forest is finished and there are not as many fish as before. It is one of many trades banned on the Tonle Sap and along the rivers around it.
+Until about ten years ago, you could still see people waiting and hunting in their tum around their floating villages – a practice that became known as ngồi tum. Yet, this is no longer the case. Forests have been decimated, and fish are no longer as abundant as in the past. Ngồi Tum is also one of the fishing methods now banned by the Cambodian government, contributing to the erosion of the knowledge, practices, and livelihoods of Vietnamese fishing communities.

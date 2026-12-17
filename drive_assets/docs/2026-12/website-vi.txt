@@ -1,0 +1,411 @@
+﻿Giữa dòng
+Dự án lưu trữ số
+
+
+“Giữa dòng” kể những câu chuyện của các cộng đồng người Việt không quốc tịch tại Campuchia. Người Việt đã sinh sống tại Campuchia hàng trăm năm. Tài liệu lưu trữ từ thời Pháp thuộc ghi nhận sự hiện diện của những cộng đồng dân cư đông đảo ngay từ cuối thế kỷ XIX. Họ đã trải qua những đợt cưỡng bức lao động, những cuộc tàn sát và trục xuất dưới các chế độ Lon Nol và Khmer Đỏ, rồi trở lại gây dựng cuộc sống giữa những biến động chính trị thời hậu chiến. Dẫu vậy, trong các diễn ngôn chính trị và công chúng, người Việt vẫn bị xem là dân nhập cư, là những Kẻ Ngoại Cuộc.
+Lưu trữ này mong muốn đưa những lịch sử bên lề và bị đẩy ra bên lề của người Việt tại Campuchia trở lại bề mặt, đặt những trải nghiệm từng bị vùi lấp, xóa bỏ hay bỏ qua trong các diễn ngôn chính thống trở vào trung tâm. Lưu trữ tiếp cận những lịch sử ấy qua vật dụng, ký ức, cảnh quan và âm thanh của đời sống thường nhật, qua đó làm lung lay ranh giới giữa “Lịch sử” và đời thường. Kết quả ở đây là một lưu trữ có độ mở, không tuân theo trình tự thời gian tuyến tính, nơi những mảnh tư liệu rải rác ghi lại dấu vết của cả quá khứ lẫn hiện tại.
+Các chất liệu trình bày ở đây là từ hơn mười năm nghiên cứu, bao gồm nghiên cứu độc lập và cộng tác, cùng các cộng đồng người Việt tại Biển Hồ. Chúng tôi cũng trở lại nhiều lần với những phác hoạ và bản thảo để lắng nghe ý kiến và góp ý của người dân. Trong chừng mực có thể, chúng tôi giữ nguyên lời kể của họ qua các trích dẫn trực tiếp. Trong bản tiếng Việt, một số mục thể hiện cách nói địa phương trong cách sử dụng danh từ, động từ hay cách đặt câu. Đôi khi đó là dấu vết của văn hóa miền Tây Nam Bộ. Những khi khác, nó cho thấy sự giao thoa với văn hóa Khmer – kết quả một lịch sử lâu dài của những cuộc dịch chuyển, gặp gỡ và chuyển biến văn hóa.
+Chúng tôi cũng đưa vào đây những mẩu chuyện và trải nghiệm của chính mình, như một cách ghi nhận sự hiện diện và những can dự của chúng tôi trong quá trình hình thành lưu trữ này. Vì vậy, lối viết có chút ngổn ngang: một số mục thiên về cung cấp thông tin hoặc mang tính báo chí, trong khi những mục khác mang tính cá nhân hơn, được trích từ nhật ký và ghi chép của chúng tôi. Thay vì cố gắng sắp xếp mọi thứ theo một trật tự và lối viết nhất quán, chúng tôi chọn đón nhận tính đa thanh của lưu trữ.
+Những gì được trình bày ở đây không nhằm tạo nên một hồ sơ tư liệu hoàn chỉnh, mà là một thực thể sống. Chúng tôi hy vọng nó sẽ tiếp tục mở rộng và chuyển biến theo thời gian, để ngày càng có nhiều người góp tiếng nói của mình vào đó.
+
+
+ĐỘI NGŨ THỰC HIỆN:
+* Đồng nghiên cứu & Giám tuyển: 
+   * Lucrezia Canzutti:
+Tiến sĩ Lucrezia Canzutti hiện là Nghiên cứu viên (Research Fellow) tại Khoa Nghiên cứu Chiến tranh, Đại học King’s College London. Hướng nghiên cứu của bà tập trung khảo sát các vấn đề xoay quanh biên giới và di cư, tri thức và sự phi tri thức (non-knowledge), công nghệ, cũng như dữ liệu và công tác lưu trữ. Phương pháp luận của Lucrezia tích hợp đa dạng các tiếp cận định tính, bao gồm dân tộc học, nghiên cứu tư liệu lưu trữ, lịch sử truyền khẩu và thực hành sáng tạo. Với định hướng nghiên cứu liên ngành và gắn kết cộng đồng (engaged research), bà thường xuyên cộng tác với các nghệ sĩ, nhà thực hành văn hóa – xã hội và các tổ chức phi chính phủ. Hiện nay, Lucrezia đang hoàn thiện công trình chuyên khảo đầu tay mang tựa đề The making of Statelessness: (Im)mobility and the Politics of Erasure in Cambodia (tạm dịch: Quá trình kiến tạo tình trạng phi quốc tịch: Tính (bất) dịch chuyển và chính trị của sự xóa bỏ tại Campuchia).
+   * Nguyễn Thị Thanh Mai: 
+Nguyễn Thị Thanh Mai thực hành với nhiều chất liệu khác nhau như tranh vẽ, sắp đặt, phim tài liệu, video art và báo chí để làm nổi bật những vấn đề trải dài từ tự sự cá nhân đến những chủ đề rộng hơn về lịch sử và di cư. Các tác phẩm của cô đan xen giữa nghiên cứu và thử nghiệm, tư liệu và trí tưởng tượng. Khám phá những chủ đề đa dạng như cơ thể, nữ tính, lịch sử, hậu chiến và di cư, các tác phẩm nghệ thuật của Mai là những mảnh ghép rời rạc, hé mở góc nhìn vào bối cảnh xã hội mà cô đang sống và say mê khám phá. Tốt nghiệp Thạc sĩ Mỹ thuật tại Đại học Mahasarakham, Thái Lan (2012), Mai hiện là giảng viên tại Đại học Nghệ thuật, Đại học Huế. Cô đã nhận được Giải thưởng Pollock Krasner Foundation năm 2014 và Giải thưởng Nghệ sĩ Xuất sắc năm 2021 từ The Factory.
+* Biên dịch: Lêna Bùi
+* Biên tập: Trà Nguyễn
+* Trợ lý biên tập: Ngọc Phụng
+* Minh hoạ: Nguyễn Đức Đạt, Nguyễn Kim Tố Lan
+* Thiết kế Âm thanh: Đào Tùng
+* Thiết kế website & Đồ hoạ: Uyên Minh
+* Phát triển website: Andy
+ĐƠN VỊ TÀI TRỢ:
+* Dự án được thực hiện với nguồn tài trợ từ Leverhulme Trust (ECF-2022-558) và Quỹ UKRI cho Nghiên cứu hợp tác (UKRI Participatory Research Acceleration Fund).
+CHÂN THÀNH CẢM ƠN:
+* Quỹ Hỗ trợ Di chuyển (chương trình trọng tâm của Mạng lưới các Không gian Nghệ thuật & Xã hội – châu Á, được Mekong Cultural Hub khởi xướng và do Heritage Art Space triển khai tại Việt Nam) đã hỗ trợ nghệ sĩ Thanh Mai trong các chuyến đi điền dã để thu thập thêm dữ liệu cho lưu trữ này. 
+* Goethe-Institut Thành phố Hồ Chí Minh đã hỗ trợ sự kiện công bố dự án lưu trữ Giữa dòng tại Trà Vinh, Việt Nam.  
+* Chúng tôi xin gửi lời cảm ơn sâu sắc đến cộng đồng người Việt tại Campuchia vì sự tử tế, tấm lòng hào phóng và niềm tin mà bà con đã dành cho chúng tôi khi chia sẻ những câu chuyện làm nên linh hồn của kho lưu trữ này.
+LIÊN HỆ: afloat.archive@gmail.com
+
+
+
+
+Các câu chuyện viết bởi Lu
+1. Nước
+Các cộng đồng người Việt đã sống cùng-trên⁠1 mặt nước qua nhiều thế hệ. Những ghi chép từ cuối thế kỷ XIX mô tả các khu dân cư người Việt “quần tụ thành cả những làng trên sông […] hình thành những cộng đồng dân cư lớn”. Từ lâu, nước đã định hình nhịp sống và sự dịch chuyển của các cộng đồng sống nổi, những người nương theo dòng nước và luồng di cư theo mùa của cá mà tổ chức đời sống của mình.
+Những nhịp sống ấy bị xáo trộn đáng kể khi chính quyền Campuchia bắt đầu cưỡng chế di dời tất cả các cộng đồng sống nổi lên bờ.
+Năm 2015, chính quyền công bố kế hoạch di dời các cộng đồng tại một số tỉnh, nằm trong chủ trương rộng hơn nhằm “làm đẹp” các đô thị và đường thủy của Campuchia. Kế hoạch này sau đó phát triển thành một chiến dịch toàn quốc, bắt đầu từ năm 2018 và được đẩy mạnh trong thời gian chuẩn bị cho Đại hội Thể thao Đông Nam Á năm 2023. Tại hầu hết các tỉnh của Campuchia, các cộng đồng đã chịu ảnh hưởng của chiến dịch này hoặc đã nhận được thông báo phải di dời trong vài năm tới. Cùng với những hạn chế trong việc đánh bắt cá, nhiều người Việt cho rằng việc cưỡng chế di dời là một cách để đẩy họ ra khỏi Campuchia. Một người lớn tuổi trong làng kể với chúng tôi:
+“Khi người ta lấy đi nguồn cá, ngay cả người Khmer cũng nói là người ta triệt đường sống của người Việt rồi. Người ta chỉ muốn mình đi, về lại Việt Nam thôi.”
+Việc cưỡng chế di dời không chỉ đe dọa nguồn sinh kế chính của các cộng đồng người Việt mà còn làm xáo trộn các mối quan hệ xã hội, các hệ sinh thái và quan niệm về thế giới gắn liền với đời sống trên mặt nước. Không biết bao nhiêu lần, chúng tôi nghe người dân nói rằng họ không biết “sống trên bờ như thế nào”. Ban đầu, họ kể về những chuyện tưởng chừng nhỏ nhặt trong đời sống thường ngày, như chạy xe máy hay làm ruộng. Nhưng càng trò chuyện, họ càng kể cặn kẽ về con nước, dòng chảy và các loài cá – tất cả những gì họ am hiểu về đời sống dưới nước mà lại không biết về đời sống trên bờ. Vốn hiểu biết sâu sắc về hệ sinh thái sông Mekong và Biển Hồ, được truyền từ đời này sang đời khác, nay không còn hữu dụng trên bờ. “Rồi mình biết dạy con cái mình cái gì?”
+Những mối dây gia đình và cộng đồng cũng bị xáo trộn khi đời sống cứ phải tháo ra rồi chắp lại ở những nơi tái định cư khác nhau. Cùng với đó là những xáo trộn trong các thực hành văn hóa, tín ngưỡng và những nếp sống nương theo dòng⁠2.
+Điều bị đe dọa trong những cuộc cưỡng chế di dời này không chỉ là kế sinh nhai, mà còn là chính khả năng kiến tạo đời sống.
+—------
+Footnote cho mục 1:
+1 Chann, Sopheak, et al. "Disorientations: The political ecology of “displacing” floating communities from Cambodia's Tonle Sap Lake." Antipode 56.5 (2024): 1535-1559. https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024
+2  Tlđd.
+________________
+
+
+2. Cá
+Khi những cộng đồng người Việt đầu tiên đến Campuchia sinh sống, nguồn cá ở Biển Hồ và sông Mekong vô cùng dồi dào. Dòng chảy của sông Tonlé Sap đổi chiều hai lần mỗi năm. Vào mùa mưa, khi nước sông Mekong dâng cao, dòng nước đổ ngược cá và dưỡng chất vào Biển Hồ. Nhịp lũ theo mùa này khiến diện tích mặt hồ mở rộng gấp sáu lần so với mùa khô, làm ngập những cánh rừng xung quanh, tạo nên môi trường sinh sản và kiếm ăn thiết yếu cho các loài cá. Hiện tượng độc đáo này khiến Biển Hồ trở thành một trong những ngư trường có sản lượng cao nhất thế giới, và cũng là một trong những lý do nhiều người Việt trở lại Campuchia sau thời Khmer Đỏ. Nguồn thủy sản dồi dào của Campuchia giúp họ nuôi sống gia đình và có thu nhập cao hơn nhiều so với những gì họ có thể kiếm được ở Việt Nam, nơi người dân còn chật vật mưu sinh giữa những đổ nát sau cuộc chiến tranh chống Mỹ.
+Tuy nhiên, trong những năm gần đây, nguồn cá đã suy giảm nghiêm trọng. Một số loài trở nên rất hiếm hoặc đã biến mất hoàn toàn, đặc biệt là các loài cá có kích thước lớn như cá hô, cá tra dầu hay cá lóc bông.
+Chính quyền quy trách nhiệm cho các cộng đồng ngư dân về sự suy giảm đa dạng sinh học, viện dẫn tình trạng đánh bắt quá mức và những tác động của các làng nổi lên môi trường. Nhiều diễn ngôn về sắc tộc và môi trường được đan kết và huy động để biện minh cho những hạn chế trong việc đánh bắt cá và việc cưỡng chế di dời hàng loạt các làng nổi lên bờ. Cả hai đều làm xáo trộn sinh kế và nếp sống của người Việt.
+Trái lại, chính quyền xem nhẹ hoặc thẳng thừng phủ nhận những hệ quả về môi trường của các dự án phát triển và khai thác thương mại quy mô lớn, như việc xây dựng các đập thủy điện và khai thác cát.
+Hiện nay, mỗi năm có hơn 100 triệu tấn cát được khai thác từ sông Mekong, gây sạt lở nghiêm trọng hai bên bờ sông⁠1 và đặt hệ sinh thái trước “mối đe dọa mang tính tồn vong”. Việc xây dựng các đập thủy điện ở thượng nguồn sông Mekong và trên các phụ lưu cũng được xác định là một trong những nguyên nhân chính làm biến đổi chế độ thủy văn, ảnh hưởng đến quy luật lũ và bóp nghẹt “nhịp” của Biển Hồ.
+—------
+Footnote cho mục 2:
+1 Flynn, Gerald, và Vutha Srey. "Mining the Mekong: Land and livelihoods lost to Cambodia’s thirst for sand." Mongabay, ngày 17 tháng 8 năm 2022. https://news.mongabay.com/2022/08/mining-the-mekong-land-and-livelihoods-lost-to-cambodias-thirst-for-sand/ 
+________________
+
+
+3. Cửa
+Năm 2018, chính quyền Campuchia phát động một chiến dịch toàn quốc nhằm cưỡng chế di dời các cộng đồng sống nổi, mà đại đa số là người gốc Việt. Chiến dịch được đẩy mạnh trong thời gian chuẩn bị cho Đại hội Thể thao Đông Nam Á năm 2023, với danh nghĩa bảo vệ môi trường và “làm đẹp” các đô thị và đường thủy của Campuchia.
+Tại một số cộng đồng, lực lượng chức năng Campuchia đã sử dụng bạo lực trong quá trình cưỡng chế di dời.
+Cảnh sát phá dỡ nhà nổi của người Việt hoặc buộc người dân phải tự tháo dỡ nhà mình. Họ dùng cưa máy cắt cột nhà, dùng búa đập mái, cắt dây điện, phá hủy lưới đánh cá và lồng nuôi cá. Những người Việt tìm cách ghi lại hành vi bạo lực của cảnh sát bị đập phá điện thoại và đe dọa bắt giữ. Không còn nhiều bằng chứng⁠1 về những hành vi bạo lực của cảnh sát trong các cuộc cưỡng chế di dời. Tuy nhiên, dấu vết thì không ít.
+Cánh cửa này là một trong số đó. Nó ghi dấu cả sự bạo liệt của những cuộc cưỡng chế di dời lẫn sức sống bền bỉ của những người phải trải qua chúng.
+Sau khi cảnh sát rời đi, các gia đình người Việt thu nhặt những gì còn sót lại từ căn nhà của mình – cột nhà, cánh cửa, mái nhà, khung cửa sổ – để dựng nhà mới trên bờ. Những mảnh vỡ của căn nhà cũ trở thành vật liệu dựng nên căn nhà mới. Trước những nỗ lực liên tiếp nhằm bứng họ khỏi nơi đã bén rễ và “đẩy họ đi”, người Việt vẫn không ngừng sửa sang, dựng lại và bén lại, để (tái) xác lập Campuchia là quê nhà của mình.
+—------
+Footnote cho mục 3:
+1 Ben, Sokhean. "In Pictures: More floating villages demolished in Phnom Penh." Khmer Times, ngày 12 tháng 6 năm 2021. https://www.khmertimeskh.com/50872985/in-pictures-more-floating-villages-demolished-in-phnom-penh/
+________________
+
+
+4. Lưới đánh cá
+Trong thập kỷ qua, Chính phủ Campuchia đã đẩy mạnh các biện pháp ngăn chặn nạn đánh bắt cá trái phép. Các lực lượng đặc nhiệm liên ngành gồm quân đội Campuchia và chính quyền địa phương đã tiến hành tuần tra, bắt giữ, triệu tập ngư dân để thẩm vấn và tiêu hủy ngư cụ. Các cộng đồng người gốc Việt là đối tượng chịu ảnh hưởng nặng nề nhất từ các chiến dịch này, khi phải đối mặt với sự giám sát và sách nhiễu thường xuyên từ phía chính quyền Campuchia. Trong nhiều trường hợp, ngư dân bị chặn bắt hoặc truy đuổi chỉ vì những dấu hiệu cho thấy gốc gác Việt như đội nón lá, chứ không hề dựa trên bất kỳ bằng chứng thực tế hay nghi ngờ nào về việc họ đánh bắt trái phép. Chính quyền thường cắt phá hoặc tịch thu lưới đánh cá của họ, khiến việc duy trì nghề chài lưới vốn đã nuôi sống các gia đình người Việt qua nhiều thế hệ ngày càng trở nên khó khăn và tốn kém.
+________________
+
+
+5. Tập hồ sơ nhựa đựng giấy tờ tùy thân
+Ghi chép của Lucrezia Canzutti, tháng 6 năm 2016
+Khi chúng tôi ngồi ở gian trước trong căn nhà nổi của ông Đào, ông mang ra một tập hồ sơ bằng nhựa đựng đầy giấy tờ – cả cũ lẫn mới, bản gốc lẫn bản sao, được ông cẩn thận thu thập và ép nhựa để chống nước. Ông trải chúng ra sàn gỗ rồi bắt đầu sắp xếp theo trình tự thời gian: một tờ “Lăn Tay” (giấy tờ nhập cư) từ thời chính quyền Sihanouk, một giấy xác nhận tình trạng tạm trú từ năm 1980, một thẻ căn cước Campuchia từ năm 1985, thẻ cử tri  từ 1992 - 1998, sổ gia đình và sổ cư trú, rồi lại đến các giấy tờ nhập cư khác và một lá thư gần đây từ chính phủ thông báo rằng ông đã được đăng ký là “người nhập cư nước ngoài” tại Campuchia.
+Trước năm 2018, bộ sưu tập giấy tờ của ông Đào là hình ảnh quen thuộc trong các gia đình người Việt. Mặc dù tình trạng không quốc tịch thường bị đánh đồng với việc không có giấy tờ tùy thân, người Việt tại Campuchia trên thực tế đã nhiều lần được cấp giấy tờ, cấp lại giấy tờ và phân loại (lại) nhiều lần về mặt hành chính. Các gia đình người Việt kể rằng trong suốt cuộc đời mình, họ đã nhiều lần phải “làm” các loại giấy tờ khác nhau, dù không phải lúc nào họ cũng biết rõ mục đích của chúng là gì. Sự chồng chéo về mặt giấy tờ và tư cách pháp lý của người gốc Việt phản ánh rõ nét những bất nhất, mâu thuẫn và biến động trong cách nhà nước Campuchia phân loại cộng đồng thiểu số này qua các thời kỳ: chỉ trong vòng năm thập kỷ, người Việt đã đi từ tư cách người nhập cư, đến được cấp quốc tịch Campuchia dưới chế độ Cộng hòa Nhân dân Campuchia (PRK) do Việt Nam hậu thuẫn, rồi lại bị "giáng cấp" xuống tư cách người nhập cư nước ngoài dưới thời Hun Sen.
+Năm 2017, chính phủ Campuchia tuyên bố tịch thu và vô hiệu hóa toàn bộ giấy tờ Campuchia cũ, với lý do chúng đã được cấp “không đúng quy định” cho người Việt. Động thái này được xem như một bước đi cần thiết nhằm giải quyết các vấn đề nhập cư và “ngăn chặn những hoạt động chính trị dân tộc chủ nghĩa”⁠1 mà các đảng đối lập sử dụng để công kích chính phủ. Chiến dịch dẫn đến việc thu hồi giấy tờ của 69.957 “công dân nước ngoài”, trong đó có 69.878 người là người gốc Việt. Việc sở hữu các giấy tờ cũ, bao gồm cả thẻ căn cước công dân Campuchia, bị coi là bất hợp pháp. Bất kỳ ai bị phát hiện vẫn sử dụng những giấy tờ này đều có nguy cơ bị bắt giữ và phạt tiền. Đổi lại, khi người Việt việc giao nộp những giấy tờ từng chứng minh sự hiện diện lâu đời của họ tại Campuchia cũng như quyền được mang quốc tịch Campuchia, người Việt được cấp "thẻ thường trú" – loại "thẻ vàng" bằng nhựa (theo cách gọi thông thường) ghi nhận người sở hữu là “người nhập cư nước ngoài”.
+Trái với tên gọi, các thẻ thường trú không có giá trị vĩnh viễn: chúng phải được gia hạn lại hai năm một lần với mức phí lên tới 60 USD – một khoản tiền khổng lồ đối với các hộ gia đình có thu nhập trung bình chỉ 5 USD mỗi ngày. Khi mới ban hành loại thẻ này, chính quyền Campuchia thông báo với các làng người Việt rằng họ sẽ cần gia hạn thẻ thường trú ba lần trong tổng cộng sáu năm, và đến năm thứ bảy, người dân sẽ đủ điều kiện nộp đơn xin nhập quốc tịch. Tuy nhiên, gần mười năm trôi qua, cộng đồng người Việt vẫn tiếp tục bị buộc phải gia hạn thẻ thường trú. Thay vì mở ra con đường nhập quốc tịch, việc thay thế các giấy tờ trước đây bằng thẻ thường trú đã xóa bỏ dấu tích về sự hiện diện lâu đời của cộng đồng này tại Campuchia, đồng thời đóng khung họ vào thân phận "người nhập cư".
+—------
+Footnote cho mục 5:
+1 "Govt Immigration Campaign to Stop Anti-Ethnic Vietnamese Nationalism." The Cambodia Daily, ngày 14 tháng 7 năm 2020.https://english.cambodiadaily.com/2020/07/14/govt-immigration-campaign-to-stop-anti-ethnic-vietnamese-nationalism/
+________________
+
+
+6. Tiền giấy Đông Dương
+Vào cuối thế kỷ XIX, người Pháp đã phát hành một loại tiền tệ mới, dự định lưu hành trên toàn bộ các xứ thuộc địa Đông Dương. Tờ tiền mệnh giá 100 đồng (piastre) khắc họa hình ảnh ba người phụ nữ trong trang phục truyền thống của Lào, Campuchia và Việt Nam. Thỉnh thoảng, chúng tôi bắt gặp những tờ tiền cũ này trong nhà của những người Việt ở đây. Chúng được cất giữ cẩn thận trong các tập hồ sơ hoặc trưng bày trong tủ kính. Chúng đã được truyền lại qua nhiều thế hệ, sống sót qua những bạo loạn, các cuộc di dời và cả thời kỳ bãi bỏ tiền tệ dưới chế độ Khmer Đỏ.
+Những ký ức về thời kỳ Pháp thuộc hiếm khi được nhắc đến trong các cộng đồng mà chúng tôi ghé thăm. Tuy nhiên, có một câu chuyện thuộc thời kỳ này xảy ra tại núi Kaep, tỉnh Kampong Chhnang mà chúng tôi từng được nghe kể như sau:
+““Kaep” có nghĩa là “con ếch”: ngọn núi được đặt tên theo một tảng đá có hình dáng giống con ếch nằm trên đỉnh núi. Người già kể rằng ngày xưa, trên đầu con ếch có gắn một viên ngọc bích. Vào ngày rằm tháng Bảy, khoảng dịp lễ Vu Lan, con ếch sẽ cất tiếng kêu vào ban đêm. Khi người Pháp đến, họ để mắt đến viên ngọc ấy. Bằng một con dao thần, họ đã khoét lấy viên ngọc ra khỏi đầu con ếch, để lại một hốc rỗng. Kể từ đó, con ếch không bao giờ cất tiếng kêu nữa.”
+Câu chuyện đảo ngược cái nhìn thực dân khi khắc họa người Pháp là những kẻ xảo quyệt và trộm cắp – những đặc tính mà chính thực dân Pháp từng dùng để mô tả người Việt như một phần trong chiến lược chia để trị của họ. Tại Campuchia, thực dân Pháp trên thực tế đã cổ xúy cho định kiến về "người Việt bẩn thỉu, gian tham" luôn tìm cách "nuốt chửng” lãnh thổ Campuchia. Các câu chuyện như vậy góp phần quan trọng trong việc nuôi dưỡng tâm lý và tái tạo những diễn ngôn ghét bỏ người Việt vốn vẫn dai dẳng cho đến tận ngày nay.
+________________
+
+
+7. Cái lu lớn
+Tại các khu tái định cư hẻo lánh, các cộng đồng người Việt bị hạn chế trong việc tiếp cận được nguồn nước sạch. Dù được phép đào giếng, nhưng số lượng giếng rất ít và thường không thể sử dụng được do nhiễm phèn nặng. Vì vậy, các gia đình đã bắt đầu làm những cái lu nước theo kiểu truyền thống của người Campuchia để hứng và trữ nước mưa, phục vụ việc ăn uống, nấu nướng và giặt giũ.
+________________
+
+
+8. Võng
+Năm 2018, chính phủ Campuchia bắt đầu chiến dịch di dời hàng loạt các cộng đồng sống nổi lên bờ. Trong nhiều trường hợp, các cộng đồng người Việt bị cưỡng chế di dời mà không có nơi nào để đi. Ở những trường hợp khác, họ bị đưa đến các khu vực hẻo lánh, cách xa sông nước, đồng nghĩa với việc bị tách khỏi nguồn sinh kế chính của mình. Cựu Báo cáo viên Đặc biệt của Liên Hợp Quốc Rhona Smith từng ghi nhận1 sự bất bình đẳng rõ nét trong chính sách di dời: các khu tái định cư dành cho cộng đồng người Việt kém xa về mức độ đầu tư và nguồn lực so với nơi ở mới của các cộng đồng nhà nổi người Khmer và người Chăm. 
+Tại một số tỉnh, những gia đình người Việt xoay xở bám trụ được ở gần sông lại bị bố trí vào những khu vực ngập lụt rất cao. Khi mực nước Biển Hồ dâng lên, toàn bộ ngôi nhà bị chìm trong nước, buộc người dân phải dựng những sàn gỗ tạm bợ để kê cao giường và đồ đạc. Trong những thời điểm ấy, chiếc võng trở thành nơi trú ngụ tạm thời, nơi người dân nằm chờ nước rút và chờ cho cuộc sống của họ được tiếp diễn.
+—------
+Footnote cho mục 8:
+1 Smith, Rhona. "Relocating Floating Communities in Cambodia: Kampong Chhnang." Human Rights Quarterly 43.2 (2021): 290-312. https://dx.doi.org/10.1353/hrq.2021.0019 
+________________
+
+
+9. Nồi đất
+Cuộc xung đột dọc biên giới giữa Thái Lan và Campuchia đã khơi dậy những ký ức về thời kỳ Khmer Đỏ cùng tất cả những đau thương mà giai đoạn ấy để lại. Khi dòng người tị nạn từ các vùng biên giới di chuyển vào sâu trong đất liền, những người Việt trong làng chứng kiến từng đoàn xe tải chở đầy những con người tuyệt vọng, không biết đến bao giờ mới được trở về quê hương. Những người Việt như trông thấy chính bản thân họ của năm mươi năm về trước.
+Họ giúp đỡ những người tị nạn trong khả năng của mình, bằng cách quyên góp lương thực hoặc những khoản tiền nhỏ. Nhưng đồng thời, họ cũng chuẩn bị cho khả năng chiến tranh xảy ra.
+Một cuộc đời gắn liền với những lần phải di dời đã khiến họ luôn sống trong trạng thái cảnh giác, sẵn sàng chạy nạn bất cứ lúc nào.
+Một bà cụ nhớ lại việc bà đã lập tức gom nhanh một túi quần áo ngay khi nghe tin về cuộc xung đột biên giới vào mùa hè năm 2025.
+Đến tháng 2 năm 2026, khi Mỹ tấn công Iran, bà một lần nữa chuẩn bị cho tình huống xấu nhất.
+Dự đoán rằng cuộc sống có thể trở nên khó khăn và đắt đỏ hơn trong những tháng tới, bà đã mua một cái nồi đất để có thể tiếp tục nấu ăn cho gia đình, trong trường hợp không còn nguồn cung cấp gas.
+Bà đã từng học cách nấu ăn bằng củi lửa trong những trại tị nạn.
+Lịch sử đã dạy bà cách sinh tồn.
+
+
+
+
+Các câu chuyện viết bởi Mai
+1. Cá gỗ
+Từ tháng 6 âm lịch, nước ở Biển Hồ bắt đầu dâng lên, đó là mùa cá bơi vào lùm đẻ trứng.
+Mo Ghiệp, Bưng Xờ Tút là xứ xở của rừng, với những lùm bụi, kênh rạch, ở đó không có sông lớn, là xứ của những người ngồi tum một thời.
+Họ vào rừng, mang theo 1 con cá mồi được đẽo từ gỗ Cà Chắc hoặc Cứt Mọt, một loại gỗ chìm được trong nước, nó được dùng làm mồi để nhử cá Bông.
+Họ chọn 1 cây rừng to với những nhánh cây chắc chắn dễ ngồi, rồi làm 1 cái tum phủ kín lá cây để bóng mình không bị hắt xuống nước. 
+Cá gỗ được buộc vào 1 sợi dây, thả xuống nước làm mồi nhử. Họ ngồi trong tum với một cây xà di và chờ đợi. 
+Khi cá Bông bơi vào đúng tầm ngắm. Người ngồi trên sẽ đâm mạnh xuống. 
+“Một người có khi đâm được 100 kí lô cá mỗi ngày. Xuồng đậu êm đó, đâm bỏ dô xuồng, đâm bỏ dô xuồng. Xà di 5 mũi, như bàn tay mình á, đâm 1 cái xộn, dính 2 con cũng có nữa, cá Điệp, cá Bông gì đó. Cách đây 9,10 năm trước còn rừng thì cũng có thấy ngồi tum, giờ không còn thấy nữa.”
+Một số người thu hút cá bằng cách giả tiếng kêu của Bìm Bịp, Cuốc, Cò. Cá Bông đặc biệt khoái tiếng kêu của Cò. Cò kêu ở đâu là cá Bông xuất hiện ở đó. Nó lần theo Cò vì biết sẽ có nhiều cá nhỏ tới đó để ăn cứt Cò.
+Cá Bông nổi tiếng dữ dằn, nó được gọi là cọp nước. Cá Bông 10 kí được mô tả to cỡ bắp đùi người lớn. 
+“Tháng 5, tháng 6 nước lên là nó dô lùm, dô bèo, dô bưng, rồi nó cắn ổ, nó đẻ. Nó đẻ là đảm bảo. Nó giữ con còn hơn là cọp á, không có con cá nào lại gần mà rỉa trứng của nó được đâu.”
+“Nó mê con nhất hạng, bị đâm tét mình mẩy rồi mà nó không bỏ, vẫn quày trở lại.” 
+Nhiều người không muốn làm nghề này vì “sợ đâm trúng con cá đang dắt con, đâm trúng rồi nó bỏ nguyên bầy con.”
+Một người đàn ông nói với tôi: “Làm nghề đó có tội lắm, vì gạt người ta.”
+“Gạt ai?” 
+“Gạt con cá á.”
+Ngày nay nghề ngồi tum không còn nữa, vì rừng đã kiệt, cá không nhiều như xưa. Đó cũng là một trong nhiều nghề bị cấm ở Biển Hồ cũng như trên hệ thống sông hồ quanh Tonlé Sap. 
+________________
+
+
+2. Khăn chàng
+Người Miên gọi khăn này là Cà Ma, còn người Việt thì gọi là Khăn Chàng. Khăn có nhiều màu khác nhau, được đàn ông và đàn bà cột đầu che nắng theo những cách khác nhau. Đàn bà bầu đẻ thì dùng để quấn quanh đầu, cổ và tai mình để tránh gió những tháng đầu, khi con lớn hơn, họ dùng khăn địu con trên ngực, cho con áp gần vú mẹ.
+Bà Năm Hải đã chỉ cho tôi công thức nấu cơm bằng cái khăn này. Bà được nghe lại từ bà cố nội, người đã chạy từ Việt Nam đến Campuchia trong nạn giặc Láng Cháy vào gần cuối thế kỉ 191.
+Khi tôi bày những bức tranh vẽ bên trên cho một người đàn ông. Anh kể năm 1975 anh đang nằm trong bụng mẹ khi bà đang trên đường đi Việt Nam trong đợt trục xuất người Việt khỏi Campuchia bởi Khmer Đỏ.
+Mẹ anh đã đổi 1 cái khăn chàng để xin đi nhờ 1 chiếc xe bò vì bụng bà đã to, đi lại rất vất vả. Vừa đến Việt Nam thì bà đẻ anh ngay dưới bụi tre. Mẹ tròn con vuông. Người dân quanh đó nói bà đúng là “dô mánh”.
+Mẹ đặt tên anh là Dô. Sau này khi có đứa con trai đầu tiên, anh đặt tên con là Mánh.
+—------
+Footnote cho mục 2:
+1 Chúng tôi vẫn chưa tìm ra tài liệu chính thức nào ghi nhận sự kiện này.Theo lời người dân địa phương, đây là một vụ bạo lực bùng phát gần khu vực biên giới, khiến nhiều người Việt phải chạy sang Campuchia lánh nạn. 
+________________
+
+
+3. Đinh búa,… 
+“Như thời gian trước, kim chỉ, lưỡi lam bàn đêm mình đâu có mua, mấy bà già hông có cho mua đâu nghe, may đồ bàn đêm cũng cấm nữa, ít khi may lắm, mấy bà già bả kĩ lắm. Đá lửa cũng không cho xài ban đêm đâu, mình xài hộp quẹt mà bằng đá lửa bàn đêm cũng không cho mua. Bởi đá lửa dùng để dô miệng người chết, bởi dậy không nên mua xài bàn đêm là ở chỗ đó. Còn bây giờ chết người ta để dàng dô miệng luôn. Còn kim chỉ mà mình mua bàn đêm thì cũng như mình mua để may đồ tang á, cần thì mới đi mua thôi, còn may đồ mặc thì không nên đi mua, cắt tóc bàn đêm mấy bà già cũng không cho cắt nữa, chải đầu bàn đêm cũng không cho chải nữa, bàn đêm là không cho cầm kéo.”
+Danh sách những thứ cần kiêng cử ở trên nếu kể thêm thì còn có xà bông cục, thứ dùng để trét bên trong quan tài; đinh, bù loong, ốc vít, rìu, rựa, những vật dụng để đóng quan tài. Ngày nay, những người đàn ông ở một số ngôi làng như Kampong Luong, Pursat, vẫn giữ thói quen dừng lại các công việc liên quan tới cưa, cắt, đóng đinh, vặn bù loong, ốc vít khi mặt trời sắp lặn.
+________________
+
+
+4. Nón lá
+Ghi chép của Mai, mùa hè năm 2024
+Trong một buổi chiều, khi ngồi cùng nhau trong National Archive of Cambodia, Lu đã chỉ cho tôi những hình ảnh đen trắng rất đẹp về sông nước Mekong. Chúng được chụp vào khoảng những năm 1960. Trong một số bức ảnh, thấp thoáng những người đội nón lá. Lu hỏi tôi: “Bạn có nghĩ đó là người Việt Nam không?”
+Câu trả lời đến với tôi 2 năm sau đó.
+Bà Út không quên được khoảng thời gian kinh hoàng những năm đầu 70, khi bà và những đứa trẻ con cùng xóm háo hức chạy ra coi máy bay. Những chiếc máy bay chuồn chuồn nối dài cả dây hai ba chục chiếc, sàn sạt trên bầu trời. Chiếc cuối cùng đã nã một loạt đạn xuống, mở đầu cho những ngày trốn chui trốn nhủi trong rừng sau đó. Nhiều gia đình không dám nấu cơm ban ngày vì sợ khói sẽ làm dấu cho máy bay tìm ra nơi ẩn nấp. 
+Trong thời kỳ Cộng Hoà Khmer của Lon Nol (1970-1975), Tonlé Sap là ranh giới giữa Khu 5 và Khu 6. Khu 5 như cách gọi của người dân: phía mặt trời lặn, là vùng của Lon Nol. Khu 6: phía mặt trời mọc, là vùng của Cộng Sản. Kampong Thom là một trong những khu vực chịu ảnh hưởng nặng nề nhất bởi những trận đánh bom dữ dội của lực lượng không quân Mỹ trong chiến dịch ném bom rải thảm trên khắp lãnh thổ Campuchia, nhằm đẩy lùi Khmer Đỏ và quân đội Bắc Việt. Khu 6 được người dân mô tả các hố bom đều như “cái khuôn bánh khọt.” 
+Bà Út kể: “Máy bay cánh ngang bay vèo qua nó bỏ bom, sáng ngày ra cá chết đặc sông, trắng xoá luôn”.Trong kí ức của bà, nón lá và áo dài là những trang phục mà mẹ vẫn thường mặc vào những dịp quan trọng. Nón lá cũng được đàn ông dùng nhiều để đội khi đi giăng câu, chài lưới. 
+“Ông nội có cái khuôn xoay làm cái nón luôn. Hồi đó cô Tám, cô Chín, mấy bà dãi ở trong chùa á, bả may nón từ lá cây Cà Dàng, bả có cái khuôn, bả may bán. Cái khuôn xoay ra được, rồi bắt đầu để lá dô, kim xỏ. Miên trên lơ cao nó cũng đội, nó cũng làm, đội làm ruộng làm đồ. Cái lá thốt nốt nó làm tựa cái nón lá của mình. Miên ngày xưa nó cũng khéo tay lắm, lấy cái kiểu nó làm. Sau này đội cái nón đó, nó (quân Mỹ) nói mình là người Diệt Cộng, nó bỏ bom chết luôn, nó goánh đứt đường dây, không còn cái lương thực.”
+Không ai dám đội nón lá khoảng thời gian đó. Những chiếc nón được thay bằng khăn chàng (mà người Miên gọi là Cà Ma) để bịt đầu. Phụ nữ quấn xà rông mỗi khi đi chợ hoặc về bờ. Trong nỗi sợ hãi, những chỉ dấu căn tính Việt đã ẩn đi để giấu mình lặng lẽ.
+________________
+
+
+5. Nắp xoong,… 
+Ghi chép của Mai, năm 2018
+Một buổi chiều hè, ven một cái hồ lớn tại Tây Ninh, Việt Nam, lúc đó tôi đang ngồi ngáo ngơ trên một cái nhà sàn cao lênh khênh (có lẽ là khoảng hơn 3m) của Út Lan. Những cái cột chống đỡ bên dưới sàn trông khá nhỏ khiến một đứa sợ độ cao như tôi không thấy vững tâm một chút nào. 
+Những năm 2017, 2018, khu vực này là điểm đến lý tưởng của nhiều gia đình quyết định rời bỏ Biển Hồ ở Campuchia, vượt biên đi Việt Nam. Sắc lệnh kiểm tra và thu hồi các giấy tờ bị coi là không hợp lệ diễn ra vào năm 2017 đã khiến tình trạng của những người gốc Việt không quốc tịch nơi đây càng trở nên bấp bênh. Nhiều người quyết định dời sang Việt Nam, nơi họ hy vọng được cấp giấy tờ để có một cuộc sống mới ổn định. Họ truyền tai nhau về một cái hồ lớn ở Tây Ninh nơi có khả năng duy trì nghề cá và có nhiều đoàn từ thiện hay lui tới cứu trợ. Rất nhiều gia đình đã kéo tới. Những cái chòi cao lênh khênh phủ cao su đen được dựng lên ép sát cạnh nhau bên bờ lộ. Dù vậy vẫn bị ngập vào mùa nước lên. 
+Một cơn giông ập đến khi Út Lan đang sắp nấu xong bữa tối. 
+Trời đen kịt. 
+Gió giật và sấm chớp đùng đùng. 
+Cả cái nhà sàn rung lên bần bật làm tôi sợ xanh mặt, cảm giác như nó sắp lật xuống đến nơi. 
+Đột nhiên một tràng âm thanh của kim loại va vào nhau chói tai rộ lên từ các nhà xung quanh. Tôi còn chưa nhận ra điều gì thì Út Lan đã lao tới cầm cái vá inox và gõ cật lực vào cái mâm nhôm treo gần đó. Ở gian nhà sàn sát cạnh bên, bà Năm, chị dâu của Út Lan cũng đang cầm 2 cái nắp vung đập vào nhau. Tiếng xèng xèng kêu vang cả xóm, hoà cùng tiếng phần phật của những tấm bạt đang căng mình trong gió. Chỉ một chốc lát sau, trời yên dần. Út Lan vẫn còn gõ mâm. Bà Năm thò đầu sang kêu: “Được rồi bà nội ơi, gõ nữa lủng cái mâm bây giờ.” Rồi 2 bà phá lên cười. 
+Lúc sau, khi tôi hỏi thì Út Lan nói gõ vậy để làm ồn, cho ông Cù sợ, ổng đi chỗ khác. 
+“Ông Cù nào?” tôi ngơ ngác
+“Ông Cù là…ông Cù á. Cô hổng biết hả? Ổng bay dòng dòng trên trời nè.”
+Sau này, trong câu chuyện với những người khác tôi mới biết ông Cù là ông sấu, khi tu luyện thành rồi, ổng bay lên trời. Trong khi đi, ổng giãy, mới thành giông gió như vầy.
+Ở Biển Hồ, người ta còn gõ xèng xèng mỗi khi nhìn thấy “Thực ăn trăng”. Họ gõ để trăng được nhả ra. 
+“Ăn no ói ra thì cũng được, dân tình sống được.”1
+“Lòi ngang hông là đầy đủ, là để trong bụng nó đó. Là cái năm đó dân tình no đủ.”
+“Còn ỉa ra sau là đói đó nghen.”
+—------
+Footnote cho mục 5:
+1 Trong lời kể này, chủ thể “ăn” mặt trăng không phải là “Ông Cù”, mà chỉ một thực thể vô hình, không xác định được danh tính.
+________________
+
+
+6. Cây
+Từng có một xứ sở tên là Ma Hát, nơi hồn ma của các thai phụ còn lảng vảng và hát ru con. Những người làm nghề giăng lưới, giăng câu đến ngày nay còn lưu truyền nhiều câu chuyện đáng sợ về vùng đất này.
+Ma Hát trong quá khứ xa xưa có nhiều cây rừng khổng lồ to bằng hai đến ba người ôm. Mùa nước lên, xác người chết được đóng vào hàng và gác lên cây, chờ đến khi nước giựt, bày bờ thì hạ xuống chôn hoặc đốt. 
+“Nó cũng để nằm ngang y chang dưới đất dậy á. Cái hàng nó nằm thòng ra nhánh cây, bắt đầu tôn ra 2 đầu, nó cột néo cột đầu dữ lắm cho chắc chắn đã, cái nhánh cây ra nó bự lớn lớn. Treo lên cái nhánh cây không cho nó ngập, chừng nào tới mùa hạn, khô đất đàng goàng, người ta mới thòng cái hàng này xuống, người ta mới đem đi chôn ở đó. Có người đem chôn chỗ đó đi, có người đem chỗ khác chôn. Mà đa số là chôn chỗ đó, chứ thời đó còn nghèo khổ. Những năm 78, 79 người Diệc Kiều lên đây còn nghèo khổ, không có cái máy mà chạy, có đem đi đâu được.”
+“Đi thì được, bom bỏ chết luôn. Chào mà gác này là chào bom đạn, chào năm 70 đó.
+Chào đó cha mẹ chết á ha, nội trong nhà dợ chồng con cái thôi, không có ai lại đâu, đi chịu, đi chôn, đi gác ên mình thôi á.
+Ông nội chết hồi năm 70 á heng, bác Ba là ở bên Mạc La, là ông nội thở hơi cá rồi mà ổng mở con mắt goài, không có dứt hơi, rồi ba mới bắt buộc, đi 3 người 3 dầm, bơi từ đây đi tới Mạc La, bơi bàn đêm đó heng, bơi rước bác Ba, chỉ có 1 người thôi, chớ dợ cũng chưa được đi nữa. Đó, bơi qua đặng cho bác Ba ổng dô ổng dái lạy, chơ hông có ai đâu, xóm làng hông có ai lại đâu. Bơi bàn đêm tới sáng, rồi chờ đêm xuống mới lại bơi dìa, chơ hông có dám bơi bàn ngày. Đó, rồi đem đi đâu chôn? Hông có đem đi đâu chôn đâu.”
+________________
+
+
+7. Vườn mini
+“Hồi đó bà ngoại bả già rồi, con nít nằm mà đau kiểu xưa nó hông có nhà thuốc tây mình bao nhiêu đâu, bả hái lá này lá kia lá nọ bả ngâm nấu cho uống dậy mà nó hết bệnh. Mình còn trẻ mình ở dới bà ngoại đó mình nhớ cái cây đó, thuốc đó, rồi bây giờ mình nhớ dài chục thứ dậy. 
+Con nít hồi đó đâu đem lại cái mắt trắng nhợt, cái bụng bính rịnh dầy nè, bà ngoại cho uống chừng 2,3 nồi là xổ, cái bụng xép lại là ăn cơm, đút cơm cho ăn hổng kịp. Bà ngoại bả có cái tài hốt thuốc. Bả mới có ngoài 45 tuổi. Con nít đau ban, đau này kia không có tiền đi nhà thương thì đem lại bả. Mà hồi đó khó kiếm nhà thương lắm. Rồi lớn lên, má của cô làm mụ dường1. Hồi đó mụ dường này nè, tui nói dới cô đó heng, mà những người có thai có khi đái ra máu mà hông có một chai nước biển mà dô nữa. Rồi không biết thuốc gì đâu. Bà mẹ hồi đó bà nấu thuốc nam cho uống, mà hết đó. 
+Bởi dậy, cái gánh bên ngoại mình dới má mình đó, bả rành cái dụ thuốc nam này dữ lắm. Không có ai dạy đâu. Tự hiểu cái thuốc đó rồi làm ra dậy đó, đó đó truyền ra dậy đó. Thì ông bà mình trước cũng ở Diệc Nam không a, lên đây rồi cũng nhớ sự tích như dầy như dầy rồi làm theo theo dầy, rồi chuyền nối con cháu theo. Chớ bà ngoại sống tới 100 tuổi mới chết đó.”
+Người Việt chữa bệnh chủ yếu bằng thuốc nam. Đàn bà sanh đẻ uống nước cây Cà Dăm, Cỏ Cú, Kiến Diều. Mắc Cỡ Gai chữa tiểu mặn, nhức mỏi, sưng mình. Húng Quế thì giảm mỡ  v.v. Họ thường trồng quanh nhà một số loại cây tốt cho sức khoẻ như sả, gừng, húng quế, nghệ đen, lưỡi hổ,…
+—------
+Footnote cho mục 7:
+1 bà đỡ.
+________________
+
+
+8. Muối
+Ghi chép của Mai
+Những ngày chúng tôi còn nhỏ, mỗi khi tan làm về trễ, mẹ thường cuống quýt nấu cho chúng tôi ăn vội để còn kịp đến trường. 
+Trứng chiên của mẹ đơn giản, chỉ gồm trứng và muối hột, không cầu kỳ như những món trứng chiên khác mà sau này lớn lên tôi được ăn, có hành, cà chua, nấm, thịt, hoặc nhiều thứ khác nữa. 
+Món trứng của mẹ làm tôi thi thoảng giật mình, nhăn mặt khi nhai cái đốp trúng nguyên một hột muối to. Cái vị mặn chát đó làm tôi bực mình. 
+Tôi đã không biết rằng, phải đến rất nhiều năm sau này, tôi mới biết đến một vị mặn rất khác của lịch sử.
+Núi Chín Nốt, Núi Con Rây, Núi Kép, Núi Đa, Đập thằng Pốt ở tỉnh Kampong Thom và Kampong Chhnang là những cái tên khắc sâu trong kí ức nhiều người dân, nơi họ đã bị dời đến vào năm 1975, thời kỳ Khmer Đỏ. Họ đã phải sống trong các trại tập trung, ăn uống thiếu thốn và lao động đến kiệt sức. Nhiều người chết vì bị hành hình hoặc đói và bệnh tật. Muối vô cùng khan hiếm. Cơ thể người sưng lên như những cái bao, phụ nữ bị mất kinh nguyệt.
+“Quá đói rồi. 4 tháng mấy mà không có muối mà ăn. 
+Muối có 1 muỗng mà ăn hết 3 gia đình trong cái nhà vầy. Chia nhau cục cục. Cục chỉ được ba lớn dầy nè. Cô 1 cục, tui 1 cục, thằng này 1 cục, cục tròn tròn hết vầy. Còn dư 1 cục phải không? Nhà cô con đông, cho cô. Còn tui được 1 cục, thằng này 1 cục, cục cục đều vầy, rồi. 
+Dề tới Diệc Nam mặt mày xanh lè xanh lét. Kẻ dề dưới cạo đầu. Đâu có xà bông tắm rửa gì đâu, đâu có nước nôi gì đâu cô. Cái vũng trâu đằm bao lớn dậy nè, lấy cái chén múc nước. Múc nước đổ dô đó, múc nước đổ dô đó. Không có nước uống đâu. Chờ lắng đất lại, lấy cái nước trong đó mà uống. Khổ dậy đó. 
+Cụm 200 gia đình, nó đưa cho chục kí lô gạo, ăn sao đủ. 
+Nấu cái chảo dậy nè, mình ăn có đủ đâu, lỏng chỏng trong mình dậy đó. Mới đi bẻ thêm thả dô nấu, nấu ăn sống qua ngày mới dề được Diệc Nam. Chớ ở đó biết ngày nào chết, ngày nào sống đâu. Ngủ 1 đêm sáng dậy thì biết: ờ mình sống rồi, sống thêm được ngày nay, không biết ngày mai thế nào nữa. Dậy đó”.
+Theo lời kể truyền tai nhau từ các nạn nhân còn sống, chính phủ Việt Nam đã chở rất nhiều muối sang để đổi lấy mạng sống cho những người còn lại. Toàn thể số người Việt này đã bị trục xuất ra khỏi lãnh thổ Campuchia vào năm 1975. Cho đến đầu những năm 80, nghe tin đội quân Khmer Đỏ đã tạm bị dẹp yên, nhiều người đã quay trở lại Campuchia và sống ở đó cho đến ngày nay.
+________________
+
+
+9. Mỏ neo
+Ghi chép của Mai
+Lui dô - lui ra
+Khi nước Biển Hồ dâng lên, những ngôi nhà nổi bắt đầu nhổ tỳ lui dô từ từ. Họ tiến về phía bờ theo nhịp dâng của nước. Những ghe và nhà nhỏ thường lui trước, các ngôi nhà lớn, cửa tiệm theo sau. Như thể là một cuộc đua, không ai muốn bị kẹt lại phía sau, càng xa bờ, sóng càng lớn, nguy cơ rã bè, hư nhà càng cao. Người ta lui nhà bằng tay hoặc xuồng máy, giỏ mủ1, tuỳ theo độ sâu của nước và độ lớn của chiếc ghe, ngôi nhà. Tới mực nước cạn, không thể lui nữa, họ thả neo xuống, chờ nước lên thì nhổ neo và lui tiếp. Băng qua những đồng cỏ, những lùm bụi Mai Dương, những cây rừng lớn, nhỏ, cuối cùng, họ cũng tới chỗ của mình. Khoảng thời gian lui dô này thường mất 2 đến 3 tháng, tuỳ theo nhịp chảy của nước từ Mekong tràn về.
+“Đợt này lui dô tới chỗ rồi chị ơi.” Mỗi khi nghe câu nói đó trên điện thoại, tôi cảm nhận được một sự hân hoan dễ chịu. Nó đánh dấu một khoảng nghỉ về địa lý, thời gian và nhịp sinh hoạt, khi các ngôi nhà không phải chen chúc, xô đẩy nhau giữa các lùm bụi, mà đậu tiếp nối thành hàng, tạo ra các lối đi cho thuyền ghe, như một thị trấn nhỏ dập dềnh trên mặt nước.
+Ngày đầu tiên tới thăm ngôi làng, khi mọi người đang ngồi ăn cơm cùng nhau, bỗng một tiếng máy nổ vang lên gần đó. Đột nhiên tất cả mọi người đồng loạt thả đũa, bỏ chạy tứ tán. Trong một tích tắc, chỉ còn tôi ngồi ngơ ngác, tay vẫn bưng dĩa cơm, không hiểu chuyện gì đang xảy ra. Đó là khi một ngôi nhà phía trước bắt đầu nổ máy lui nhà. Các ngôi nhà theo sau ngay lập tức phải tham gia cùng, để không gây tắc nghẽn hoặc bị kẹt lại. Người lái giỏ mủ, người nhổ neo, người nhảy sông đạp lùm, người cột dây kéo xuồng, người canh bên hông nhà để không xô bể vách nhà bên cạnh. Mùi khói, mùi cỏ thúi, tiếng la, tiếng gọi, náo động một vùng. 
+Tháng 9, tháng 10, nước bắt đầu giựt lại, tới chừng nước gần cạn, các nhà lớn, cửa tiệm bắt đầu lui ra, tiếp theo sau là các ghe và nhà nhỏ. Lui ra thì không kẹt lùm, nhưng sóng gió, phải bỏ neo cho siết kẻo gió tới trôi nhà. Họ lui dần ra xa bờ, qua khỏi miễu Ông Tà, ăn xong cái tết âm lịch thì lui tiếp cho đến khi tới được bộ nọc của nhà mình thì tỳ ai nấy đậu. 
+“Xứ Biển Hồ lui nhà như ăn cơm bữa.”
+—------
+Footnote cho mục 9:
+1 thuyền nhỏ, bằng nhựa.
+________________
+
+
+10. Ruột ngựa
+“Hồi đó thằng này đẻ khu 2, đẻ chung với thằng thứ ba đó đó. Được có mình thằng đó thôi mà gạo nó cho mình một miếng để dành nấu cháo đặc đặc cho con nó ăn đặng mà sống, còn mẹ thì ăn cám dới đọt mì, đọt lang mà sống. Kể tới thời gian đó rồi nhớ tới, rồi chảy nước mắt. Tính chết thôi chớ không có tính sống đâu con, chết rồi, chết hết rồi hông còn, thành ra rồi bây giờ nhắc lại cho con sau này phải ráng nhớ. Rồi cơm khô đó heng, để dành đây không phải là để trong thùng đâu . Lát nữa con may cái ruột ngựa, con dồn dô con mới để trong này chút chút, trong kia chút chút, nó có dô nó quánh rồi, nó giựt đồ ăn của mình, nó đi rồi mình còn mấy cái đó mình moi xuống cho con, cho cháu mình ăn rồi mà sống. Chào này chưa biết đâu con ơi.”
+Nỗi ám ảnh về những giai đoạn bạo loạn, di dời, đói khát ngập tràn trong lời kể của bà Sáu. Năm 1975, gia đình bà đi Việt Nam với dải ruột ngựa đeo trên người mỗi thành viên, bên trong chứa cơm khô. Họ không dám ăn nhiều, khi nào đói quá thì moi ra chút chút nhai và uống nước, cầm cự cho tới Việt nam. Trải nghiệm về những trận đói và sự bấp bênh của đời sống đã khiến bà luôn tích trữ cơm khô trong nhà để phòng ngừa. Vảy nước muối vào cơm, phơi khô, không sợ hư hại gì. Bằng cách này bà đã tích trữ được hai chục kí lô cơm khô cất sau nhà khi tôi gặp bà.
+________________
+
+
+11. Các lời ru 
+Mục này ghi lại vài lời ru mà người Việt có lẽ cảm thấy thân thuộc vì đã được nghe từ bà, từ mẹ, từ chị hoặc được học từ nhỏ. Một số đến từ ca dao, tục ngữ của vùng đất Nam Bộ. Một số là cải biên và các sáng tác mang dấu ấn địa phương, đặc biệt thú vị trong cách mà chúng vẽ nét cuộc sống và cái nhìn của người dân bằng âm thanh, tương đồng với cách người dân Việt gọi Tonlé Sap là “Biển Hồ”.
+—---------------------------------------------------------------------
+Biển hồ cực lắm em ơi,
+Bàn đêm xẻ cá, bàn ngày phơi khô.
+—---------------------------------------------------------------------
+
+
+Dí dầu con cá nấu canh,
+Bỏ tiêu cho ngọt, bỏ hành cho thơm.
+—---------------------------------------------------------------------
+Đàn ông đi biển có đôi
+Đàn bà đi biển1 mồ côi một mình.
+—---------------------------------------------------------------------
+Nam Dang đi dễ khó dề,
+Chai đi có dợ, gái dề có con.
+—---------------------------------------------------------------------
+Chiều chiều goạ nói dới diều,
+Bâng khuâng nhớ bạn chín chiều ruột đau.
+—---------------------------------------------------------------------
+Chiều chiều bắt ngựa đi đua
+Mượn cô chú lính đưa con tui dìa
+Đưa dìa tới bến u du
+Mượn một cây dù che nắng che mưa.
+—---------------------------------------------------------------------
+Trắng da dì bởi phấn dồi
+Đen da dì bởi em ngồi chợ trưa.
+—---------------------------------------------------------------------
+Chiều chiều ông nữ đi đăng
+Sấu ăn ông nữ biết đâu mà tìm.
+Tìm dàng tìm bạc dễ tìm
+Tìm cha dới mẹ khó tìm lắm em ơi. 
+—---------------------------------------------------------------------
+Chiều chiều dịt lội bờ sen
+Cầm cờ mới gặp người goen tui chào; 
+Chào cô trước mũi tiên phuông
+Chào cô sau lái mặt duông chữ liền;
+Người nào phải dợ Dân Tiên
+Nói cho tui biết chào liền chị dâu.
+—---------------------------------------------------------------------
+Má ơi đừng đánh con goài,
+Để con câu cá bằm xoài cho má ăn;
+Má ăn má ỉa trong guần,
+Bắt con đi giặt bỏ guần chó tha; 
+Chó tha lên núi lên non
+Chuột tha dề ổ cho con nó nằm. 
+—---------------------------------------------------------------------
+Chiều chiều bìm bịp kêu nước lớn anh ôi
+buôn bán không lời chèo chống mỏi mê. 
+—---------------------------------------------------------------------
+Dí dầu tình bậu muốn thôi
+Bậu gieo tiếng dữ cho gồi bậu ga;
+Bậu ga bậu lấy guan ba
+Bậu câu cá bống chặt đầu kho tiêu. —---------------------------------------------------------------------
+Dí dầu cầu dán đóng đinh
+Cầu tre lắc lẻo gập ghềnh khó đi;
+Khó đi mẹ dắt con đi
+Con đi trường học mẹ đi trường đời.
+—---------------------------------------------------------------------
+Dí dầu cầu dán đóng đinh
+Cầu tre lắc lẻo gập ghềnh khó đi;
+Khó đi mượn chén ăn cơm
+Mượn ly uống gượu, mượn đờn kéo chơi.
+—---------------------------------------------------------------------
+Đố anh con gít mấy chân?
+Cầu ô mấy nhịp chợ Dinh mấy người?
+Chợ Dinh bán áo con chai,
+Chợ trong bán chỉ, chợ ngoài bán kim. 
+—---------------------------------------------------------------------
+Má ơi đừng gả con xa,
+Chim kêu dượn hú biết nhà má đâu.
+Nhà má ở tại đám dâu
+Ở bên đám đậu, đầu cầu ngó goa;
+Ngó goa đám bắp trổ cờ
+Đám dưa trổ nụ, đám cà trổ bông. 
+—---------------------------------------------------------------------
+Chiều chiều lại nhớ chiều chiều,
+Bâng khuâng nhớ bạn chín chiều guột đau. 
+—---------------------------------------------------------------------
+Chồng chầu thì phải khải mương,
+Làm trai hai dợ phải thương cho đồng.
+Chim guy ăn trái nhãn lồng,
+Phia phia guen chậu, dợ chồng guen hơi.
+—---------------------------------------------------------------------
+Chiều chiều nhạn đậu cây sung,
+giương cung bắn nhạn
+nhạn thoát đi rồi, làm bạn dới ai.
+—---------------------------------------------------------------------
+Gió đưa bụi chuối sau hè,
+Anh mê dợ bé bỏ bè con thơ;
+Con thơ tay ẵm tay bồng,
+Tay bưng tay bợ tay cà muối tiêu. 
+—---------------------------------------------------------------------
+Gió đưa cây cải dề trời,
+Rau răm ở lại chịu lời đắng cay. 
+—---------------------------------------------------------------------
+Lan Guệ ơi, Lan Guệ sầu, ai cho nên Lan Guệ héo?
+Lan Guệ sầu, tình trong héo ngoài tươi.
+—---------------------------------------------------------------------
+Chuối non dú ép chát ngầm, 
+Trai tơ đòi dợ khóc thầm bàn đêm;
+Khóc rồi mẹ lại goánh thêm:
+Tiền đâu cưới dợ cho mày bàn đêm?
+—---------------------------------------------------------------------
+Chim đa đa đậu nhánh đa đa,
+Chồng gần không lấy đi lấy chồng xa;
+Một mai cha yếu mẹ già,
+Chén cơm đôi đũa chịu chà ai dâng.
+—---------------------------------------------------------------------
+Gió đưa gió đẩy dề rẫy ăn còng 
+Dề sông ăn cá dề đồng ăn cua. 
+—---------------------------------------------------------------------
+Tiếng đồn cha mẹ anh hiền 
+Gánh cơm không bể, gánh tiền bể hai.
+—---------------------------------------------------------------------
+Chiều chiều bắt két nhổ lông,
+Két kêu bớ tử, sao mày bất nhơn.
+—---------------------------------------------------------------------
+Chiều chiều éng liệng chên chời,
+Rùa bò dưới đất khỉ ngồi chên cây.
+—---------------------------------------------------------------------
+Chiều chiều dịt lội cò bay
+Ông doi bẻ mía chạy ngay dô đồng;
+Dô đồng bứt một sợi mây 
+Đem dề thắt dõng cho nàng đi buôn
+Đi buôn không lỗ thì lời.
+—---------------------------------------------------------------------
+Má ơi đừng goánh con đau,
+Để con bắt ốc hái gau cho má nhờ.
+—---------------------------------------------------------------------
+Đi ngang nhà má, tay con xá, cẳng con quỳ
+lòng con thương dì con má, xá gì thân con.
+—---------------------------------------------------------------------
+Đèn Sài gòn ngọn xanh ngọn đỏ
+Đèn Mỹ Tho ngọn tỏ ngọn lu
+Thương em dề học chữ u
+Chín trăng anh đợi, mùa thu em chờ. 
+—---------------------------------------------------------------------
+Gió mùa thu mẹ ru con ngủ
+Năm canh chày thức đủ dừa năm.
+—---------------------------------------------------------------------
+Ghé lui khỏi bến còn dằm
+Người thương đâu mất, chỗ nằm còn đây.
+—---------------------------------------------------------------------
+Củi mục dễ hun, chồng lùn dễ kiếm
+Củi che dễ nấu, chồng xấu dễ xài
+Ham chi bóng sắc, hành hài tấm thân. 
+—------
+Footnote cho Các lời ru:
+1  Ẩn dụ cho việc sinh đẻ (vượt cạn).  
+
+
+________________

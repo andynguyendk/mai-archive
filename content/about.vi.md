@@ -4,19 +4,39 @@ lang: vi
 ---
 
 <div class="ab-team">
-<span class="kicker">Nhóm</span>
+<span class="kicker">Đội ngũ thực hiện</span>
 <ul class="team">
-<li>Mai</li>
-<li>Lu</li>
+<li>Lucrezia Canzutti<span class="role">Đồng nghiên cứu &amp; Giám tuyển</span></li>
+<li>Nguyễn Thị Thanh Mai<span class="role">Đồng nghiên cứu &amp; Giám tuyển</span></li>
+</ul>
+<ul class="creds">
+<li><span class="what">Biên dịch</span> Lêna Bùi</li>
+<li><span class="what">Biên tập</span> Trà Nguyễn</li>
+<li><span class="what">Trợ lý biên tập</span> Ngọc Phụng</li>
+<li><span class="what">Minh hoạ</span> Nguyễn Đức Đạt, Nguyễn Kim Tố Lan</li>
+<li><span class="what">Thiết kế Âm thanh</span> Đào Tùng</li>
+<li><span class="what">Thiết kế website &amp; Đồ hoạ</span> Uyên Minh</li>
+<li><span class="what">Phát triển website</span> Andy</li>
 </ul>
 </div>
 
 <div class="ab-about">
 <span class="kicker">Về dự án</span>
-
-<p>“Giữa dòng” kể chuyện những cộng đồng người Việt không quốc tịch ở Campuchia. Người Việt đã sống ở Campuchia hàng trăm năm; các ghi chép trong kho lưu trữ thuộc địa Pháp đã ghi nhận những khu định cư lớn từ cuối thế kỷ XIX. Họ đã đi qua lao động cưỡng bức, những cuộc thảm sát và những lần bị trục xuất dưới thời Lon Nol và Khmer Đỏ, rồi trở lại dựng lại cuộc sống giữa những biến động chính trị của thời hậu Chiến tranh Lạnh. Dù vậy, trong diễn ngôn công khai và chính trị, người Việt vẫn bị đặt vào vị trí những kẻ nhập cư, những kẻ khác.</p>
-
-<p>Kho lưu trữ này nhằm làm hiện lên những lịch sử bị xem nhẹ của cộng đồng người Việt ở Campuchia, đặt vào trung tâm những trải nghiệm bị chôn lấp, bị xoá và bị bỏ qua trong diễn ngôn chính thống. Chúng tôi làm việc đó qua đồ vật, ký ức, phong cảnh và âm thanh của đời sống thường ngày, qua đó làm lung lay ranh giới giữa “Lịch sử” và cái thường ngày.</p>
-
-<p>Kết quả là một kho lưu trữ mở rộng, không đi theo dòng thời gian tuyến tính, nơi những mảnh rời rạc cùng lúc bắt lấy quá khứ và hiện tại.</p>
+<p>“Giữa dòng” kể những câu chuyện của các cộng đồng người Việt không quốc tịch tại Campuchia. Người Việt đã sinh sống tại Campuchia hàng trăm năm. Tài liệu lưu trữ từ thời Pháp thuộc ghi nhận sự hiện diện của những cộng đồng dân cư đông đảo ngay từ cuối thế kỷ XIX. Họ đã trải qua những đợt cưỡng bức lao động, những cuộc tàn sát và trục xuất dưới các chế độ Lon Nol và Khmer Đỏ, rồi trở lại gây dựng cuộc sống giữa những biến động chính trị thời hậu chiến. Dẫu vậy, trong các diễn ngôn chính trị và công chúng, người Việt vẫn bị xem là dân nhập cư, là những Kẻ Ngoại Cuộc.</p>
+<p>Lưu trữ này mong muốn đưa những lịch sử bên lề và bị đẩy ra bên lề của người Việt tại Campuchia trở lại bề mặt, đặt những trải nghiệm từng bị vùi lấp, xóa bỏ hay bỏ qua trong các diễn ngôn chính thống trở vào trung tâm. Lưu trữ tiếp cận những lịch sử ấy qua vật dụng, ký ức, cảnh quan và âm thanh của đời sống thường nhật, qua đó làm lung lay ranh giới giữa “Lịch sử” và đời thường. Kết quả ở đây là một lưu trữ có độ mở, không tuân theo trình tự thời gian tuyến tính, nơi những mảnh tư liệu rải rác ghi lại dấu vết của cả quá khứ lẫn hiện tại.</p>
+<p>Các chất liệu trình bày ở đây là từ hơn mười năm nghiên cứu, bao gồm nghiên cứu độc lập và cộng tác, cùng các cộng đồng người Việt tại Biển Hồ. Chúng tôi cũng trở lại nhiều lần với những phác hoạ và bản thảo để lắng nghe ý kiến và góp ý của người dân. Trong chừng mực có thể, chúng tôi giữ nguyên lời kể của họ qua các trích dẫn trực tiếp. Trong bản tiếng Việt, một số mục thể hiện cách nói địa phương trong cách sử dụng danh từ, động từ hay cách đặt câu. Đôi khi đó là dấu vết của văn hóa miền Tây Nam Bộ. Những khi khác, nó cho thấy sự giao thoa với văn hóa Khmer – kết quả một lịch sử lâu dài của những cuộc dịch chuyển, gặp gỡ và chuyển biến văn hóa.</p>
+<p>Chúng tôi cũng đưa vào đây những mẩu chuyện và trải nghiệm của chính mình, như một cách ghi nhận sự hiện diện và những can dự của chúng tôi trong quá trình hình thành lưu trữ này. Vì vậy, lối viết có chút ngổn ngang: một số mục thiên về cung cấp thông tin hoặc mang tính báo chí, trong khi những mục khác mang tính cá nhân hơn, được trích từ nhật ký và ghi chép của chúng tôi. Thay vì cố gắng sắp xếp mọi thứ theo một trật tự và lối viết nhất quán, chúng tôi chọn đón nhận tính đa thanh của lưu trữ.</p>
+<p>Những gì được trình bày ở đây không nhằm tạo nên một hồ sơ tư liệu hoàn chỉnh, mà là một thực thể sống. Chúng tôi hy vọng nó sẽ tiếp tục mở rộng và chuyển biến theo thời gian, để ngày càng có nhiều người góp tiếng nói của mình vào đó.</p>
+<span class="kicker">Tiểu sử</span>
+<div class="bio"><h3>Lucrezia Canzutti</h3><p>Tiến sĩ Lucrezia Canzutti hiện là Nghiên cứu viên (Research Fellow) tại Khoa Nghiên cứu Chiến tranh, Đại học King’s College London. Hướng nghiên cứu của bà tập trung khảo sát các vấn đề xoay quanh biên giới và di cư, tri thức và sự phi tri thức (non-knowledge), công nghệ, cũng như dữ liệu và công tác lưu trữ. Phương pháp luận của Lucrezia tích hợp đa dạng các tiếp cận định tính, bao gồm dân tộc học, nghiên cứu tư liệu lưu trữ, lịch sử truyền khẩu và thực hành sáng tạo. Với định hướng nghiên cứu liên ngành và gắn kết cộng đồng (engaged research), bà thường xuyên cộng tác với các nghệ sĩ, nhà thực hành văn hóa – xã hội và các tổ chức phi chính phủ. Hiện nay, Lucrezia đang hoàn thiện công trình chuyên khảo đầu tay mang tựa đề The making of Statelessness: (Im)mobility and the Politics of Erasure in Cambodia (tạm dịch: Quá trình kiến tạo tình trạng phi quốc tịch: Tính (bất) dịch chuyển và chính trị của sự xóa bỏ tại Campuchia).</p></div>
+<div class="bio"><h3>Nguyễn Thị Thanh Mai</h3><p>Nguyễn Thị Thanh Mai thực hành với nhiều chất liệu khác nhau như tranh vẽ, sắp đặt, phim tài liệu, video art và báo chí để làm nổi bật những vấn đề trải dài từ tự sự cá nhân đến những chủ đề rộng hơn về lịch sử và di cư. Các tác phẩm của cô đan xen giữa nghiên cứu và thử nghiệm, tư liệu và trí tưởng tượng. Khám phá những chủ đề đa dạng như cơ thể, nữ tính, lịch sử, hậu chiến và di cư, các tác phẩm nghệ thuật của Mai là những mảnh ghép rời rạc, hé mở góc nhìn vào bối cảnh xã hội mà cô đang sống và say mê khám phá. Tốt nghiệp Thạc sĩ Mỹ thuật tại Đại học Mahasarakham, Thái Lan (2012), Mai hiện là giảng viên tại Đại học Nghệ thuật, Đại học Huế. Cô đã nhận được Giải thưởng Pollock Krasner Foundation năm 2014 và Giải thưởng Nghệ sĩ Xuất sắc năm 2021 từ The Factory.</p></div>
+<span class="kicker">Đơn vị tài trợ</span>
+<p>Dự án được thực hiện với nguồn tài trợ từ Leverhulme Trust (ECF-2022-558) và Quỹ UKRI cho Nghiên cứu hợp tác (UKRI Participatory Research Acceleration Fund).</p>
+<span class="kicker">Chân thành cảm ơn</span>
+<ul class="thanks">
+<li>Quỹ Hỗ trợ Di chuyển (chương trình trọng tâm của Mạng lưới các Không gian Nghệ thuật &amp; Xã hội – châu Á, được Mekong Cultural Hub khởi xướng và do Heritage Art Space triển khai tại Việt Nam) đã hỗ trợ nghệ sĩ Thanh Mai trong các chuyến đi điền dã để thu thập thêm dữ liệu cho lưu trữ này.</li>
+<li>Goethe-Institut Thành phố Hồ Chí Minh đã hỗ trợ sự kiện công bố dự án lưu trữ Giữa dòng tại Trà Vinh, Việt Nam.</li>
+<li>Chúng tôi xin gửi lời cảm ơn sâu sắc đến cộng đồng người Việt tại Campuchia vì sự tử tế, tấm lòng hào phóng và niềm tin mà bà con đã dành cho chúng tôi khi chia sẻ những câu chuyện làm nên linh hồn của kho lưu trữ này.</li>
+</ul>
+<p class="contact">Liên hệ: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>

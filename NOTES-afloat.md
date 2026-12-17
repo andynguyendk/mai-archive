@@ -183,3 +183,20 @@ on screen, and tinting these dashes again only darkened them.
 That layer also carries the geometry the artist wants for it: 102x100 at 99,41 in the frame,
 still on the left, which supersedes the old 120x133 placeholder at 53,57. The dashes are
 fainter in the old plate partly because they were thinner and lost to the paper key.
+
+## The copy came from the two Google Docs
+
+The About page and all twenty stories now come from the December website documents, VI and
+EN, exported as plain text and kept in `drive_assets/docs/2026-12/`. `scripts/import_docs.py`
+does the conversion: the About page becomes the team, credits, statement, biographies,
+funding, thanks and contact block; each story's paragraphs are written out with quoted
+speech as a blockquote; the docs' superscript markers become `<sup>N</sup>` and each story's
+citations become a notes list at the foot. The lullabies, which the site had no text for at
+all, become `mai-loi-ru`: the section's opening paragraph, then one verse block per rhyme.
+
+Titles stay as the site had them ("Túi nhựa đựng giấy tờ", "Cây Ma Hát"), not the document's
+shorter headings; that is a one-line change in the frontmatter if wanted. The two documents
+do not footnote the same sections — English has a note for the currency story that Vietnamese
+lacks, Vietnamese has notes for the mini garden and the anchor that English lacks — and the
+import keeps each language's own set rather than inventing one. The English pot-lid note
+exists in the doc with no marker in its text; the marker went on the sentence it explains.

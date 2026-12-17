@@ -5,20 +5,18 @@ author: Mai
 lang: en
 ---
 
-On a summer afternoon in 2024, sitting together in the National Archive of Cambodia, Lu showed me some very beautiful black and white photographs of the Mekong waterways. They were taken around the 1960s. In some of them, people wearing conical hats appear faintly. Lu asked me: “Do you think they are Vietnamese?”
+Mai Notes, Summer 2024
+
+While sitting together in the National Archives of Cambodia, Lu showed me some striking black-and-white photographs of the Mekong waterways, taken around the 1960s. In a few of the images, one could catch glimpses of people wearing conical hats. Lu asked me, “Do you think those are Vietnamese people?”
 
 The answer came to me two years later.
 
-Bà Út has never forgotten the terrifying years of the early 1970s, when she and the children of the neighbourhood ran out excitedly to look at the planes. The dragonfly planes came in a line twenty or thirty long, droning across the sky. The last one fired a burst, and that began the days of hiding in the forest. Many families did not dare cook rice in the daytime, afraid the smoke would mark where they were hiding.
+Mrs. Út still vividly remembers the harrowing period of the early 1970s, when she and the other children in her neighbourhood would excitedly run out to watch the aircraft. Long strings of twenty or thirty light observation planes—often called “dragonfly” planes—would sweep low across the sky. But one day, the dragonfly at the end of the line opened fire. It marked the beginning of a time spent hiding in the forests. Many families dared not cook during the day, fearing that the smoke would reveal their hiding spots to the aircraft.
 
-During Lon Nol's Khmer Republic (1970-1975), the Tonle Sap was the boundary between Zone 5 and Zone 6. Zone 5, as people called it, where the sun sets, was Lon Nol's area. Zone 6, where the sun rises, was the Communist area. Kampong Thom was one of the areas hit hardest by the fierce American bombing, in the campaign that carpet-bombed Cambodian territory to push back the Khmer Rouge and the North Vietnamese army. Zone 6, people said, was pocked with bomb craters as even as the hollows of a bánh khọt mould.
+During Lon Nol’s Khmer Republic (1970–1975), the Tonle Sap served as the boundary between Zone 5 and Zone 6. As the locals described it, Zone 5—toward the sunset—was Lon Nol’s territory, while Zone 6—toward the sunrise—was held by the Communists. Kampong Thom was among the areas most severely affected by intense U.S. aerial bombardment—part of a carpet-bombing campaign across Cambodia intended to push back the Khmer Rouge and the North Vietnamese army. In Zone 6, local Vietnamese people described the bomb craters as being as uniform as the indentations in a bánh khọt (mini savory pancake) mold.
 
-Bà Út said: “The planes came over with their wings level, dropped their bombs, and by morning the fish were dead all across the river, white right across.”
+> “The fixed-wing planes would zoom overhead and drop their bombs,” Mrs. Út recounted. “By the next morning, the river would be thick with dead fish—the water turned completely white with them.”
 
-In her memory, the conical hat and the áo dài were what her mother wore on important occasions. Men also wore the conical hat a great deal when they went out to set lines and cast nets. The hats were made from Cà Dàng leaves.
+In Mrs. Út's memories, nón lá (Vietnamese conical hat) and áo dài (Vietnamese traditional dress) are garments the Vietnamese in Cambodia wore on important occasions. Men also frequently wore nón lá while out fishing with lines or casting nets. These hats were crafted from Cà Dàng leaves. As Mrs Út recalls: “My grandfather had a rotating mold for making them. Back then, Aunt Tám, Aunt Chín, and the women who lived at the pagoda sewed these hats using their own molds, then sold them. You’d set up the rotating mold, arrange the leaves, and stitch them together. Khmer people also wore similar hats when working in the fields. They also made them from palm leaves; they were quite skillful, and adopted our design. But later on, if you were seen wearing a nón lá, they (the American army) would accuse you of being a Việt Cộng and they'd bomb you and cut off your food supply."
 
-> “My grandfather had a turning frame for making hats too. Back then Aunt Tám, Aunt Chín, the women who stayed at the pagoda, they sewed hats from Cà Dàng leaves. They had a frame and they sewed them to sell. The frame turned, then you laid the leaves in and worked the needle through. The Khmer up on the high ground wore them too. They made them and wore them for the fields and for work. They made them from palm leaves, like our conical hats. The Khmer were skilful in the old days. They took the style and made their own. Later, if you wore that hat they said you were with the Diệt Cộng. They cut your line and there was no more food.”
-
-Nobody dared wear a conical hat in that period. “Wear a conical hat and they say you are Diệt Cộng, and they bomb you dead.”
-
-The hats were replaced by the khăn chàng scarf, which the Khmer call Cà Ma, wrapped around the head. In that fear, the visible marks of Vietnamese identity were hidden away, so that people could keep quiet and disappear.
+During that period, no one dared to wear a nón lá. The conical hats were replaced by krama wrapped around people’s heads. In a climate of pervasive fear, every marker of Vietnamese identity was hidden from view, forcing the Vietnamese to camouflage and hide their culture and roots.

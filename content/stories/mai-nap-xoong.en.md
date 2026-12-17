@@ -5,32 +5,37 @@ author: Mai
 lang: en
 ---
 
-One summer afternoon in 2018, beside a big lake in Tây Ninh, Vietnam, I was sitting there in a daze on Út Lan's stilt house, which stood very high, probably more than three metres. The support posts under the floor looked rather thin, which did not reassure someone afraid of heights like me.
+Mai Notes, 2018
 
-In 2017 and 2018 this area was the ideal destination for many families who decided to leave the Tonle Sap in Cambodia and cross the border into Vietnam. The order to check and reclaim papers considered invalid, issued in 2017, made the position of stateless people of Vietnamese origin here even more precarious. Many decided to move to Vietnam, where they hoped to be given papers and a stable new life. Word went round about a big lake in Tây Ninh where fishing could still be sustained and where charity groups often came with help. A great many families came. Tall huts covered in black rubber sheeting went up pressed against each other along the roadside. Even so, they flooded when the water rose.
+One summer afternoon, by a large lake in Tay Ninh, Vietnam, I found myself sitting, dazed and uneasy, on a stilt house belonging to Út Lan—a structure perched precariously high, perhaps more than three meters off the ground. The supporting posts beneath the floor looked so slender that, as someone with a fear of heights, I felt anything but secure.
 
-A squall came in just as Út Lan was nearly finished cooking dinner.
+Around 2017 and 2018, hundreds of ethnic Vietnamese families decided to leave the Tonle Sap and cross the border into Vietnam. The 2017 ‘document purge’ had left them even more vulnerable than before, forcing them to pay extortionate prices for new and temporary immigration documents.
 
-The sky went black.
+Word had spread that there was a large lake in Tay Ninh where people could continue to fish, and where charitable groups offered support. Many families thus moved there in the hope to build a new life and obtain Vietnamese citizenship. They built makeshift shacks draped in black rubber sheets on the side of the road, raising them on stilts to protect them from floods. Yet, it wasn’t enough: when water levels rose, their houses became submerged.
 
-The wind gusted and the thunder cracked.
+A thunderstorm struck just as Út Lan was finishing the dinner preparations.
 
-The whole stilt house shook and shuddered. I went pale, it felt as if it would tip over any moment.
+The sky turned pitch black. Violent gusts of wind whipped through, accompanied by thunder and lightning. The entire stilt house shook so violently that I turned pale with fear, feeling as though it were on the verge of toppling over. Suddenly, harsh metallic clangings erupted from the surrounding dwellings. Út Lan lunged forward, grabbed a stainless-steel ladle, and began striking it furiously against an aluminum tray hanging nearby. In the stilt house right next door, Mrs. Năm - Út Lan’s sister-in-law - was also clashing two pot lids together. The metallic clanging rang out across the entire hamlet, mingling with the sharp, flapping sounds of tarps straining against the wind. Before long, the sky began to calm. Yet, Út Lan kept on banging her tray. Mrs. Năm poked her head over and called out, “That’s enough, for heaven’s sake! You’ll punch a hole right through that tray if you keep going.” Both women burst into laughter.
 
-Suddenly a shrill clatter of metal on metal erupted from the houses around. Before I understood what was happening, Út Lan had rushed over, taken a stainless steel ladle and was hammering hard on the aluminium tray hanging nearby.
+Later, when I asked about it, Út Lan explained that they made the racket to scare off Ông Cù, so that he would go somewhere else.
 
-In the stilt house next door, bà Năm, Út Lan's sister-in-law, was banging two pot lids together. The clanging rang through the whole neighbourhood, mixed with the flapping of the tarpaulins straining in the wind. After a little while the sky quietened. Út Lan was still hammering the tray. Bà Năm stuck her head over and called out: “That is enough, grandmother, hammer any more and you will put a hole in the tray.” Then the two of them burst out laughing.
+“Who is Ông Cù?”.
 
-Later, when I asked, Út Lan said they made the noise to frighten ông Cù away, so that he would go somewhere else.
+> “Ông Cù is… well, he’s Ông Cù! Don’t you know? He circles around up there in the sky.”
 
-“Which ông Cù?” I asked, baffled.
+I later learned from others that Ông Cù is a crocodile that had completed his spiritual cultivation and ascended to the heavens. During his travels, his thrashing and writhing stir up storms and strong winds like the ones we experienced that day.
 
-“Ông Cù is… ông Cù. You do not know? He flies in a line across the sky.”
+Around Tonle Sap lake, people also bang pot lids whenever they witness a lunar eclipse -  what they call "the moon being eaten.” They make noises, believing the moon would be spat back out by whatever creature that had swallowed it.
 
-Afterwards, in conversations with other people, I learned that ông Cù is a crocodile who, once he had cultivated himself enough, flew up into the sky. As he went he thrashed about, and that became the squalls like this one.
+“If it’s eaten its fill and then throws the moon back out, that’s a good thing - it means the people will be able to get by.” 1
 
-On the Tonle Sap people also bang on metal whenever they see the “moon's food”. They bang so that the moon will let it out. “If it eats its fill and vomits it up, that is fine too, people can live.”
+> “If it bulges out from its side that means it’s stuffed full—it’s all sitting there in its belly. That’s a sign that the people will have plenty to eat that year.”
 
-“If it shows along the side of its belly, that means plenty, that means it is kept in its belly. That year people had enough.”
+“But if it excretes the moon out the back end… Well, that means famine.”<sup>1</sup>
 
-“But if it shits it out the back, that means hunger.”
+<div class="notes">
+<span class="notes-head">Notes</span>
+<ol>
+<li>“It” is a non-referential pronoun in colloquial Vietnamese. In this case, it does not indicate “Ông Cù”.</li>
+</ol>
+</div>

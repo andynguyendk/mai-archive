@@ -5,6 +5,13 @@ author: Lucrezia
 lang: vi
 ---
 
-Năm 2018, chính phủ Campuchia bắt đầu di dời hàng loạt các cộng đồng sống trên mặt nước lên bờ. Nhiều cộng đồng người Việt bị cưỡng chế mà không có chỗ đi. Có trường hợp họ bị đưa tới những vùng xa sông, tức xa sinh kế chính. Bà Rhona Smith, cựu Báo cáo viên Đặc biệt của Liên Hợp Quốc, đã nêu sự chênh lệch giữa các khu tái định cư dành cho người Việt và những khu được đầu tư tốt hơn nhiều dành cho các cộng đồng Khmer và Chăm sống trên mặt nước.
+Năm 2018, chính phủ Campuchia bắt đầu chiến dịch di dời hàng loạt các cộng đồng sống nổi lên bờ. Trong nhiều trường hợp, các cộng đồng người Việt bị cưỡng chế di dời mà không có nơi nào để đi. Ở những trường hợp khác, họ bị đưa đến các khu vực hẻo lánh, cách xa sông nước, đồng nghĩa với việc bị tách khỏi nguồn sinh kế chính của mình. Cựu Báo cáo viên Đặc biệt của Liên Hợp Quốc Rhona Smith từng ghi nhận<sup>1</sup> sự bất bình đẳng rõ nét trong chính sách di dời: các khu tái định cư dành cho cộng đồng người Việt kém xa về mức độ đầu tư và nguồn lực so với nơi ở mới của các cộng đồng nhà nổi người Khmer và người Chăm.
 
-Ở một số tỉnh, các gia đình người Việt may mắn còn ở gần sông lại được xếp vào những khu rất dễ ngập. Khi Biển Hồ dâng, cả nhà chìm trong nước, buộc người ta phải kê sàn gỗ tạm để nâng giường và đồ đạc lên. Lúc đó, võng trở thành chỗ trú tạm để chờ nước rút.
+Tại một số tỉnh, những gia đình người Việt xoay xở bám trụ được ở gần sông lại bị bố trí vào những khu vực ngập lụt rất cao. Khi mực nước Biển Hồ dâng lên, toàn bộ ngôi nhà bị chìm trong nước, buộc người dân phải dựng những sàn gỗ tạm bợ để kê cao giường và đồ đạc. Trong những thời điểm ấy, chiếc võng trở thành nơi trú ngụ tạm thời, nơi người dân nằm chờ nước rút và chờ cho cuộc sống của họ được tiếp diễn.
+
+<div class="notes">
+<span class="notes-head">Ghi chú</span>
+<ol>
+<li>Smith, Rhona. "Relocating Floating Communities in Cambodia: Kampong Chhnang." Human Rights Quarterly 43.2 (2021): 290-312. https://dx.doi.org/10.1353/hrq.2021.0019</li>
+</ol>
+</div>

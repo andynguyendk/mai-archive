@@ -5,4 +5,4 @@ author: Lucrezia
 lang: vi
 ---
 
-Ở những nơi tái định cư xa xôi, các cộng đồng người Việt khó tiếp cận nước sạch. Họ được phép đào giếng, nhưng số giếng có hạn và có cái không dùng được. Vì vậy các gia đình bắt đầu đóng những lu nước truyền thống của Campuchia để hứng và trữ nước uống, nước nấu ăn và nước sinh hoạt.
+Tại các khu tái định cư hẻo lánh, các cộng đồng người Việt bị hạn chế trong việc tiếp cận được nguồn nước sạch. Dù được phép đào giếng, nhưng số lượng giếng rất ít và thường không thể sử dụng được do nhiễm phèn nặng. Vì vậy, các gia đình đã bắt đầu làm những cái lu nước theo kiểu truyền thống của người Campuchia để hứng và trữ nước mưa, phục vụ việc ăn uống, nấu nướng và giặt giũ.
