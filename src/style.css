@@ -596,87 +596,159 @@ dialog.story .dlg-head .lang:hover, dialog.story .dlg-head .lang:focus-visible {
 }
 .pickname.on { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* ---------- about ---------- */
-
-/* Two columns, as the ABOUT-TRANG3 frame lays it out: TEAM at 24.6% of the width and the
-   essay running from 42.7% to 98.6%, both under small uppercase kickers. The left ~24%
-   stays empty because that is where the botanicals sit in the background. */
+/* ---------- About / Trang 3: ABOUT-TRANG3 ---------- */
+body.about-page {
+  min-height: 100dvh;
+  background: #f4efdf url("/assets/about-bg.webp") center top / 100% auto repeat-y fixed;
+}
 .about {
   position: relative;
-  min-height: 100dvh;
-  margin: 0;
-  /* Room at the top for the floating controls, which now sit on the page rather than in
-     a bar of their own. */
-  padding: clamp(64px, 8vw, 92px) 1.4% clamp(60px, 8vw, 96px) 0;
-  font-family: var(--f-about);
-  font-size: clamp(0.86rem, 0.62vw + 0.62rem, 1.02rem);
-  line-height: 1.62;
+  width: min(100%, 1728px);
+  min-height: min(115.74vw, 2000px);
+  margin: 0 auto;
+  padding: 0;
   display: grid;
-  grid-template-columns: 42.7% 1fr;
-  gap: 0;
-  align-items: start;
-  color: #247307;
+  grid-template-columns: 42.36% 57.64%;
+  color: #33251f;
+  font-family: var(--f-about);
+  overflow: hidden;
+  background: transparent;
 }
-/* TEAM sits at 24.6% of the page width, which is 57.6% in from the grid cell's edge. */
-.about .ab-team { padding-left: 57.6%; }
-.about .kicker {
-  display: block;
-  font: 600 0.72rem/1 var(--f-ui);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #ebe45a;
-  margin: 0 0 0.9em;
+.about-team-col, .about-project-col {
+  position: relative;
+  min-width: 0;
 }
-.about h1, .about h2 { display: none; }          /* the kickers carry the headings */
-.about p { margin: 0 0 1.05em; }
-.about .ab-team, .about .ab-about { min-width: 0; }
-.about ul.team { list-style: none; margin: 0; padding: 0; }
-.about ul.team li .role {
-  display: block;
-  font: 400 0.68rem/1.6 var(--f-ui);
-  letter-spacing: 0.06em;
-  opacity: 0.8;
+.about-team-col { min-height: 100%; }
+.team-copy {
+  position: absolute;
+  z-index: 2;
+  left: 13.43%;
+  top: 13.72vw;
+  width: 80.2%;
+  color: #4c1730;
+  font: 300 1.505vw/1.485 var(--f-about);
+  white-space: normal;
 }
-/* Who did what. Sits under the names, quieter than them, one line per credit. */
-.about ul.creds { list-style: none; margin: 1.8em 0 0; padding: 0; }
-.about ul.creds li { font: 400 0.82rem/1.8 var(--f-ui); }
-.about ul.creds .what { opacity: 0.72; }
-.about .bio { margin: 0 0 1.5em; }
-.about .bio h3 {
-  font: 600 0.98rem/1.4 var(--f-about);
-  letter-spacing: 0.01em;
-  margin: 0 0 0.35em;
+.team-copy h1, .about-project-col h1 {
+  position: absolute;
+  margin: 0;
+  font: 600 3.183vw/1.485 var(--f-about);
+  letter-spacing: 0;
+  white-space: nowrap;
 }
-.about ul.thanks { margin: 0 0 1.3em; padding-left: 1.1em; }
-.about ul.thanks li { margin: 0 0 0.65em; }
-.about .contact { margin-top: 2em; }
-.about ul.team li {
-  font: 400 clamp(1.05rem, 1.5vw, 1.35rem)/1.9 var(--f-about);
-  letter-spacing: 0.01em;
+.team-copy h1 {
+  left: -1.65%;
+  top: -7.28vw;
+  color: #12b0d5;
+  z-index: 2;
 }
-.about hr { display: none; }
+.about-project-col h1 {
+  left: 4.49%;
+  top: 5.55%;
+  color: #35bfd8;
+  z-index: 2;
+}
+.team-copy p { margin: 0; }
+.team-copy .team-credit { margin: 0; }
+.team-copy .about-credit-list {
+  margin-top: 0.8em;
+  font-size: 0.83em;
+  line-height: 1.55;
+  position: relative;
+  z-index: 2;
+}
+.team-copy .about-credit-list p { margin: 0 0 0.45em; }
+.team-copy strong { font-weight: 600; color: #78202a; }
+.team-copy .co-credit { margin-left: 0; }
+.team-illustration {
+  position: absolute;
+  z-index: 1;
+  left: 18.1%;
+  top: 15.56vw;
+  width: 88%;
+  aspect-ratio: 645 / 326;
+  background: url("/assets/about-sprigs.webp") center / 100% 100% no-repeat;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.about-credit-list { color: #4c1730; }
+.about-project-col {
+  padding: 13.6vw 3.4% 8% 4.2%;
+  font: 400 1.678vw/1.485 var(--f-about);
+  color: #34221a;
+  text-align: left;
+}
+.about-project-col h1 { left: 4.49%; top: 5.55%; }
+.about-project-col > h1 + p { margin-top: 0; }
+.about-project-col p {
+  margin: 0 0 1.03em;
+  text-indent: 1.2em;
+}
+.about-project-col > .kicker,
+.about-project-col > .bio,
+.about-project-col > ul,
+.about-project-col > .contact,
+.about-project-col > p:nth-of-type(n+6) { display: none; }
+.about h2 { display: none; }
 .about a { color: inherit; text-underline-offset: 3px; }
-
-/* On the About page the document scrolls, and there is no fitted stage to hang the
-   controls on, so they are pinned to the window instead. */
 body.about-page .chrome { position: fixed; }
 
-/* The About page sits on its own scan: blue-grey paper, a cream graph-paper layer and
-   scattered botanicals, multiplied in the same way the home scene multiplies its plates.
-   Painted on the body because about.js swaps out #about's contents on every language
-   change, which would take a child element with it. */
-body.about-page {
-  background: #a2b3b6 url("/assets/about-bg.webp") center top / cover no-repeat fixed;
-}
-
+/* The drawing is 1728×985 in Figma; at narrow widths it reflows into a readable column. */
 @media (max-width: 720px) {
+  body.about-page { background-size: auto 100vh; background-attachment: scroll; }
   .about {
-    grid-template-columns: 1fr;
-    gap: 26px;
-    padding: 32px 22px 64px;
-    font-size: 0.92rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding: 24px 22px 60px;
+    overflow: visible;
   }
-  .about .ab-team { padding-left: 0; }
+  .about-team-col { min-height: 660px; }
+  .team-copy {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    padding-top: 0;
+    margin-top: 62px;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  .team-copy h1 {
+    left: 0;
+    top: 0;
+    font-size: 1.8rem;
+    background: transparent;
+    padding: 0;
+  }
+  .team-copy { padding-top: 0; margin-top: 62px; }
+  .team-copy h1 { position: relative; margin-bottom: 0.8em; }
+  .team-copy .team-credit { position: relative; z-index: 2; }
+  .team-copy .about-credit-list { margin-top: 1.1em; font-size: 0.9rem; }
+  .team-illustration { display: none; }
+  .about-team-col { min-height: auto; }
+  .team-illustration {
+    left: 0;
+    top: 190px;
+    width: min(100%, 500px);
+    opacity: 0.72;
+  }
+
+  .about-project-col {
+    padding: 62px 0 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+  }
+  .about-project-col h1 {
+    left: 0;
+    top: 0;
+    font-size: 1.8rem;
+    background: transparent;
+    padding: 0;
+  }
+  .about-project-col p { text-indent: 1em; }
 }
 
 @media (max-width: 720px) and (orientation: portrait) {

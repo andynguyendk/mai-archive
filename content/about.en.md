@@ -4,24 +4,21 @@ lang: en
 ---
 
 <div class="ab-team">
-<span class="kicker">Project team</span>
-<ul class="team">
-<li>Lucrezia Canzutti<span class="role">Co-researchers &amp; Curators</span></li>
-<li>Nguyen Thi Thanh Mai<span class="role">Co-researchers &amp; Curators</span></li>
-</ul>
-<ul class="creds">
-<li><span class="what">Translation</span> Lena Bui</li>
-<li><span class="what">Editing</span> Tra Nguyen</li>
-<li><span class="what">Editorial Assistant</span> Ngoc Phung</li>
-<li><span class="what">Illustrations</span> Nguyen Duc Dat, Nguyen Kim To Lan</li>
-<li><span class="what">Sound Design</span> Dao Tung</li>
-<li><span class="what">Website &amp; Graphic Design</span> Uyen Minh</li>
-<li><span class="what">Website Development</span> Andy</li>
-</ul>
+<h1>THE TEAM</h1>
+<p class="team-credit"><strong>Co-research &amp; Curatorship:</strong><br>Lucrezia Canzutti<br>Nguyễn Thị Thanh Mai</p>
+<div class="about-credit-list">
+<p><strong>Translation</strong>: Lêna Bùi</p>
+<p><strong>Editing</strong>: Trà Nguyễn</p>
+<p><strong>Editorial assistant</strong>: Ngọc Phụng</p>
+<p><strong>Illustration</strong>: Nguyễn Đức Đạt<br><span class="co-credit">Nguyễn Kim Tố Lan</span></p>
+<p><strong>Sound design</strong>: Đào Tùng</p>
+<p><strong>Website &amp; graphic design</strong>: Uyên Minh</p>
+<p><strong>Website development</strong>: Andy</p>
+</div>
 </div>
 
 <div class="ab-about">
-<span class="kicker">About the project</span>
+<h1>ABOUT THE PROJECT</h1>
 <p>AFLOAT tells the stories of stateless Vietnamese communities in Cambodia. Vietnamese communities have lived in Cambodia for hundreds of years, with records from French colonial archives documenting large settlements already at the end of the 19th century. They have survived the forced labour, pogroms, and expulsions of the Lon Nol and Khmer Rouge regimes, and have returned to rebuild their lives amid the political turmoil of the post-conflict era. Despite this, in public and political discourse, the Vietnamese are cast as immigrants and Others.</p>
 <p>This archive aims to resurface the minor(itised) histories of the Vietnamese in Cambodia, centring experiences that are buried, erased, and ignored in mainstream discourse. It does so through objects, memories, landscapes, and sounds of everyday life - thereby disrupting the distinction between ‘History’ and the everyday. The result is an expansive archive that does not follow a linear timeline, where scattered elements capture histories past and present.</p>
 <p>We collected the different materials presented here over ten years of individual and collaborative research with Vietnamese communities on the Tonle Sap, returning several times with sketches and drafts to gather people’s opinions and feedback. Where possible, we have left people’s own accounts intact through direct quotations. In the Vietnamese version of the text, some of the entries include regional dialects that appear in nouns, verbs, or in the way sentences are structured. Sometimes they bear traces of the culture of Southwestern Vietnam; other times they reveal its intersections with Khmer culture - the result of a long history of movement, encounters and cultural transformations.</p>

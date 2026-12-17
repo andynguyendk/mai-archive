@@ -4,24 +4,21 @@ lang: vi
 ---
 
 <div class="ab-team">
-<span class="kicker">Đội ngũ thực hiện</span>
-<ul class="team">
-<li>Lucrezia Canzutti<span class="role">Đồng nghiên cứu &amp; Giám tuyển</span></li>
-<li>Nguyễn Thị Thanh Mai<span class="role">Đồng nghiên cứu &amp; Giám tuyển</span></li>
-</ul>
-<ul class="creds">
-<li><span class="what">Biên dịch</span> Lêna Bùi</li>
-<li><span class="what">Biên tập</span> Trà Nguyễn</li>
-<li><span class="what">Trợ lý biên tập</span> Ngọc Phụng</li>
-<li><span class="what">Minh hoạ</span> Nguyễn Đức Đạt, Nguyễn Kim Tố Lan</li>
-<li><span class="what">Thiết kế Âm thanh</span> Đào Tùng</li>
-<li><span class="what">Thiết kế website &amp; Đồ hoạ</span> Uyên Minh</li>
-<li><span class="what">Phát triển website</span> Andy</li>
-</ul>
+<h1>ĐỘI NGŨ</h1>
+<p class="team-credit"><strong>Đồng nghiên cứu &amp; Giám tuyển:</strong><br>Lucrezia Canzutti<br>Nguyễn Thị Thanh Mai</p>
+<div class="about-credit-list">
+<p><strong>Biên dịch</strong>: Lêna Bùi</p>
+<p><strong>Biên tập</strong>: Trà Nguyễn</p>
+<p><strong>Trợ lý biên tập</strong>: Ngọc Phụng</p>
+<p><strong>Minh hoạ</strong>: Nguyễn Đức Đạt<br><span class="co-credit">Nguyễn Kim Tố Lan</span></p>
+<p><strong>Thiết kế Âm thanh</strong>: Đào Tùng</p>
+<p><strong>Thiết kế website &amp; Đồ hoạ</strong>: Uyên Minh</p>
+<p><strong>Phát triển website</strong>: Andy</p>
+</div>
 </div>
 
 <div class="ab-about">
-<span class="kicker">Về dự án</span>
+<h1>VỀ DỰ ÁN</h1>
 <p>“Giữa dòng” kể những câu chuyện của các cộng đồng người Việt không quốc tịch tại Campuchia. Người Việt đã sinh sống tại Campuchia hàng trăm năm. Tài liệu lưu trữ từ thời Pháp thuộc ghi nhận sự hiện diện của những cộng đồng dân cư đông đảo ngay từ cuối thế kỷ XIX. Họ đã trải qua những đợt cưỡng bức lao động, những cuộc tàn sát và trục xuất dưới các chế độ Lon Nol và Khmer Đỏ, rồi trở lại gây dựng cuộc sống giữa những biến động chính trị thời hậu chiến. Dẫu vậy, trong các diễn ngôn chính trị và công chúng, người Việt vẫn bị xem là dân nhập cư, là những Kẻ Ngoại Cuộc.</p>
 <p>Lưu trữ này mong muốn đưa những lịch sử bên lề và bị đẩy ra bên lề của người Việt tại Campuchia trở lại bề mặt, đặt những trải nghiệm từng bị vùi lấp, xóa bỏ hay bỏ qua trong các diễn ngôn chính thống trở vào trung tâm. Lưu trữ tiếp cận những lịch sử ấy qua vật dụng, ký ức, cảnh quan và âm thanh của đời sống thường nhật, qua đó làm lung lay ranh giới giữa “Lịch sử” và đời thường. Kết quả ở đây là một lưu trữ có độ mở, không tuân theo trình tự thời gian tuyến tính, nơi những mảnh tư liệu rải rác ghi lại dấu vết của cả quá khứ lẫn hiện tại.</p>
 <p>Các chất liệu trình bày ở đây là từ hơn mười năm nghiên cứu, bao gồm nghiên cứu độc lập và cộng tác, cùng các cộng đồng người Việt tại Biển Hồ. Chúng tôi cũng trở lại nhiều lần với những phác hoạ và bản thảo để lắng nghe ý kiến và góp ý của người dân. Trong chừng mực có thể, chúng tôi giữ nguyên lời kể của họ qua các trích dẫn trực tiếp. Trong bản tiếng Việt, một số mục thể hiện cách nói địa phương trong cách sử dụng danh từ, động từ hay cách đặt câu. Đôi khi đó là dấu vết của văn hóa miền Tây Nam Bộ. Những khi khác, nó cho thấy sự giao thoa với văn hóa Khmer – kết quả một lịch sử lâu dài của những cuộc dịch chuyển, gặp gỡ và chuyển biến văn hóa.</p>
