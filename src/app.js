@@ -65,8 +65,8 @@ function pageTitle() {
 function pick(id) {
   const set = stories[id];
   if (!set) return null;
-  const used = set[lang] ? lang : Object.keys(set)[0];
-  return { s: set[used], used };
+  const used = set[lang] ? lang : (set.vi ? "vi" : "en");
+  return { s: set[used], used, plates: set.plates ?? [], accent: set.accent };
 }
 
 function setLang(next) {
@@ -93,7 +93,7 @@ function setLang(next) {
 function open(id, push = true) {
   const hit = pick(id);
   if (!hit) return;
-  const { s, used } = hit;
+  const { s, used, plates, accent } = hit;
   current = id;
   const order = scene.objects.findIndex((o) => o.id === id) + 1;
   $("#r-id").textContent = `${String(order).padStart(2, "0")} / ${String(scene.objects.length).padStart(2, "0")}`;
@@ -103,6 +103,19 @@ function open(id, push = true) {
   // The notice is phrased for the reader: their language is the one missing.
   $("#r-note").textContent = used === lang ? "" : NOTICE[lang];
   $("#r-note").hidden = used === lang;
+  // The story page (Figma STORY frames): first numbered plate alone at the top, the rest
+  // in the left column, the text in the right one in the story's accent colour.
+  const hero = $("#r-hero");
+  hero.src = plates[0] ?? "";
+  hero.alt = plates[0] ? `Minh hoạ · Illustration: ${s.title}` : "";
+  const col = $("#r-imgs");
+  col.replaceChildren(...plates.slice(1).map((src) => {
+    const img = document.createElement("img");
+    img.src = src; img.alt = ""; img.decoding = "async"; img.loading = "lazy";
+    return img;
+  }));
+  $("#r-cols").classList.toggle("no-imgs", plates.length < 2);
+  dlg.style.setProperty("--acc", accent ?? s.accent ?? "#1d1a16");
   // Trusted content: this HTML is generated at build time by marked from markdown
   // committed in content/stories/, so it cannot carry anything a repo author did not
   // write. Nothing here comes from a URL, storage or network input.

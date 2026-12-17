@@ -75,6 +75,33 @@ for (const o of scene.objects) {
 }
 for (const id of Object.keys(stories)) if (!seen.has(id)) errors.push(`${id}: story exists but object is not in scene.json`);
 
+// Story plates: the numbered images in the object's delivery folder (see scripts/story_assets.py).
+// 1 is the object plate that tops the page, the rest are the story illustrations in order.
+const storyImages = (id) => {
+  const dir = r("assets/story", id);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => /^\d+\.webp$/.test(f))
+    .sort((a, b) => parseInt(a) - parseInt(b))
+    .map((f) => `/assets/story/${id}/${f}`);
+};
+// The Figma STORY frames give Khăn and Đinh búa a deep red accent, Cánh cửa and Lời ru a blue
+// one, and the pull quotes a near-black. Stories without a frame follow their author's colour:
+// Lucrezia's blue, Mai's red (Lời ru is Mai's but drawn blue in Figma).
+const ACCENT = { "mai-loi-ru": "#1b487b" };
+const accentFor = (id, author) => ACCENT[id] ?? (author === "Mai" ? "#830e10" : "#1b487b");
+for (const id of Object.keys(stories)) {
+  const imgs = storyImages(id);
+  if (!imgs.length) errors.push(`${id}: no story images at assets/story/${id}/*.webp`);
+  // Shared by both languages, so kept once at the story's root rather than inside vi/en:
+  // duplicating the plate list doubles the images a single-file export has to inline.
+  stories[id].plates = imgs;
+  for (const lang of LANGS) {
+    if (stories[id][lang]) stories[id][lang].accent = accentFor(id, stories[id][lang].author);
+  }
+  stories[id].accent = accentFor(id, stories[id].vi?.author || stories[id].en?.author || "");
+}
+
 if (errors.length) {
   console.error("build failed:\n  " + errors.join("\n  "));
   process.exit(1);

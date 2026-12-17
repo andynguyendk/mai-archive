@@ -78,6 +78,9 @@ def main():
     used = {}
     # Images inside the scene data, then inside the CSS, then the markup itself.
     scene_txt = inline_images(json.dumps(scene, ensure_ascii=False), used)
+    # The story pages carry their own plates (hero + left-column illustrations); inline them too
+    # or the single file would show a story with a broken picture.
+    stories_txt = inline_images(json.dumps(stories, ensure_ascii=False), used)
     css = re.sub(r'url\("?(/assets/[^")]+)"?\)',
                  lambda m: 'url("%s")' % used.setdefault(
                      m.group(1), data_uri(m.group(1)) if os.path.exists(
@@ -93,7 +96,7 @@ def main():
     shim = (
         '<script>\n'
         'window.__SCENE__ = ' + scene_txt + ';\n'
-        'window.__STORIES__ = ' + json.dumps(stories, ensure_ascii=False) + ';\n'
+        'window.__STORIES__ = ' + stories_txt + ';\n'
         '(function(){\n'
         '  const real = window.fetch ? window.fetch.bind(window) : null;\n'
         '  const canned = {"/scene.json": window.__SCENE__, "/stories.json": window.__STORIES__};\n'

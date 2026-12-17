@@ -52,14 +52,19 @@
 
 <!-- Quiet build stamp, bottom right, over the painting. Small enough to stay out of the
      way of the artwork, present enough that a version can be identified from a screen. -->
-<p class="build-stamp" id="build-stamp">v1.0.23</p>
+<p class="build-stamp" id="build-stamp">v1.0.24</p>
 
 <!-- The object under the pointer is named here. Without it a visitor has to guess which
      of several overlapping plates they are about to open, which is the other half of the
      overlap problem: the picking is right, but nothing says so. -->
 <p class="pickname" id="pickname" aria-live="polite"></p>
 
-<dialog id="reader" aria-labelledby="r-title">
+<!-- The story page, built after the STORY frames in Figma: the graph-paper tile, the object
+     plate alone at the top on the first band, then the illustrations in a left column and the
+     text in a right column. The bar keeps the old reader's controls (position in the set,
+     title, credit, language, close); the plates come from each object's numbered delivery
+     files, first one as the plate that tops the page. -->
+<dialog id="reader" class="story" aria-labelledby="r-title">
   <div class="dlg-head">
     <div class="dlg-titles">
       <span class="id" id="r-id"></span>
@@ -69,9 +74,13 @@
     <button class="lang" id="r-lang" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
     <button class="close" id="r-close" type="button" aria-label="Đóng · Close">×</button>
   </div>
-  <div class="dlg-body">
-    <p class="tl-note" id="r-note" hidden></p>
-    <div id="r-body"></div>
+  <div class="st-hero"><img id="r-hero" alt="" decoding="async"></div>
+  <div class="st-cols" id="r-cols">
+    <div class="st-imgs" id="r-imgs"></div>
+    <div class="st-text">
+      <p class="tl-note" id="r-note" hidden></p>
+      <div id="r-body"></div>
+    </div>
   </div>
 </dialog>
 

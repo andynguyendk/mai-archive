@@ -200,3 +200,22 @@ do not footnote the same sections — English has a note for the currency story 
 lacks, Vietnamese has notes for the mini garden and the anchor that English lacks — and the
 import keeps each language's own set rather than inventing one. The English pot-lid note
 exists in the doc with no marker in its text; the marker went on the sentence it explains.
+
+## The story page follows the Figma STORY frames
+
+Each object's detail dialog is now a story page: the cream graph-paper tile (the same
+1440×1021 image the four STORY frames repeat on every 1280×910 band, at 85%, white rows
+trimmed so it repeats without a seam), the object plate alone on the first band, then the
+numbered illustrations in a left column and the text in a right column. Geometry is the
+frame's own at 1280 wide, carried in viewport units: image column at x 43, width 455; text
+column at x 537, width 665; Bellota Text 32 px; quotes italic in near-black. Accent is
+deep red for Mai's stories and blue for Lucrezia's, as the frames draw them (Lời ru is
+Mai's but drawn blue); the four unframed authors' stories follow the same rule. Phones get
+one column: plate, text, then the plates.
+
+The plates are the numbered PNGs in the delivery folders named in
+`drive_assets/manifest.json` (script `scripts/story_assets.py` resizes to 1600 px WebP at
+`assets/story/<id>/`; the first number is the plate that tops the page). The note list and
+numbered superscript markers stay as they were. The single-file copies now inline the story
+plates too (`stories.json` keeps the plate list once per story, not per language) and weigh
+about 9 MB.
