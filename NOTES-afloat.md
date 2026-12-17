@@ -219,3 +219,8 @@ The plates are the numbered PNGs in the delivery folders named in
 numbered superscript markers stay as they were. The single-file copies now inline the story
 plates too (`stories.json` keeps the plate list once per story, not per language) and weigh
 about 9 MB.
+
+The story page is a popup modal again, as before: centred, min(1180px, 94vw) wide, up to
+88dvh tall, over the dimmed painting, scrolling inside. Its columns and type are measured
+in container-query units (cqw) against the dialog's own width, so the 1280-wide frame still
+scales as one piece whatever the popup is sized to. v1.0.25.
