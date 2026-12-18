@@ -250,3 +250,19 @@ from the live Drive folder before rebuilding.
 Trang 3: the two co-researcher names in the team list are buttons; clicking one opens the
 biography from `content/about.<lang>.md` (the `.bio` blocks, already rendered but hidden
 in the essay column) in a `<dialog id="bio">` card. v1.0.26.
+
+## Hover fixes for the clay cooking pot and Lời ru (Dec 2026)
+
+`hover_from_frame.py` builds each lift from the frame, masked by the delivered plate's
+silhouette. Two objects fooled it. The pot's outlined silhouette missed the artist's pale
+wash around the bowl, so its lift looked clipped. Lời ru's recovery had handed the whole
+hammock and the sleeping figures to Võng (the lower layer); Lời ru's resting plate was
+empty, so its lift sat on top of the same paint and the sleeper appeared twice.
+
+- Pot: its box overlaps nothing that matters, so its lift is now simply its resting
+  plate. On hover the object scales and takes the shadow without a second drawing.
+- Lời ru: `scripts/replate_loiru.py` splits the ownership — the sleeper gets Lời ru's
+  plate (frame pixels under the delivered silhouette, aligned to the frame ink by ECC),
+  and Võng's plate is divided by that silhouette (multiply algebra) so the hammock stays
+  the same colour with or without the sleeper over it. Lời ru's hover is the same cut as
+  its resting plate.
