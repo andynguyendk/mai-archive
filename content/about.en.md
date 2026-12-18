@@ -5,7 +5,7 @@ lang: en
 
 <div class="ab-team">
 <h1>THE TEAM</h1>
-<p class="team-credit"><strong>Co-research &amp; Curatorship:</strong><br>Lucrezia Canzutti<br>Nguyễn Thị Thanh Mai</p>
+<p class="team-credit"><strong>Co-research &amp; Curatorship:</strong><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
 <div class="about-credit-list">
 <p><strong>Translation</strong>: Lêna Bùi</p>
 <p><strong>Editing</strong>: Trà Nguyễn</p>

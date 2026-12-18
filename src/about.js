@@ -29,6 +29,7 @@ async function show(next) {
   if (project) project.remove();
   $(".team-copy").innerHTML = teamCopy;
   $(".about-project-col").innerHTML = project?.innerHTML ?? "";
+  if ($("#bio").open) $("#bio").close();
   mount.lang = next;
   document.documentElement.lang = next;
   document.title = TITLE[next];
@@ -48,4 +49,25 @@ function setLang(next) {
 }
 
 $("#lang").addEventListener("click", () => setLang(lang === "vi" ? "en" : "vi"));
+
+// Trang 3: the two co-researcher names open their biographies in a popup. The biography
+// paragraphs are the same content/about.<lang>.md blocks the build already renders (hidden
+// in the essay column), so both languages come along with the normal language switch.
+const bioDlg = $("#bio");
+$(".team-copy").addEventListener("click", (e) => {
+  const btn = e.target.closest(".bio-link");
+  if (!btn) return;
+  const bios = [...document.querySelectorAll(".about-project-col .bio")];
+  const bio = bios[Number(btn.dataset.bio)];
+  if (!bio) return;
+  const h3 = bio.querySelector("h3");
+  $("#bio-title").textContent = h3?.textContent ?? btn.textContent;
+  const copy = bio.cloneNode(true);
+  copy.querySelector("h3")?.remove();
+  $("#bio-body").innerHTML = copy.innerHTML;   // build-time markdown from the repo, same trust boundary as the essay
+  bioDlg.showModal();
+});
+$("#bio-close").addEventListener("click", () => bioDlg.close());
+bioDlg.addEventListener("click", (e) => { if (e.target === bioDlg) bioDlg.close(); });
+
 setLang(lang);

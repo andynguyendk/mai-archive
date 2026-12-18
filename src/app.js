@@ -66,7 +66,10 @@ function pick(id) {
   const set = stories[id];
   if (!set) return null;
   const used = set[lang] ? lang : (set.vi ? "vi" : "en");
-  return { s: set[used], used, plates: set.plates ?? [], accent: set.accent };
+  return {
+    s: set[used], used, plates: set.plates ?? [], accent: set.accent,
+    layout: set.layout ?? "rule", font: set[used]?.font ?? "bellota",
+  };
 }
 
 function setLang(next) {
@@ -93,7 +96,7 @@ function setLang(next) {
 function open(id, push = true) {
   const hit = pick(id);
   if (!hit) return;
-  const { s, used, plates, accent } = hit;
+  const { s, used, plates, accent, layout, font } = hit;
   current = id;
   const order = scene.objects.findIndex((o) => o.id === id) + 1;
   $("#r-id").textContent = `${String(order).padStart(2, "0")} / ${String(scene.objects.length).padStart(2, "0")}`;
@@ -103,19 +106,40 @@ function open(id, push = true) {
   // The notice is phrased for the reader: their language is the one missing.
   $("#r-note").textContent = used === lang ? "" : NOTICE[lang];
   $("#r-note").hidden = used === lang;
-  // The story page (Figma STORY frames): first numbered plate alone at the top, the rest
-  // in the left column, the text in the right one in the story's accent colour.
+  // Trang 2 rules: plate 1 tops the page on its own; with 3+ plates the last one closes
+  // the page under the text; the plates in between run down the left column. The three
+  // Figma-exception stories keep every remaining plate in the left column.
+  // Portrait or near-square plates stay around 40% wide; genuinely landscape ones go to 75%.
+  const shapeOf = (img) => (img.naturalWidth / img.naturalHeight >= 1.25 ? "landscape" : "portrait");
   const hero = $("#r-hero");
+  hero.dataset.shape = "";
+  hero.onload = () => { hero.dataset.shape = shapeOf(hero); };
   hero.src = plates[0] ?? "";
   hero.alt = plates[0] ? `Minh hoạ · Illustration: ${s.title}` : "";
+  const mid = layout === "figma" ? plates.slice(1) : (plates.length >= 3 ? plates.slice(1, -1) : plates.slice(1));
+  const endSrc = layout === "rule" && plates.length >= 3 ? plates[plates.length - 1] : "";
   const col = $("#r-imgs");
-  col.replaceChildren(...plates.slice(1).map((src) => {
+  col.dataset.n = String(mid.length);
+  col.replaceChildren(...mid.map((src) => {
     const img = document.createElement("img");
     img.src = src; img.alt = ""; img.decoding = "async"; img.loading = "lazy";
     return img;
   }));
-  $("#r-cols").classList.toggle("no-imgs", plates.length < 2);
-  dlg.style.setProperty("--acc", accent ?? s.accent ?? "#1d1a16");
+  $("#r-cols").classList.toggle("no-imgs", !mid.length);
+  const end = $("#r-end");
+  end.hidden = !endSrc;
+  if (endSrc) {
+    const endImg = $("#r-end-img");
+    endImg.dataset.shape = "";
+    endImg.onload = () => { endImg.dataset.shape = shapeOf(endImg); };
+    endImg.src = endSrc;
+  } else {
+    $("#r-end-img").removeAttribute("src");
+  }
+  dlg.dataset.layout = layout;
+  dlg.dataset.font = font;
+  dlg.style.setProperty("--f-story", font === "lora" ? '"Lora", Georgia, serif' : '"Bellota Text", "Palatino Linotype", Palatino, Georgia, serif');
+  dlg.style.setProperty("--acc", accent ?? (layout === "rule" ? "#3b3228" : "#1d1a16"));
   // Trusted content: this HTML is generated at build time by marked from markdown
   // committed in content/stories/, so it cannot carry anything a repo author did not
   // write. Nothing here comes from a URL, storage or network input.

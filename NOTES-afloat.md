@@ -224,3 +224,29 @@ The story page is a popup modal again, as before: centred, min(1180px, 94vw) wid
 88dvh tall, over the dimmed painting, scrolling inside. Its columns and type are measured
 in container-query units (cqw) against the dialog's own width, so the 1280-wide frame still
 scales as one piece whatever the popup is sized to. v1.0.25.
+
+## The owner's layout rules ("Bộ quy tắc dàn trang", Dec 2026)
+
+The rules supersede the frame-derived template for every story except Khăn chàng, Đinh búa
+and Lời ru, which keep their own Figma frames (`layout: "figma"` in `stories.json`). The
+rest use `layout: "rule"`, built after the Cánh cửa sample: plate 1 centred at the top
+(40% wide when portrait or near-square, 75% when landscape), the last plate as a closing
+image at the foot (85% landscape / 35% portrait) when there are 3+ plates, and the plates
+in between down the left column. Body grid: 7% side margins, 31% images / 6% gutter / 63%
+text of the content box. The first left plate top-aligns with the first text line; gaps
+between stacked left plates equal 7.5 lines of the right-hand text (5 lines before the last
+plate when the column holds three).
+
+Type: Bellota Text under 300 words, Lora over 300 (counted per language, notes included);
+text #3b3228, line-height 1.5, ragged right, 45-55 characters per line (the font size is
+tuned per face to keep that measure). Curly-quoted speech is wrapped in `<em>` at build
+time. The standard stories have no accent colour; the three exceptions keep their deep red
+/ blue.
+
+`scripts/story_assets.py` now reads the refreshed delivery folders (Đinh búa arrived as
+four separate plates instead of a composite) — `drive_assets/story_raw/` was re-fetched
+from the live Drive folder before rebuilding.
+
+Trang 3: the two co-researcher names in the team list are buttons; clicking one opens the
+biography from `content/about.<lang>.md` (the `.bio` blocks, already rendered but hidden
+in the essay column) in a `<dialog id="bio">` card. v1.0.26.

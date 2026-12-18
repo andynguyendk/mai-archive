@@ -26,6 +26,19 @@ const errors = [];
 const stories = {};
 const missingLang = [];
 
+// Trang 2 layout rules ("Bộ quy tắc dàn trang"): every story follows the standard template
+// (Cánh cửa is its Figma sample) except the three objects drawn on their own frames.
+const FIGMA_LAYOUT = new Set(["mai-khan-chang", "mai-dinh-bua", "mai-loi-ru"]);
+
+// Direct speech sits in curly quotes and is set in italics; narration stays upright.
+// Only quote pairs outside HTML tags are touched.
+const italicQuotes = (html) => html
+  .split(/(<[^>]*>)/)
+  .map((part, i) => (i % 2 ? part : part.replace(/“([^”<]+)”/g, "“<em>$1</em>”")))
+  .join("");
+
+const wordCount = (html) => (html.replace(/<[^>]*>/g, " ").match(/[\p{L}\p{N}]+/gu) || []).length;
+
 for (const f of readdirSync(r("content/stories"))) {
   const m = f.match(/^(.+)\.(vi|en)\.md$/);
   if (!m) { errors.push(`bad filename: ${f} (want <id>.vi.md / <id>.en.md)`); continue; }
@@ -35,7 +48,17 @@ for (const f of readdirSync(r("content/stories"))) {
   if (data.lang && data.lang !== lang) errors.push(`${f}: frontmatter lang "${data.lang}" != filename lang "${lang}"`);
   if (!data.title) errors.push(`${f}: missing title`);
   if (!data.author) errors.push(`${f}: missing author (rendered as the credit line)`);
-  (stories[id] ??= {})[lang] = { title: data.title ?? id, author: data.author ?? "", html: marked.parse(content) };
+  let html = marked.parse(content);
+  if (!FIGMA_LAYOUT.has(id)) html = italicQuotes(html);
+  const words = wordCount(html);
+  (stories[id] ??= {})[lang] = {
+    title: data.title ?? id,
+    author: data.author ?? "",
+    html,
+    words,
+    // Under 300 words Bellota Text, over 300 Lora (the rules give the cut at 300).
+    font: words > 300 ? "lora" : "bellota",
+  };
 }
 
 const seen = new Set();
@@ -69,6 +92,7 @@ for (const o of scene.objects) {
       title: o.title[lang] ?? o.title.vi,
       author: "",
       pending: true,
+      font: "bellota",
       html: `<p class="pending">${PENDING[lang]}</p>`,
     };
   }
@@ -85,21 +109,22 @@ const storyImages = (id) => {
     .sort((a, b) => parseInt(a) - parseInt(b))
     .map((f) => `/assets/story/${id}/${f}`);
 };
-// The Figma STORY frames give Khăn and Đinh búa a deep red accent, Cánh cửa and Lời ru a blue
-// one, and the pull quotes a near-black. Stories without a frame follow their author's colour:
-// Lucrezia's blue, Mai's red (Lời ru is Mai's but drawn blue in Figma).
-const ACCENT = { "mai-loi-ru": "#1b487b" };
-const accentFor = (id, author) => ACCENT[id] ?? (author === "Mai" ? "#830e10" : "#1b487b");
+// The Figma exceptions keep their framed colours: Khăn and Đinh búa deep red, Lời ru blue.
+// Every other story uses the standard brown the rules give for the text (#3b3228).
+const ACCENT = { "mai-khan-chang": "#830e10", "mai-dinh-bua": "#830e10", "mai-loi-ru": "#1b487b" };
+const accentFor = (id) => ACCENT[id];
 for (const id of Object.keys(stories)) {
   const imgs = storyImages(id);
   if (!imgs.length) errors.push(`${id}: no story images at assets/story/${id}/*.webp`);
   // Shared by both languages, so kept once at the story's root rather than inside vi/en:
   // duplicating the plate list doubles the images a single-file export has to inline.
   stories[id].plates = imgs;
+  stories[id].layout = FIGMA_LAYOUT.has(id) ? "figma" : "rule";
+  const accent = accentFor(id);
   for (const lang of LANGS) {
-    if (stories[id][lang]) stories[id][lang].accent = accentFor(id, stories[id][lang].author);
+    if (stories[id][lang]) stories[id][lang].accent = accent;
   }
-  stories[id].accent = accentFor(id, stories[id].vi?.author || stories[id].en?.author || "");
+  if (accent) stories[id].accent = accent;
 }
 
 if (errors.length) {
