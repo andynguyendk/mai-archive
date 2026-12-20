@@ -323,3 +323,12 @@ copy fixes.
   frame reading order (sorted by y) and the old hero/colls/end blocks are
   hidden with `!important`. On phones each image keeps its frame aspect ratio
   and crop, ornaments render at 44% width, and the text stays a single column.
+
+### Door orientation (v1.0.32)
+
+- The blue door illustration on the Cửa detail page (`lucrezia-cua`, plate 1)
+  was painted on its head. The story front-matter now carries an optional
+  `plate_rotate: [180, 0, 0, 0]` list (degrees, plate order); the build copies
+  it to `stories[id].plateRotate` and `app.js` applies it as a CSS transform to
+  the hero, mid and closing plates. The home-scene object is left upright
+  (`rot: 0`); the turn belongs to the detail page only.

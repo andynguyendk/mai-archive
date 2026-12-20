@@ -69,6 +69,7 @@ function pick(id) {
     s: set[used], used, plates: set.plates ?? [], accent: set.accent,
     layout: set.layout ?? "rule", font: set[used]?.font ?? "bellota",
     geom: set.geom ?? null, blocks: set[used]?.blocks ?? [],
+    plateRotate: set.plateRotate ?? [],
   };
 }
 
@@ -188,7 +189,7 @@ function renderGeom(geom, id, blocks, lang) {
 function open(id, push = true) {
   const hit = pick(id);
   if (!hit) return;
-  const { s, used, plates, accent, layout, font, geom, blocks } = hit;
+  const { s, used, plates, accent, layout, font, geom, blocks, plateRotate } = hit;
   current = id;
   // The notice is phrased for the reader: their language is the one missing.
   $("#r-note").textContent = used === lang ? "" : NOTICE[lang];
@@ -201,15 +202,19 @@ function open(id, push = true) {
   const hero = $("#r-hero");
   hero.dataset.shape = "";
   hero.onload = () => { hero.dataset.shape = shapeOf(hero); };
+  const turn = (deg) => (deg ? `rotate(${deg}deg)` : "");
   hero.src = plates[0] ?? "";
   hero.alt = plates[0] ? `Minh hoạ · Illustration: ${s.title}` : "";
+  hero.style.transform = turn(plateRotate[0]);
+  const midStart = 1;
   const mid = layout === "figma" ? plates.slice(1) : (plates.length >= 3 ? plates.slice(1, -1) : plates.slice(1));
   const endSrc = layout === "rule" && plates.length >= 3 ? plates[plates.length - 1] : "";
   const col = $("#r-imgs");
   col.dataset.n = String(mid.length);
-  col.replaceChildren(...mid.map((src) => {
+  col.replaceChildren(...mid.map((src, k) => {
     const img = document.createElement("img");
     img.src = src; img.alt = ""; img.decoding = "async"; img.loading = "lazy";
+    img.style.transform = turn(plateRotate[midStart + k]);
     return img;
   }));
   $("#r-cols").classList.toggle("no-imgs", !mid.length);
@@ -220,6 +225,7 @@ function open(id, push = true) {
     endImg.dataset.shape = "";
     endImg.onload = () => { endImg.dataset.shape = shapeOf(endImg); };
     endImg.src = endSrc;
+    endImg.style.transform = turn(plateRotate[plates.length - 1]);
   } else {
     $("#r-end-img").removeAttribute("src");
   }

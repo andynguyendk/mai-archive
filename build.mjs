@@ -91,6 +91,10 @@ for (const f of readdirSync(r("content/stories"))) {
     // Under 300 words Bellota Text, over 300 Lora (the rules give the cut at 300).
     font: words > 300 ? "lora" : "bellota",
   };
+  // Optional per-plate turn (degrees, in plate order) for an illustration whose
+  // artwork is stored on its head. Shared by both languages, kept once.
+  const pr = Array.isArray(data.plate_rotate) ? data.plate_rotate.map(Number) : null;
+  if (pr && !stories[id].plateRotate) stories[id].plateRotate = pr;
 }
 
 for (const id of Object.keys(STORY_LAYOUTS)) {
