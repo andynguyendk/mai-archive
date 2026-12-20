@@ -307,3 +307,19 @@ copy fixes.
   Phones fall back to a single flow column (the geometric layout scales poorly
   under ~860px). `story_layouts.py` and the nodes snapshot are kept in the repo
   so a re-layout can be regenerated without guessing coordinates.
+
+### Follow-up after client recheck of Lời ru (v1.0.30)
+
+- Image nodes in the STORY frames are blended `MULTIPLY` with the paper in
+  Figma (all except Khăn plate 4, which carries its own alpha and is
+  `PASS_THROUGH`). `story_layouts.py` now records each node's `blend`, and the
+  geom renderer sets `mix-blend-mode: multiply` on those images, so the white
+  paper of the scans disappears into the grid paper instead of showing as
+  white rectangles.
+- The phone fallback was stacking every image before every text block, and the
+  old `.st-cols` block (hidden only by the desktop rule) was still `display:
+  flex` inside the mobile media query, so phones showed the story pictures a
+  second time - the duplicated photos. Geom children are now inserted in
+  frame reading order (sorted by y) and the old hero/colls/end blocks are
+  hidden with `!important`. On phones each image keeps its frame aspect ratio
+  and crop, ornaments render at 44% width, and the text stays a single column.

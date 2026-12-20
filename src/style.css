@@ -528,7 +528,7 @@ dialog.story[data-layout="figma"] .st-text #r-body .verse { line-height: 1.5; }
 /* ---------- Figma-frame stories laid out from content/story-layouts.json ---------- */
 dialog.story[data-mode="geom"] .st-hero,
 dialog.story[data-mode="geom"] .st-cols,
-dialog.story[data-mode="geom"] .st-end { display: none; }
+dialog.story[data-mode="geom"] .st-end { display: none !important; }
 .figma-page { position: relative; width: 100%; }
 .fimg { position: absolute; overflow: hidden; }
 .fimg img { display: block; }
@@ -579,12 +579,16 @@ dialog.story[data-mode="geom"] .st-end { display: none; }
     width: auto !important;
     height: auto !important;
   }
-  dialog.story[data-mode="geom"] .fimg { margin: 16px 0; }
-  dialog.story[data-mode="geom"] .fimg img {
-    position: static !important;
+  dialog.story[data-mode="geom"] .fimg {
+    position: relative !important;
     width: 100% !important;
-    height: auto !important;
-    max-width: 100% !important;
+    margin: 18px 0;
+    overflow: hidden;
+  }
+  dialog.story[data-mode="geom"] .fimg--decor {
+    width: 44% !important;
+    max-width: 190px;
+    margin: 10px 0 10px 4%;
   }
   dialog.story[data-mode="geom"] .ftext {
     font-size: 1.05rem !important;
@@ -597,7 +601,6 @@ dialog.story[data-mode="geom"] .st-end { display: none; }
   }
   dialog.story[data-mode="geom"] .fflow p { margin-bottom: 2rem; }
   dialog.story[data-mode="geom"] .fflow-imgwrap { width: 100%; margin: 24px 0; }
-  dialog.story[data-mode="geom"] .fflow-imgwrap img { position: static !important; width: 100% !important; height: auto !important; max-width: 100% !important; }
   dialog.story .dlg-head { padding: 10px 14px 12px; gap: 0.5rem; }
   .dlg-titles { gap: 0.55em; }
   dialog.story .dlg-head .id { font-size: 0.58rem; letter-spacing: 0.14em; }

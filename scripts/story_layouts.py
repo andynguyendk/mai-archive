@@ -70,6 +70,9 @@ def image(node, plate=None, fit=None):
         "y": round(bb["y"] - frame_bb["y"], 1),
         "w": round(bb["width"], 1),
         "h": round(bb["height"], 1),
+        # Figma blends the watercolour scans with the paper (MULTIPLY); one
+        # Khăn image carries its own alpha instead (PASS_THROUGH).
+        "blend": node.get("blendMode", "PASS_THROUGH"),
     }
     if fit:
         out["fit"] = fit
@@ -153,6 +156,7 @@ out["mai-loi-ru"] = {
         "fs": 29, "lh": 37.12, "font": "Lora", "color": "#1b487b",
         "blocks": {"vi": list(range(8, 36)), "en": list(range(8, 36))},
         "thenImage": "3",
+        "thenBlend": find(doc, "282:62").get("blendMode", "PASS_THROUGH"),
         "thenImageCrop": [round(ctr[0][0], 4), round(ctr[0][2], 4), round(ctr[1][1], 4), round(ctr[1][2], 4)],
         "thenW": 1275,
         "thenH": 497,

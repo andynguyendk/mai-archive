@@ -106,22 +106,25 @@ function renderGeom(geom, id, blocks, lang) {
   page.replaceChildren();
   page.style.height = "";
   const fw = geom.frameW;
+  const items = [];
   for (const im of geom.images) {
     const holder = document.createElement("div");
-    holder.className = "fimg";
+    holder.className = "fimg" + (im.src === "decor" ? " fimg--decor" : "");
     holder.style.cssText = `left:${frameCqw(im.x, fw)};top:${frameCqw(im.y, fw)};width:${frameCqw(im.w, fw)};height:${frameCqw(im.h, fw)};`;
+    holder.style.aspectRatio = `${im.w} / ${im.h}`;
     const img = new Image();
     img.alt = "";
     img.decoding = "async";
     img.src = `/assets/story/${id}/${im.src === "decor" ? "decor" : im.src}.webp`;
+    img.style.mixBlendMode = im.blend === "MULTIPLY" ? "multiply" : "normal";
     if (im.crop) {
       const [sx, tx, sy, ty] = im.crop;
-      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;mix-blend-mode:${img.style.mixBlendMode};`;
     } else {
-      img.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:${img.style.mixBlendMode};`;
     }
     holder.append(img);
-    page.append(holder);
+    items.push({ y: im.y, el: holder });
   }
   for (const t of geom.texts) {
     const idx = t.blocks[lang] ?? t.blocks.vi ?? [];
@@ -132,7 +135,7 @@ function renderGeom(geom, id, blocks, lang) {
       : `"${t.font}", Georgia, serif`;
     div.style.cssText = `left:${frameCqw(t.x, fw)};top:${frameCqw(t.y, fw)};width:${frameCqw(t.w, fw)};font-family:${fam};font-weight:${t.weight ?? 400};font-style:${t.italic ? "italic" : "normal"};font-size:${frameCqw(t.fs, fw)};line-height:${frameCqw(t.lh, fw)};color:${t.color};`;
     div.innerHTML = idx.map((k) => blocks[k] ?? "").join("");
-    page.append(div);
+    items.push({ y: t.y, el: div });
   }
   if (geom.flow) {
     const f = geom.flow;
@@ -149,19 +152,26 @@ function renderGeom(geom, id, blocks, lang) {
     img.alt = "";
     img.decoding = "async";
     img.src = `/assets/story/${id}/${f.thenImage}.webp`;
+    const blend = f.thenBlend === "MULTIPLY" ? "multiply" : "normal";
     if (f.thenImageCrop) {
       const [sx, tx, sy, ty] = f.thenImageCrop;
-      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;mix-blend-mode:${blend};`;
     } else {
-      img.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:${blend};`;
     }
+    wrap.style.mixBlendMode = blend;
     wrap.append(img);
     flow.append(wrap);
     const tailBox = document.createElement("div");
     tailBox.innerHTML = tail.map((k) => blocks[k] ?? "").join("");
     flow.append(tailBox);
-    page.append(flow);
+    items.push({ y: f.y, el: flow });
   }
+  // DOM order follows the frame's reading order so the phone layout (which
+  // stacks everything in one column) reads top to bottom instead of grouping
+  // all the pictures above all the text.
+  items.sort((a, b) => a.y - b.y);
+  for (const it of items) page.append(it.el);
   const fit = () => {
     let bottom = 0;
     for (const c of page.children) {
