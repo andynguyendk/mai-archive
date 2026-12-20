@@ -20,5 +20,3 @@ Predicting that life might become more difficult and expensive in the following 
 She had learned to cook with fire in the refugee camps.
 
 History had taught her to survive.
-
-Stories written by Mai

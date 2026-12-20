@@ -105,6 +105,11 @@ def main():
         dst = os.path.join(OUT, "bg.webp")
         bg.save(dst, "WEBP", quality=86, method=6)
         print(f"  bg.webp  {bg.size}  {round(os.path.getsize(dst) / 1024)} KB")
+        # The About page (ABOUT-TRANG3) and the biography sheet (ABOUT-Lu) use the paper tile
+        # at full strength, not the 85% story blend.
+        about = os.path.join(ROOT, "assets", "about-bg.webp")
+        over.save(about, "WEBP", quality=86, method=6)
+        print(f"  about-bg.webp  {over.size}  {round(os.path.getsize(about) / 1024)} KB")
     else:
         missing.append("bg tile: drive_assets/story_bg/tile.png not found")
 

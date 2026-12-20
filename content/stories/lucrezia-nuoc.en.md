@@ -22,7 +22,7 @@ At stake in evictions is not just making a living, but the very possibility of m
 <div class="notes">
 <span class="notes-head">Notes</span>
 <ol>
-<li>Chann, Sopheak, et al. "Disorientations: The political ecology of “displacing” floating communities from Cambodia's Tonle Sap Lake." Antipode 56.5 (2024): 1535-1559. https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024</li>
+<li>Chann, Sopheak, et al. "Disorientations: The political ecology of “displacing” floating communities from Cambodia's Tonle Sap Lake." Antipode 56.5 (2024): 1535-1559. <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024">https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024</a></li>
 <li>ibid.</li>
 </ol>
 </div>

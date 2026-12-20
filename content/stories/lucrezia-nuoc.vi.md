@@ -22,7 +22,7 @@ Những mối dây gia đình và cộng đồng cũng bị xáo trộn khi đ�
 <div class="notes">
 <span class="notes-head">Ghi chú</span>
 <ol>
-<li>Chann, Sopheak, et al. "Disorientations: The political ecology of “displacing” floating communities from Cambodia's Tonle Sap Lake." Antipode 56.5 (2024): 1535-1559. https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024</li>
+<li>Chann, Sopheak, et al. "Disorientations: The political ecology of “displacing” floating communities from Cambodia's Tonle Sap Lake." Antipode 56.5 (2024): 1535-1559. <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024">https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13024</a></li>
 <li>Tlđd.</li>
 </ol>
 </div>

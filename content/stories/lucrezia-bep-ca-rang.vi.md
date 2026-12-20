@@ -20,5 +20,3 @@ Dự đoán rằng cuộc sống có thể trở nên khó khăn và đắt đ�
 Bà đã từng học cách nấu ăn bằng củi lửa trong những trại tị nạn.
 
 Lịch sử đã dạy bà cách sinh tồn.
-
-Các câu chuyện viết bởi Mai

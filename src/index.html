@@ -52,7 +52,7 @@
 
 <!-- Quiet build stamp, bottom right, over the painting. Small enough to stay out of the
      way of the artwork, present enough that a version can be identified from a screen. -->
-<p class="build-stamp" id="build-stamp">v1.0.28</p>
+<p class="build-stamp" id="build-stamp">v1.0.29</p>
 
 <!-- The object under the pointer is named here. Without it a visitor has to guess which
      of several overlapping plates they are about to open, which is the other half of the
@@ -64,16 +64,12 @@
      text in a right column. The bar keeps the old reader's controls (position in the set,
      title, credit, language, close); the plates come from each object's numbered delivery
      files, first one as the plate that tops the page. -->
-<dialog id="reader" class="story" aria-labelledby="r-title">
+<dialog id="reader" class="story" aria-label="Câu chuyện · Story">
   <div class="dlg-head">
-    <div class="dlg-titles">
-      <span class="id" id="r-id"></span>
-      <h2 id="r-title"></h2>
-      <span class="by" id="r-by" hidden></span>
-    </div>
     <button class="lang" id="r-lang" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
     <button class="close" id="r-close" type="button" aria-label="Đóng · Close">×</button>
   </div>
+  <div class="figma-page" id="r-figma" hidden></div>
   <div class="st-hero"><img id="r-hero" alt="" decoding="async"></div>
   <div class="st-cols" id="r-cols">
     <div class="st-imgs" id="r-imgs"></div>

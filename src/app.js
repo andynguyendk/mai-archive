@@ -21,7 +21,6 @@ const picker = attachPicker($("#stage"), scene, els, {
   },
 });
 
-const CREDIT = { vi: "Bởi", en: "By" };
 const NOTICE = {
   vi: "Chưa có bản dịch tiếng Việt. Nội dung dưới đây bằng tiếng Anh.",
   en: "No English translation yet. The text below is in Vietnamese.",
@@ -69,6 +68,7 @@ function pick(id) {
   return {
     s: set[used], used, plates: set.plates ?? [], accent: set.accent,
     layout: set.layout ?? "rule", font: set[used]?.font ?? "bellota",
+    geom: set.geom ?? null, blocks: set[used]?.blocks ?? [],
   };
 }
 
@@ -93,16 +93,93 @@ function setLang(next) {
   if (current) open(current, false);
 }
 
+const frameCqw = (v, fw) => `${(v / fw * 100).toFixed(4)}cqw`;
+
+// The three stories drawn on their own Figma frames (Khăn chàng, Đinh búa,
+// Lời ru) are laid out from content/story-layouts.json: absolute image boxes
+// with Figma's own image crop, and text groups placed in the frame's text
+// boxes. Positions are in frame pixels against the dialog's width, so the
+// 1280-wide frame scales as one piece.
+function renderGeom(geom, id, blocks, lang) {
+  const page = $("#r-figma");
+  page.hidden = false;
+  page.replaceChildren();
+  page.style.height = "";
+  const fw = geom.frameW;
+  for (const im of geom.images) {
+    const holder = document.createElement("div");
+    holder.className = "fimg";
+    holder.style.cssText = `left:${frameCqw(im.x, fw)};top:${frameCqw(im.y, fw)};width:${frameCqw(im.w, fw)};height:${frameCqw(im.h, fw)};`;
+    const img = new Image();
+    img.alt = "";
+    img.decoding = "async";
+    img.src = `/assets/story/${id}/${im.src === "decor" ? "decor" : im.src}.webp`;
+    if (im.crop) {
+      const [sx, tx, sy, ty] = im.crop;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
+    } else {
+      img.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+    }
+    holder.append(img);
+    page.append(holder);
+  }
+  for (const t of geom.texts) {
+    const idx = t.blocks[lang] ?? t.blocks.vi ?? [];
+    const div = document.createElement("div");
+    div.className = "ftext";
+    const fam = t.font === "Bellota Text"
+      ? '"Bellota Text", "Palatino Linotype", Palatino, Georgia, serif'
+      : `"${t.font}", Georgia, serif`;
+    div.style.cssText = `left:${frameCqw(t.x, fw)};top:${frameCqw(t.y, fw)};width:${frameCqw(t.w, fw)};font-family:${fam};font-weight:${t.weight ?? 400};font-style:${t.italic ? "italic" : "normal"};font-size:${frameCqw(t.fs, fw)};line-height:${frameCqw(t.lh, fw)};color:${t.color};`;
+    div.innerHTML = idx.map((k) => blocks[k] ?? "").join("");
+    page.append(div);
+  }
+  if (geom.flow) {
+    const f = geom.flow;
+    const flow = document.createElement("div");
+    flow.className = "fflow";
+    flow.style.cssText = `left:${frameCqw(f.x, fw)};top:${frameCqw(f.y, fw)};width:${frameCqw(f.w, fw)};font-family:"${f.font}", Georgia, serif;font-size:${frameCqw(f.fs, fw)};line-height:${frameCqw(f.lh, fw)};color:${f.color};`;
+    const idx = f.blocks[lang] ?? f.blocks.vi ?? [];
+    const tail = f.thenBlocks[lang] ?? f.thenBlocks.vi ?? [];
+    flow.innerHTML = idx.map((k) => blocks[k] ?? "").join("");
+    const wrap = document.createElement("div");
+    wrap.className = "fflow-imgwrap";
+    wrap.style.aspectRatio = `${f.thenW} / ${f.thenH}`;
+    const img = new Image();
+    img.alt = "";
+    img.decoding = "async";
+    img.src = `/assets/story/${id}/${f.thenImage}.webp`;
+    if (f.thenImageCrop) {
+      const [sx, tx, sy, ty] = f.thenImageCrop;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
+    } else {
+      img.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+    }
+    wrap.append(img);
+    flow.append(wrap);
+    const tailBox = document.createElement("div");
+    tailBox.innerHTML = tail.map((k) => blocks[k] ?? "").join("");
+    flow.append(tailBox);
+    page.append(flow);
+  }
+  const fit = () => {
+    let bottom = 0;
+    for (const c of page.children) {
+      if (c.hidden) continue;
+      bottom = Math.max(bottom, c.offsetTop + c.offsetHeight);
+    }
+    page.style.height = Math.round(bottom + 8) + "px";
+  };
+  requestAnimationFrame(fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  for (const img of page.querySelectorAll("img")) img.addEventListener("load", fit, { once: true });
+}
+
 function open(id, push = true) {
   const hit = pick(id);
   if (!hit) return;
-  const { s, used, plates, accent, layout, font } = hit;
+  const { s, used, plates, accent, layout, font, geom, blocks } = hit;
   current = id;
-  const order = scene.objects.findIndex((o) => o.id === id) + 1;
-  $("#r-id").textContent = `${String(order).padStart(2, "0")} / ${String(scene.objects.length).padStart(2, "0")}`;
-  $("#r-title").textContent = s.title;
-  $("#r-by").textContent = s.author ? `${CREDIT[used] ?? ""} ${s.author}`.trim() : "";
-  $("#r-by").hidden = !s.author;
   // The notice is phrased for the reader: their language is the one missing.
   $("#r-note").textContent = used === lang ? "" : NOTICE[lang];
   $("#r-note").hidden = used === lang;
@@ -137,6 +214,16 @@ function open(id, push = true) {
     $("#r-end-img").removeAttribute("src");
   }
   dlg.dataset.layout = layout;
+  if (geom) {
+    renderGeom(geom, id, blocks, used);
+    dlg.dataset.mode = "geom";
+  } else {
+    const fp = $("#r-figma");
+    fp.hidden = true;
+    fp.replaceChildren();
+    fp.style.height = "";
+    dlg.dataset.mode = "flow";
+  }
   dlg.dataset.font = font;
   dlg.style.setProperty("--f-story", font === "lora" ? '"Lora", Georgia, serif' : '"Bellota Text", "Palatino Linotype", Palatino, Georgia, serif');
   dlg.style.setProperty("--acc", accent ?? (layout === "rule" ? "#3b3228" : "#1d1a16"));

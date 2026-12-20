@@ -31,15 +31,8 @@ Sau này, trong câu chuyện với những người khác tôi mới biết ôn
 
 Ở Biển Hồ, người ta còn gõ xèng xèng mỗi khi nhìn thấy “Thực ăn trăng”. Họ gõ để trăng được nhả ra.
 
-“Ăn no ói ra thì cũng được, dân tình sống được.”<sup>1</sup>
+“Ăn no ói ra thì cũng được, dân tình sống được.”
 
 > “Lòi ngang hông là đầy đủ, là để trong bụng nó đó. Là cái năm đó dân tình no đủ.”
 
 > “Còn ỉa ra sau là đói đó nghen.”
-
-<div class="notes">
-<span class="notes-head">Ghi chú</span>
-<ol>
-<li>Trong lời kể này, chủ thể “ăn” mặt trăng không phải là “Ông Cù”, mà chỉ một thực thể vô hình, không xác định được danh tính.</li>
-</ol>
-</div>
