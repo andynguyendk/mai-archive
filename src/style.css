@@ -797,7 +797,7 @@ body.about-page {
 .team-copy .about-credit-list p { margin: 0 0 1.485em; }
 .team-copy .about-credit-list p:last-child { margin-bottom: 0; }
 .team-copy strong { font-weight: 600; color: inherit; }
-.team-copy .co-credit { margin-left: 0; }
+.team-copy .co-credit { margin-left: 6.5em; }
 .team-illustration {
   position: absolute;
   z-index: 1;

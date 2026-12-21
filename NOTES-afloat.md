@@ -332,3 +332,12 @@ copy fixes.
   it to `stories[id].plateRotate` and `app.js` applies it as a CSS transform to
   the hero, mid and closing plates. The home-scene object is left upright
   (`rot: 0`); the turn belongs to the detail page only.
+
+### Double-check pass (v1.0.33)
+
+- About / Đội Ngũ: added the blank lines the Figma text has between the
+  co-research heading and the two names and between the names themselves, and
+  restored the 26-space indent on the second illustrator's name (`.co-credit`),
+  which had been flattened to margin 0. Re-measured: team-credit is 200 px
+  (5 lines at 27px/40.1), team column 857 px; live matches the frame's line
+  rhythm.

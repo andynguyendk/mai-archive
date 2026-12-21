@@ -5,7 +5,7 @@ lang: vi
 
 <div class="ab-team">
 <h1>ĐỘI NGŨ</h1>
-<p class="team-credit"><strong>Đồng nghiên cứu &amp; Giám tuyển:</strong><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
+<p class="team-credit"><strong>Đồng nghiên cứu &amp; Giám tuyển:</strong><br><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
 <div class="about-credit-list">
 <p><strong>Biên dịch</strong>: Lêna Bùi</p>
 <p><strong>Biên tập</strong>: Trà Nguyễn</p>
