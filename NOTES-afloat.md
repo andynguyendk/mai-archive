@@ -341,3 +341,18 @@ copy fixes.
   which had been flattened to margin 0. Re-measured: team-credit is 200 px
   (5 lines at 27px/40.1), team column 857 px; live matches the frame's line
   rhythm.
+
+### Hover rebuild and hint removal (v1.0.34)
+
+- Removed the "Rê để xem · Bấm để đọc" hint element and its language strings.
+- Cá: the fallback artist plate (full cluster, pale, wrong size/tint over the frame)
+  was replaced by a frame lift. `hover_from_frame.py` now tries an affine ECC seed
+  alongside the Euclidean one and keeps the fit with the better correlation (guarded
+  on a sane determinant). Node renders come back at content bounds, so Cá needed a
+  0.69x affine; correlation rose to +0.55 and the cut covers 39.8% of its box,
+  matching the painted cluster.
+- Lời ru and Võng are one painted figure split across two boxes: hovering either now
+  lifts both together (CSS `:has` on the picked/hovered companion), and both use the
+  same cut for their rest and hover plates. Võng hover was the old frame cut (with
+  the sleeper in the wrong colour scale) and is now its divided rest plate; Lời ru's
+  hover stays identical to its rest plate, so the pair scales as one picture.

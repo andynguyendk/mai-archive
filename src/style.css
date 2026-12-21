@@ -274,6 +274,23 @@ body {
 .obj.picked > img:not(.hover-art) { opacity: 0; }
 .obj:hover .hover-art, .obj:focus-visible .hover-art,
 .obj.picked .hover-art { opacity: 1; }
+/* Lời ru (the sleeper) and Võng (the hammock) are one painted figure split across two
+   boxes. Lifting either alone drags half the figure out from under the other, so the
+   companion element takes the same lift and switches to its hover art in step. Its plate
+   and its lift are the same cut (the sleeper for Lời ru, the divided hammock for Võng),
+   so the two scale as one picture. */
+#stage:has(.obj[aria-label="lucrezia-vong"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="mai-loi-ru"],
+#stage:has(.obj[aria-label="mai-loi-ru"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="lucrezia-vong"] {
+  transform: rotate(var(--rot)) scale(1.09);
+  filter: drop-shadow(0 8px 14px rgba(60, 40, 20, 0.35));
+  opacity: 1;
+  outline: none;
+  z-index: 1000 !important;
+}
+#stage:has(.obj[aria-label="lucrezia-vong"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="mai-loi-ru"] > img:not(.hover-art),
+#stage:has(.obj[aria-label="mai-loi-ru"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="lucrezia-vong"] > img:not(.hover-art) { opacity: 0; }
+#stage:has(.obj[aria-label="lucrezia-vong"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="mai-loi-ru"] .hover-art,
+#stage:has(.obj[aria-label="mai-loi-ru"]:is(.picked, :hover, :focus-visible)) .obj[aria-label="lucrezia-vong"] .hover-art { opacity: 1; }
 /* These objects sit beneath one that overlaps them, so the hover lift's z-index bump
    is not enough on its own: the overlaying object is a sibling with a higher z. Raise
    the whole stage's stacking for a hovered object that has stand-in art. */

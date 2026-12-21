@@ -110,16 +110,25 @@ for o in scene["objects"]:
 
     # Put the delivered outline where the painting puts that object, using the ink of the
     # frame as the target. Affine, because the layers are scaled and tilted, not just moved.
-    warp = np.eye(2, 3, dtype=np.float32)
-    try:
-        crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 120, 1e-6)
-        cv2.findTransformECC(ink, sil, warp, cv2.MOTION_EUCLIDEAN, crit, None, 5)
-        moved = cv2.warpAffine(sil, warp, (w, h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
-        score = float(np.corrcoef(moved.ravel(), ink.ravel())[0, 1])
-    except cv2.error:
-        moved, score = sil, float(np.corrcoef(sil.ravel(), ink.ravel())[0, 1])
-
-    if score < 0.10:                      # ECC drifted: keep the outline where it came from
+    # Node renders are exported at the layer's content bounds, not its box, so the scale
+    # gap can be large (Cá needed 0.69x). A Euclidean lock cannot recover that; try both
+    # and keep the fit that actually explains the most ink, gated on a sane determinant.
+    crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 120, 1e-6)
+    best = None
+    for motion in (cv2.MOTION_EUCLIDEAN, cv2.MOTION_AFFINE):
+        warp = np.eye(2, 3, dtype=np.float32)
+        try:
+            cv2.findTransformECC(ink, sil, warp, motion, crit, None, 5)
+            moved = cv2.warpAffine(sil, warp, (w, h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
+            score = float(np.corrcoef(moved.ravel(), ink.ravel())[0, 1])
+            det = float(warp[0, 0] * warp[1, 1] - warp[0, 1] * warp[1, 0])
+            if 0.35 < abs(det) < 2.5 and (best is None or score > best[0]):
+                best = (score, moved)
+        except cv2.error:
+            pass
+    if best is not None and best[0] >= 0.10:
+        score, moved = best
+    else:                                  # ECC drifted: keep the outline where it came from
         moved = sil
         score = float(np.corrcoef(sil.ravel(), ink.ravel())[0, 1])
 
