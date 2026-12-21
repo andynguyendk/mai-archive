@@ -228,8 +228,11 @@ function open(id, push = true) {
   // committed in content/stories/, so it cannot carry anything a repo author did not
   // write. Nothing here comes from a URL, storage or network input.
   $("#r-body").innerHTML = s.html;
-  dlg.scrollTop = 0;
   if (!dlg.open) dlg.showModal();
+  // showModal() restores the scroll offset the dialog had when it was last closed, so
+  // the reset has to happen after it (and once more on the next frame, after layout).
+  dlg.scrollTop = 0;
+  requestAnimationFrame(() => { dlg.scrollTop = 0; });
   if (push && location.hash !== "#/" + id) location.hash = "/" + id;
   document.title = `${s.title} — ${t("title") || "GIỮA DÒNG"}`;
   duck(true);

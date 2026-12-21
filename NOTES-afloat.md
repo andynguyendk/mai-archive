@@ -356,3 +356,10 @@ copy fixes.
   same cut for their rest and hover plates. Võng hover was the old frame cut (with
   the sleeper in the wrong colour scale) and is now its divided rest plate; Lời ru's
   hover stays identical to its rest plate, so the pair scales as one picture.
+
+### Story scroll position (v1.0.35)
+
+- A closed dialog keeps its last scroll offset internally, and `showModal()` restores it
+  over any `scrollTop = 0` set while the dialog is closed. The open path now resets the
+  scroll after `showModal()` and again on the next frame, so every object opens at the
+  top even after scrolling to the foot of the previous story.
