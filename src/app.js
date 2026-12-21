@@ -121,21 +121,16 @@ function renderGeom(geom, id, blocks, lang) {
     img.alt = "";
     img.decoding = "async";
     img.src = `/assets/story/${id}/${im.src === "decor" ? "decor" : im.src}.webp`;
-    img.style.mixBlendMode = im.blend === "MULTIPLY" ? "multiply" : "normal";
     if (im.crop) {
       const [sx, tx, sy, ty] = im.crop;
-      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;mix-blend-mode:${img.style.mixBlendMode};`;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
     } else {
-      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:${img.style.mixBlendMode};`;
+      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;`;
     }
     if (im.rotate) {
-      // Turning the box keeps its centre and lets the crop turn as one piece. The
-      // wrapper carries the paper blend so the transform's stacking context does
-      // not isolate the multiply.
+      // Turning the box keeps its centre and lets the crop turn as one piece.
       holder.dataset.rotate = String(im.rotate);
       holder.style.transform = `rotate(${im.rotate}deg)`;
-      holder.style.mixBlendMode = im.blend === "MULTIPLY" ? "multiply" : "normal";
-      img.style.mixBlendMode = "normal";
     }
     holder.append(img);
     items.push({ y: im.y, el: holder });
@@ -182,14 +177,12 @@ function renderGeom(geom, id, blocks, lang) {
     img.alt = "";
     img.decoding = "async";
     img.src = `/assets/story/${id}/${f.thenImage}.webp`;
-    const blend = f.thenBlend === "MULTIPLY" ? "multiply" : "normal";
     if (f.thenImageCrop) {
       const [sx, tx, sy, ty] = f.thenImageCrop;
-      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;mix-blend-mode:${blend};`;
+      img.style.cssText = `position:absolute;max-width:none;display:block;width:${(100 / sx).toFixed(3)}%;height:${(100 / sy).toFixed(3)}%;left:${(-(tx / sx) * 100).toFixed(3)}%;top:${(-(ty / sy) * 100).toFixed(3)}%;`;
     } else {
-      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:${blend};`;
+      img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;`;
     }
-    wrap.style.mixBlendMode = blend;
     wrap.append(img);
     flow.append(wrap);
     const tailBox = document.createElement("div");

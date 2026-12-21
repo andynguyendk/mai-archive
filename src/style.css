@@ -422,7 +422,6 @@ dialog.story .dlg-head .lang:hover, dialog.story .dlg-head .lang:focus-visible {
   max-width: 100%;
   height: auto;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 /* ---------- Trang 2 standard template (owner's "Bộ quy tắc dàn trang") ----------
@@ -448,7 +447,6 @@ dialog.story[data-layout="rule"] .st-imgs img {
   display: block;
   width: 100%;
   height: auto;
-  mix-blend-mode: multiply;
 }
 /* A gap of 7-8 lines of the right-hand text (line = 2.5cqw x 1.5 = 3.75cqw). A three-image
    column opens with the shorter 5-line gap, then the 7-8-line one before its last plate. */
@@ -493,7 +491,7 @@ dialog.story[data-id="lucrezia-cua"] .st-imgs[data-n="2"] img:nth-child(2) { mar
 /* Closing plate: centred at the foot of the page, 85% wide landscape or 35% portrait. */
 .st-end { display: flex; justify-content: center; padding: 6cqw 0 9cqw; }
 .st-end[hidden] { display: none; }
-.st-end img { display: block; height: auto; mix-blend-mode: multiply; }
+.st-end img { display: block; height: auto; }
 .st-end img[data-shape="landscape"] { width: 85cqw; }
 .st-end img[data-shape="portrait"] { width: 35cqw; }
 
@@ -536,7 +534,6 @@ dialog.story[data-layout="figma"] .st-text #r-body blockquote {
 dialog.story[data-layout="figma"] .st-text #r-body blockquote p { color: inherit; font-size: inherit; }
 
 /* Shared body bits. */
-.st-imgs img { mix-blend-mode: multiply; }
 .st-text #r-body a { color: inherit; text-underline-offset: 3px; }
 .st-text #r-body sup { font-size: 0.62em; vertical-align: super; line-height: 0; }
 .st-text #r-body .verse { padding: 0; border: 0; margin-bottom: 1.1em; line-height: 1.5; }
@@ -597,10 +594,9 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
   width: 16.5625cqw;
   height: 5.46875cqw;
   margin: 2.03cqw 0 0.94cqw -8.75cqw;
-  mix-blend-mode: multiply;
 }
 .fflow .verse-sep img { display: block; }
-.fflow-imgwrap { position: relative; overflow: hidden; width: 231.0%; margin: 5cqw 0 4cqw -97.46%; mix-blend-mode: multiply; }
+.fflow-imgwrap { position: relative; overflow: hidden; width: 231.0%; margin: 5cqw 0 4cqw -97.46%; }
 .fflow-imgwrap img { display: block; }
 .fflow .notes {
   margin: 2.2em 0 0;
