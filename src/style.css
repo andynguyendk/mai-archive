@@ -1023,13 +1023,10 @@ body.about-page .chrome { position: fixed; }
 }
 
 @media (max-width: 720px) {
-  /* Show the whole composition. Sizing by viewport height made the stage 3.5x the
-     screen width on a phone, so the artwork read as a zoomed fragment rather than the
-     picture. Fit the width instead; the scene keeps its own aspect and stays whole. */
-  #stage {
-    height: auto;
-    width: 100%;
-  }
+  /* No width:100% override here: on a short landscape phone (browser chrome eats height)
+     fitting the width makes the stage taller than the viewport and clips the top and
+     bottom of the painting. The base rule already fits both axes, so keep that contain
+     sizing and let the stage letterbox instead of filling. */
   /* With the header gone there is nothing to fill the space above the painting, so on a
      phone the composition sits at the top of the screen instead of floating in the
      middle with a band of bare paper above it. */

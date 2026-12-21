@@ -387,3 +387,12 @@ copy fixes.
   with its content. Verified on rule (Cá) and Figma-layout (Khăn chàng) stories: a
   200px scroll now moves the background tile by 200px, and the tile still covers the
   page at the foot.
+
+### Landscape phone stage fits instead of fills (v1.0.39)
+
+- The phone media query forced `#stage { width: 100%; height: auto; }`. On a short
+  landscape viewport (phone with browser chrome eating vertical space) that makes the
+  painting taller than the screen and clips top and bottom, reading as fill/crop.
+  Removed the override; the base rule (height = min(dvh, width/ratio)) already contains
+  the stage in both axes, so narrow landscape screens letterbox left/right instead.
+  Checked 667x375, 720x360, 740x360, 844x390, 800x350, 667x300 and portrait sizes.
