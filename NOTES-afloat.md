@@ -396,3 +396,17 @@ copy fixes.
   Removed the override; the base rule (height = min(dvh, width/ratio)) already contains
   the stage in both axes, so narrow landscape screens letterbox left/right instead.
   Checked 667x375, 720x360, 740x360, 844x390, 800x350, 667x300 and portrait sizes.
+
+### Pinch zoom on the painting + Khăn chàng plate 4 proportions (v1.0.40)
+
+- `#stage` now uses `touch-action: pan-y pinch-zoom`, so two fingers can zoom the
+  gallery frame. The picker cancels its 280ms hold and the pending tap when a
+  non-primary finger lands, so a pinch never raises art or opens a story. Verified
+  hold raises and drops, tap opens, and a two-finger touch cancels without opening.
+- Khăn chàng image 4 (node `216:5`, a portrait scarf) was stretched to the 1217x891
+  Figma box. Its crop source is 537x734 (0.732), unlike every other plate whose crop
+  matches its box. `story_layouts.py` now marks it `fit: natural`; `renderGeom` fits
+  that crop inside the box and centres it. Holder is now 601x822 at 1440 (ratio
+  0.7316, image source scales uniformly 1:1), 320x437 on a 390px phone, with the
+  rest of the plates unchanged. Verified against Figma's node render and local
+  desktop/mobile screenshots.

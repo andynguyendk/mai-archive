@@ -146,6 +146,15 @@ export function attachPicker(stage, scene, els, onChoose = {}) {
 
   stage.addEventListener("pointerdown", (e) => {
     if (e.pointerType !== "touch") return;
+    // A second finger means a pinch, not a press-and-hold. Drop the pending raise
+    // and the tap that might follow, so zooming never opens a story or flashes art.
+    if (!e.isPrimary) {
+      cancelHold();
+      holdPick = null;
+      holdFrom = null;
+      setPicked(null);
+      return;
+    }
     if (e.target.closest(".chrome")) return;
     const it = chooseAt(e.clientX, e.clientY);
     if (!it) return;

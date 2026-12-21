@@ -303,7 +303,9 @@ body {
 .obj, .obj img, #stage, #stage img { -webkit-user-drag: none; user-select: none; }
 /* A long press on the painting is the visitor asking to see a cut-out, so the browser's own
    long-press affordances (the iOS callout and text selection) must not appear instead. */
-#stage { -webkit-touch-callout: none; -webkit-user-select: none; touch-action: pan-y; }
+/* Allow pinch zoom on the painting as well as a vertical pan. The hold-to-peek
+   gesture is cancelled by the picker if a second finger lands (see pick.js). */
+#stage { -webkit-touch-callout: none; -webkit-user-select: none; touch-action: pan-y pinch-zoom; }
 
 .obj:hover, .obj:focus-visible, .obj.picked {
   transform: rotate(var(--rot)) scale(1.09);

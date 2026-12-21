@@ -150,6 +150,7 @@
     "w": 1217.4,
     "h": 891.2,
     "blend": "PASS_THROUGH",
+    "fit": "natural",
     "crop": [
      0.537,
      0.223,

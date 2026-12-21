@@ -91,8 +91,25 @@ function renderGeom(geom, id, blocks, lang) {
   for (const im of geom.images) {
     const holder = document.createElement("div");
     holder.className = "fimg" + (im.src === "decor" ? " fimg--decor" : "");
-    holder.style.cssText = `left:${frameCqw(im.x, fw)};top:${frameCqw(im.y, fw)};width:${frameCqw(im.w, fw)};height:${frameCqw(im.h, fw)};`;
-    holder.style.aspectRatio = `${im.w} / ${im.h}`;
+    // "natural" keeps the crop's proportions instead of stretching it to the Figma
+    // box (image 4 of Khăn chàng is a portrait scarf in a landscape box). Fit it inside
+    // that box and centre the result; the rest of the plates already match their boxes.
+    let bx = im.x, by = im.y, bw = im.w, bh = im.h;
+    if (im.fit === "natural" && im.crop) {
+      const srcAr = im.crop[0] / im.crop[2];
+      const boxAr = bw / bh;
+      if (srcAr > boxAr) {
+        const nh = bw / srcAr;
+        by += (bh - nh) / 2;
+        bh = nh;
+      } else {
+        const nw = bh * srcAr;
+        bx += (bw - nw) / 2;
+        bw = nw;
+      }
+    }
+    holder.style.cssText = `left:${frameCqw(bx, fw)};top:${frameCqw(by, fw)};width:${frameCqw(bw, fw)};height:${frameCqw(bh, fw)};`;
+    holder.style.aspectRatio = `${bw} / ${bh}`;
     const img = new Image();
     img.alt = "";
     img.decoding = "async";

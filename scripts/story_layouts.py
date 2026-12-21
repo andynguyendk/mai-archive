@@ -76,7 +76,8 @@ def image(node, plate=None, fit=None):
     }
     if fit:
         out["fit"] = fit
-    elif tr:
+    # A "natural" fit keeps the crop's source proportions inside the Figma box.
+    if tr and (not fit or fit == "natural"):
         out["crop"] = [round(tr[0][0], 4), round(tr[0][2], 4), round(tr[1][0] * 0 + tr[1][1], 4), round(tr[1][2], 4)] if False else [
             round(tr[0][0], 4), round(tr[0][2], 4), round(tr[1][1], 4), round(tr[1][2], 4)]
     return out
@@ -99,7 +100,7 @@ out["mai-dinh-bua"] = {
 # ---------------- STORIES-Khăn (117:171) ----------------
 doc, frame_bb = frame("117:171")
 img_map = [
-    ("124:195", "1"), ("120:182", "2"), ("120:181", "3"), ("216:5", "4"),
+    ("124:195", "1"), ("120:182", "2"), ("120:181", "3"), ("216:5", "4", "natural"),
     ("120:185", "5"), ("122:190", "6"), ("122:188", "7"), ("122:192", "8"),
     ("122:191", "9"), ("122:189", "10"), ("287:103", "decor"),
 ]
@@ -111,7 +112,7 @@ texts = [
 ]
 out["mai-khan-chang"] = {
     "frameW": 1280, "frameH": 8180,
-    "images": [image(find(doc, n), p) for n, p in img_map],
+    "images": [image(find(doc, t[0]), t[1], t[2] if len(t) > 2 else None) for t in img_map],
     "texts": texts,
 }
 
