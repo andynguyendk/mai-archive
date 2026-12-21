@@ -16,7 +16,14 @@ const picker = attachPicker($("#stage"), scene, els, {
   onPick: (o) => effects.onPick(o),
   onHover: (o) => {
     const el = $("#pickname");
-    el.textContent = o ? (pick(o.id)?.s.title ?? o.id) : "";
+    const titleOf = (id) => pick(id)?.s.title ?? id;
+    // Võng and Lời ru are one painted hammock-and-sleeper figure, so either hover
+    // lifts both. Name both stories in the label so the shared shape still reads as
+    // two distinct entries rather than a single story.
+    const pair = o && (o.id === "lucrezia-vong" || o.id === "mai-loi-ru");
+    el.textContent = !o ? "" : pair
+      ? `${titleOf("lucrezia-vong")} · ${titleOf("mai-loi-ru")}`
+      : titleOf(o.id);
     el.classList.toggle("on", !!o);
   },
 });
@@ -121,6 +128,15 @@ function renderGeom(geom, id, blocks, lang) {
     } else {
       img.style.cssText = `width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:${img.style.mixBlendMode};`;
     }
+    if (im.rotate) {
+      // Turning the box keeps its centre and lets the crop turn as one piece. The
+      // wrapper carries the paper blend so the transform's stacking context does
+      // not isolate the multiply.
+      holder.dataset.rotate = String(im.rotate);
+      holder.style.transform = `rotate(${im.rotate}deg)`;
+      holder.style.mixBlendMode = im.blend === "MULTIPLY" ? "multiply" : "normal";
+      img.style.mixBlendMode = "normal";
+    }
     holder.append(img);
     items.push({ y: im.y, el: holder });
   }
@@ -143,6 +159,22 @@ function renderGeom(geom, id, blocks, lang) {
     const idx = f.blocks[lang] ?? f.blocks.vi ?? [];
     const tail = f.thenBlocks[lang] ?? f.thenBlocks.vi ?? [];
     flow.innerHTML = idx.map((k) => blocks[k] ?? "").join("");
+    // Lời ru: every verse below the designed top section gets the same butterfly
+    // cut-out that separates the verses above, so the stanzas read one by one.
+    const decor = geom.images.find((im) => im.src === "decor");
+    const [dsx, dtx, dsy, dty] = decor?.crop ?? [1, 0, 1, 0];
+    for (const v of [...flow.querySelectorAll("p.verse")]) {
+      const sep = document.createElement("span");
+      sep.className = "verse-sep";
+      sep.setAttribute("aria-hidden", "true");
+      const bimg = new Image();
+      bimg.alt = "";
+      bimg.decoding = "async";
+      bimg.src = `/assets/story/${id}/decor.webp`;
+      bimg.style.cssText = `position:absolute;display:block;max-width:none;width:${(100 / dsx).toFixed(3)}%;height:${(100 / dsy).toFixed(3)}%;left:${(-(dtx / dsx) * 100).toFixed(3)}%;top:${(-(dty / dsy) * 100).toFixed(3)}%;`;
+      sep.append(bimg);
+      v.parentNode.insertBefore(sep, v);
+    }
     const wrap = document.createElement("div");
     wrap.className = "fflow-imgwrap";
     wrap.style.aspectRatio = `${f.thenW} / ${f.thenH}`;
@@ -176,7 +208,8 @@ function renderGeom(geom, id, blocks, lang) {
       if (c.hidden) continue;
       bottom = Math.max(bottom, c.offsetTop + c.offsetHeight);
     }
-    page.style.height = Math.round(bottom + 8) + "px";
+    const minH = page.clientWidth * geom.frameH / geom.frameW;
+    page.style.height = Math.round(Math.max(bottom + 8, minH)) + "px";
   };
   requestAnimationFrame(fit);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
@@ -227,6 +260,7 @@ function open(id, push = true) {
     $("#r-end-img").removeAttribute("src");
   }
   dlg.dataset.layout = layout;
+  dlg.dataset.id = id;
   if (geom) {
     renderGeom(geom, id, blocks, used);
     dlg.dataset.mode = "geom";

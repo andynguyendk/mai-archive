@@ -15,6 +15,7 @@ lang: vi
 <p><strong>Thiết kế website &amp; Đồ hoạ</strong>: Uyên Minh</p>
 <p><strong>Phát triển website</strong>: Andy</p>
 </div>
+<p class="contact">Liên hệ: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>
 
 <div class="ab-about">
@@ -35,5 +36,4 @@ lang: vi
 <li>Goethe-Institut Thành phố Hồ Chí Minh đã hỗ trợ sự kiện công bố dự án lưu trữ Giữa dòng tại Trà Vinh, Việt Nam.</li>
 <li>Chúng tôi xin gửi lời cảm ơn sâu sắc đến cộng đồng người Việt tại Campuchia vì sự tử tế, tấm lòng hào phóng và niềm tin mà bà con đã dành cho chúng tôi khi chia sẻ những câu chuyện làm nên linh hồn của kho lưu trữ này.</li>
 </ul>
-<p class="contact">Liên hệ: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>

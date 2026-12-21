@@ -96,6 +96,10 @@ out["mai-dinh-bua"] = {
     "images": [image(find(doc, n), p, fit) for n, p, fit in img_map],
     "texts": texts,
 }
+# Client round 2: the closing text + image 4 block sat too low. Raise that block by
+# three paper-grid cells (105 frame px) and keep the frame's own bottom margin.
+out["mai-dinh-bua"]["images"][3]["y"] -= 105.0
+out["mai-dinh-bua"]["texts"][1]["y"] -= 105.0
 
 # ---------------- STORIES-Khăn (117:171) ----------------
 doc, frame_bb = frame("117:171")
@@ -115,6 +119,8 @@ out["mai-khan-chang"] = {
     "images": [image(find(doc, t[0]), t[1], t[2] if len(t) > 2 else None) for t in img_map],
     "texts": texts,
 }
+# Client round 2: the right-hand bust (image 3, node 120:181) is turned -90 degrees.
+out["mai-khan-chang"]["images"][2]["rotate"] = -90
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")

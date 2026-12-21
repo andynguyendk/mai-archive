@@ -410,3 +410,44 @@ copy fixes.
   0.7316, image source scales uniformly 1:1), 320x437 on a 390px phone, with the
   rest of the plates unchanged. Verified against Figma's node render and local
   desktop/mobile screenshots.
+
+### Client round 2 (Note cho Andy 2.docx) — v1.0.41
+
+1. About: contact line moved from the essay column to the foot of the Team column
+   (`Liên hệ:` / `Contact:`, mailto link), styled under the credits.
+2. Khăn chàng: story image 3 (`120:181`) turned -90° with its box centre kept; its
+   blend moved to the transformed wrapper so multiply survives the stacking context.
+   Citation marker changed from `<sup>1</sup>` to the design's `(*)`, and the note
+   starts `(*)` with no numbered list.
+3. Đinh búa: closing text + image 4 raised 105 frame px (three paper grid cells);
+   `renderGeom` now keeps at least the Figma frame height so the designed bottom
+   margin is no longer swallowed by the auto-height page.
+4. Cửa: door no longer rotated on the story page (matches current Figma render);
+   image column matched to the Figma sample: 35.55cqw wide, image 2 455x332 cover
+   crop, image 3 455x320, image 2 top 2.73cqw below text and 9.53cqw between images,
+   text column 52.73cqw at 537/1280, padding matching the frame.
+5. Lời ru: every verse in the flow section gets the same 212x70 butterfly cut-out
+   that separates the six designed verses above (28 separators, 28 flow verses);
+   mobile separator uses 44% of the column like the top decor.
+6-12. Story plate cleanup via `scripts/trim_story_edges.py`: crops remove full-edge
+   black lines (Vườn mini image 3 right, Ma Hát image 2 top, Lưới image 2 left,
+   Cá image 1 top / image 2 left / image 3 left, Nước image 2 top and image 1 right);
+   inpainting removes inner paper-edge lines (Muối image 1 slanted right edge, Cá
+   image 1 inner right curve, Nước image 1 top y154-159).
+7. Ma Hát: the 'Đi thì được…' passage and its EN counterpart are blockquoted/italic;
+   the top row gets 1.7cqw more air under the hero for Safari leading. Image 2 top
+   line removed as above.
+4/10/11/13. Notes: `build.mjs` linkifies bare URLs inside every `.notes` block while
+   skipping existing anchors, so Cửa, Võng, Cá, Giấy tờ and all other notes are clickable.
+14. Home: hovering Ma Hát no longer covers higher-z objects (tree stays z10; scarf
+   z17 stays in front). The scarf also gets its own real rest plate (it previously
+   only appeared because its pixels lived in the tree's rest plate, so lifting the
+   tree blanked it). Hovering either Võng or Lời ru now names both stories in the
+   bottom pill (`Võng · Lời ru`), so the shared hammock-and-sleeper figure still
+   reads as two entries.
+
+Verified desktop at 1440x900 and phone 390x844: About contact visible; Khăn image 3
+rotated with uniform image scale; Đinh búa bottom margin; Cửa images 419x306 and
+419x295 at 112px gap; Lời ru 28 separators; all cleaned plates load with expected
+natural sizes; tree hover leaves scarf intact; pair label reads both names; no
+horizontal overflow on phone.

@@ -11,8 +11,8 @@ Ma Hát trong quá khứ xa xưa có nhiều cây rừng khổng lồ to bằng 
 
 > “Nó cũng để nằm ngang y chang dưới đất dậy á. Cái hàng nó nằm thòng ra nhánh cây, bắt đầu tôn ra 2 đầu, nó cột néo cột đầu dữ lắm cho chắc chắn đã, cái nhánh cây ra nó bự lớn lớn. Treo lên cái nhánh cây không cho nó ngập, chừng nào tới mùa hạn, khô đất đàng goàng, người ta mới thòng cái hàng này xuống, người ta mới đem đi chôn ở đó. Có người đem chôn chỗ đó đi, có người đem chỗ khác chôn. Mà đa số là chôn chỗ đó, chứ thời đó còn nghèo khổ. Những năm 78, 79 người Diệc Kiều lên đây còn nghèo khổ, không có cái máy mà chạy, có đem đi đâu được.”
 
-“Đi thì được, bom bỏ chết luôn. Chào mà gác này là chào bom đạn, chào năm 70 đó.
-
-Chào đó cha mẹ chết á ha, nội trong nhà dợ chồng con cái thôi, không có ai lại đâu, đi chịu, đi chôn, đi gác ên mình thôi á.
-
-Ông nội chết hồi năm 70 á heng, bác Ba là ở bên Mạc La, là ông nội thở hơi cá rồi mà ổng mở con mắt goài, không có dứt hơi, rồi ba mới bắt buộc, đi 3 người 3 dầm, bơi từ đây đi tới Mạc La, bơi bàn đêm đó heng, bơi rước bác Ba, chỉ có 1 người thôi, chớ dợ cũng chưa được đi nữa. Đó, bơi qua đặng cho bác Ba ổng dô ổng dái lạy, chơ hông có ai đâu, xóm làng hông có ai lại đâu. Bơi bàn đêm tới sáng, rồi chờ đêm xuống mới lại bơi dìa, chơ hông có dám bơi bàn ngày. Đó, rồi đem đi đâu chôn? Hông có đem đi đâu chôn đâu.”
+> “Đi thì được, bom bỏ chết luôn. Chào mà gác này là chào bom đạn, chào năm 70 đó.
+>
+> Chào đó cha mẹ chết á ha, nội trong nhà dợ chồng con cái thôi, không có ai lại đâu, đi chịu, đi chôn, đi gác ên mình thôi á.
+>
+> Ông nội chết hồi năm 70 á heng, bác Ba là ở bên Mạc La, là ông nội thở hơi cá rồi mà ổng mở con mắt goài, không có dứt hơi, rồi ba mới bắt buộc, đi 3 người 3 dầm, bơi từ đây đi tới Mạc La, bơi bàn đêm đó heng, bơi rước bác Ba, chỉ có 1 người thôi, chớ dợ cũng chưa được đi nữa. Đó, bơi qua đặng cho bác Ba ổng dô ổng dái lạy, chơ hông có ai đâu, xóm làng hông có ai lại đâu. Bơi bàn đêm tới sáng, rồi chờ đêm xuống mới lại bơi dìa, chơ hông có dám bơi bàn ngày. Đó, rồi đem đi đâu chôn? Hông có đem đi đâu chôn đâu.”

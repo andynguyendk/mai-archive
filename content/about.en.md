@@ -15,6 +15,7 @@ lang: en
 <p><strong>Website &amp; graphic design</strong>: Uyên Minh</p>
 <p><strong>Website development</strong>: Andy</p>
 </div>
+<p class="contact">Contact: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>
 
 <div class="ab-about">
@@ -35,5 +36,4 @@ lang: en
 <li>Goethe-Institut Ho Chi Minh City supported the launch event for the Afloat Archive Project in Tra Vinh, Vietnam.</li>
 <li>We are deeply grateful to the Vietnamese community in Cambodia for their kindness, generosity, and trust in sharing the stories that form the heart of this archive.</li>
 </ul>
-<p class="contact">Contact: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>

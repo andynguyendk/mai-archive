@@ -3,7 +3,6 @@ id: lucrezia-cua
 title: Cửa
 author: Lucrezia
 lang: vi
-plate_rotate: [180, 0, 0, 0]
 ---
 
 Năm 2018, chính quyền Campuchia phát động một chiến dịch toàn quốc nhằm cưỡng chế di dời các cộng đồng sống nổi, mà đại đa số là người gốc Việt. Chiến dịch được đẩy mạnh trong thời gian chuẩn bị cho Đại hội Thể thao Đông Nam Á năm 2023, với danh nghĩa bảo vệ môi trường và “làm đẹp” các đô thị và đường thủy của Campuchia.

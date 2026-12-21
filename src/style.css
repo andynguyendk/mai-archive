@@ -296,6 +296,11 @@ body {
    the whole stage's stacking for a hovered object that has stand-in art. */
 .obj:has(.hover-art):hover, .obj:has(.hover-art):focus-visible,
 .obj.picked { z-index: 1000 !important; }
+/* The tree sits behind higher-z objects (notably the khăn chàng scarf, z17). A
+   generic hover bump to 1000 put the lifted tree over the scarf and visibly broke
+   the cloth; keep the hovered tree at its own z so everything drawn in front stays
+   in front. */
+#stage .obj[data-id="mai-cay-mahat"].picked { z-index: 10 !important; }
 .obj { overflow: visible; }
 /* The plates are <img> elements, which the browser makes draggable by default. Without
    this, pressing and moving dragged a ghost of the artwork out of the painting. The
@@ -453,6 +458,9 @@ dialog.story[data-layout="rule"] .st-imgs[data-n="3"] img:nth-child(3) { margin-
 dialog.story[data-layout="rule"] .st-text { grid-column: 3; padding-top: 0; }
 dialog.story[data-layout="rule"] .st-cols.no-imgs { grid-template-columns: 1fr minmax(0, 56cqw) 1fr; }
 dialog.story[data-layout="rule"] .st-cols.no-imgs .st-text { grid-column: 2; padding-top: 0; }
+/* Ma Hát: give the top row a little more air under the square hero so image 1 sits
+   wholly inside the white sheet (Safari's leading was pulling the row up). */
+dialog.story[data-id="mai-cay-mahat"] .st-cols { padding-top: 1.7cqw; }
 
 dialog.story[data-layout="rule"] .st-text #r-body p,
 dialog.story[data-layout="rule"] .st-text #r-body blockquote,
@@ -466,6 +474,21 @@ dialog.story[data-layout="rule"] .st-text #r-body .verse {
 }
 dialog.story[data-layout="rule"] .st-text #r-body blockquote { padding: 0; border: 0; font-style: italic; }
 dialog.story[data-layout="rule"] .st-text #r-body em { font-style: italic; }
+
+/* Cửa is the Figma sample of the standard template. Match its image column: the
+   two left plates are 455 frame px wide, image 2 is cropped to 455x332 and image 3
+   to 455x320, image 2 starts 35 frame px below the text top, and image 3 sits 122
+   frame px below image 2. Text column starts at 537/1280 and is 675/1280 wide. */
+dialog.story[data-id="lucrezia-cua"] .st-cols {
+  grid-template-columns: 35.55cqw 3.04cqw 52.73cqw;
+  padding: 5.42cqw 5.31cqw 8cqw 3.36cqw;
+}
+dialog.story[data-id="lucrezia-cua"] .st-imgs { padding-top: 2.73cqw; }
+dialog.story[data-id="lucrezia-cua"] .st-imgs img { width: 100%; height: auto; }
+dialog.story[data-id="lucrezia-cua"] .st-imgs img:nth-child(1) { aspect-ratio: 455 / 332; object-fit: cover; }
+dialog.story[data-id="lucrezia-cua"] .st-imgs img:nth-child(2) { aspect-ratio: 455 / 320; object-fit: cover; }
+dialog.story[data-id="lucrezia-cua"] .st-imgs[data-n="2"] img + img { margin-top: 9.53cqw; }
+dialog.story[data-id="lucrezia-cua"] .st-imgs[data-n="2"] img:nth-child(2) { margin-top: 9.53cqw; }
 
 /* Closing plate: centred at the foot of the page, 85% wide landscape or 35% portrait. */
 .st-end { display: flex; justify-content: center; padding: 6cqw 0 9cqw; }
@@ -564,6 +587,19 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
 .fflow { position: absolute; }
 .fflow p { margin: 0 0 5.625cqw; }
 .fflow p:last-of-type { margin-bottom: 0; }
+/* Butterfly separator between Lời ru verses: 212x70 in the 1280 frame, at x428
+   (flow starts at x540), matching the six butterflies above. */
+.fflow > p.verse { margin-bottom: 0; }
+.fflow .verse-sep {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 16.5625cqw;
+  height: 5.46875cqw;
+  margin: 2.03cqw 0 0.94cqw -8.75cqw;
+  mix-blend-mode: multiply;
+}
+.fflow .verse-sep img { display: block; }
 .fflow-imgwrap { position: relative; overflow: hidden; width: 231.0%; margin: 5cqw 0 4cqw -97.46%; mix-blend-mode: multiply; }
 .fflow-imgwrap img { display: block; }
 .fflow .notes {
@@ -607,6 +643,13 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
     margin: 18px 0;
     overflow: hidden;
   }
+  /* A sideways plate swaps its visual width and height; 85% of the column makes
+     the rotated artwork fit the phone column instead of overflowing it. */
+  dialog.story[data-mode="geom"] .fimg[data-rotate] {
+    width: 85% !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
   dialog.story[data-mode="geom"] .fimg--decor {
     width: 44% !important;
     max-width: 190px;
@@ -623,6 +666,13 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
   }
   dialog.story[data-mode="geom"] .fflow p { margin-bottom: 2rem; }
   dialog.story[data-mode="geom"] .fflow-imgwrap { width: 100%; margin: 24px 0; }
+  .fflow .verse-sep {
+    width: 44%;
+    max-width: 190px;
+    height: auto;
+    aspect-ratio: 212 / 70;
+    margin: 10px 0 12px 4%;
+  }
   dialog.story .dlg-head { padding: 10px 14px 12px; gap: 0.5rem; }
   .dlg-titles { gap: 0.55em; }
   dialog.story .dlg-head .id { font-size: 0.58rem; letter-spacing: 0.14em; }
@@ -820,6 +870,14 @@ body.about-page {
 .team-copy .about-credit-list p:last-child { margin-bottom: 0; }
 .team-copy strong { font-weight: 600; color: inherit; }
 .team-copy .co-credit { margin-left: 6.5em; }
+.team-copy .contact {
+  margin-top: 2.6em;
+  font-size: 0.963em;
+  line-height: 1.485;
+  position: relative;
+  z-index: 2;
+}
+.team-copy .contact a { color: inherit; }
 .team-illustration {
   position: absolute;
   z-index: 1;

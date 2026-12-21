@@ -64,6 +64,26 @@ function splitBlocks(html) {
 
 // Direct speech sits in curly quotes and is set in italics; narration stays upright.
 // Only quote pairs outside HTML tags are touched.
+// Notes are authored as raw HTML, so a bare URL there never becomes an anchor.
+// Linkify URLs in note text (not inside an existing <a> or any tag) so every note
+// bibliography entry is clickable in both languages.
+const linkifyUrls = (text) => text.replace(/https?:\/\/[^\s<"]+/g, (raw) => {
+  let url = raw, trail = "";
+  while (/[.,;:!?)\]]$/.test(url)) { trail = url.slice(-1) + trail; url = url.slice(0, -1); }
+  return `<a href="${url}">${url}</a>${trail}`;
+});
+const linkifyNotes = (html) => html.replace(/<div class="notes">[\s\S]*?<\/div>/g, (block) => {
+  let inA = 0;
+  return block.split(/(<[^>]*>)/).map((part) => {
+    if (part.startsWith("<")) {
+      if (/^<a\b/i.test(part)) inA++;
+      else if (/^<\/a\b/i.test(part)) inA = Math.max(0, inA - 1);
+      return part;
+    }
+    return inA ? part : linkifyUrls(part);
+  }).join("");
+});
+
 const italicQuotes = (html) => html
   .split(/(<[^>]*>)/)
   .map((part, i) => (i % 2 ? part : part.replace(/“([^”<]+)”/g, "“<em>$1</em>”")))
@@ -81,6 +101,7 @@ for (const f of readdirSync(r("content/stories"))) {
   if (!data.title) errors.push(`${f}: missing title`);
   if (!data.author) errors.push(`${f}: missing author (rendered as the credit line)`);
   let html = marked.parse(content);
+  html = linkifyNotes(html);
   if (!FIGMA_LAYOUT.has(id)) html = italicQuotes(html);
   const words = wordCount(html);
   (stories[id] ??= {})[lang] = {
