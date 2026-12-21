@@ -62,7 +62,6 @@ function setLang(next) {
   $("#r-lang").textContent = lang === "vi" ? "EN" : "VI";
   $("#nav-home").textContent = NAV[lang].home;
   $("#nav-about").textContent = NAV[lang].about;
-  paintHint();
   // The footnote under the painting on a portrait phone. Both languages, because the
   // visitor may have switched either way and the note is the only prose on screen.
   $("#rotate-note").textContent = lang === "vi"

@@ -363,3 +363,10 @@ copy fixes.
   over any `scrollTop = 0` set while the dialog is closed. The open path now resets the
   scroll after `showModal()` and again on the next frame, so every object opens at the
   top even after scrolling to the foot of the previous story.
+
+### Language switch fix (v1.0.36)
+
+- Removing the hover hint left `setLang()` calling `paintHint()`, which no longer exists.
+  That threw before the function could reopen the current story or update the remaining
+  labels, so the EN/VI button in a story appeared dead (and home only half-updated).
+  Removed the stale call; the story language button now re-renders in the other language.
