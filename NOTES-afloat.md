@@ -378,3 +378,12 @@ copy fixes.
   Fixing the language switch let `aria-label` become the localized story title, so the
   rule stopped matching. The rule now uses the stable `data-id` attribute, and the pair
   still lifts together in both languages.
+
+### Trang 2 story paper scrolls with the content (v1.0.38)
+
+- The story dialog painted its graph-paper tile with `background-attachment: scroll`, so
+  the grid and foxing stains stayed fixed while the story scrolled past them. Added
+  `background-attachment: local`, matching how the Trang 3 / About page's sheet moves
+  with its content. Verified on rule (Cá) and Figma-layout (Khăn chàng) stories: a
+  200px scroll now moves the background tile by 200px, and the tile still covers the
+  page at the foot.

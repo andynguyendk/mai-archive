@@ -337,6 +337,9 @@ dialog.story {
   padding: 0;
   background: #fbf8f1 url("/assets/story/bg.webp") repeat-y;
   background-size: 100% auto;
+  /* The grid and stain marks are the sheet the text is written on, so they scroll
+     with the content (like the body background on Trang 3), not stay pinned behind it. */
+  background-attachment: local;
   color: var(--ink);
   font-family: var(--f-read);
   box-shadow: 0 30px 80px rgba(20, 14, 8, 0.5);
