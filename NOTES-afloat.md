@@ -370,3 +370,11 @@ copy fixes.
   That threw before the function could reopen the current story or update the remaining
   labels, so the EN/VI button in a story appeared dead (and home only half-updated).
   Removed the stale call; the story language button now re-renders in the other language.
+
+### Võng / Lời ru pairing keyed on stable ids (v1.0.37)
+
+- The companion lift rule added in v1.0.34 targeted `aria-label`, which still held the
+  object ids only because `setLang()` was aborting at the stale `paintHint()` call.
+  Fixing the language switch let `aria-label` become the localized story title, so the
+  rule stopped matching. The rule now uses the stable `data-id` attribute, and the pair
+  still lifts together in both languages.
