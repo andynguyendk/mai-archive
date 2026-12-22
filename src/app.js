@@ -117,6 +117,7 @@ function renderGeom(geom, id, blocks, lang) {
     }
     holder.style.cssText = `left:${frameCqw(bx, fw)};top:${frameCqw(by, fw)};width:${frameCqw(bw, fw)};height:${frameCqw(bh, fw)};`;
     holder.style.aspectRatio = `${bw} / ${bh}`;
+    holder.style.setProperty("--ar", (bw / bh).toFixed(4));
     const img = new Image();
     img.alt = "";
     img.decoding = "async";

@@ -639,10 +639,11 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
     margin: 18px 0;
     overflow: hidden;
   }
-  /* A sideways plate swaps its visual width and height; 85% of the column makes
-     the rotated artwork fit the phone column instead of overflowing it. */
+  /* A sideways plate swaps its visual width and height: the holder is the unturned box
+     (--ar is its own aspect), so scaling its width by 85% of the column times --ar makes
+     the turned artwork 85% of the column wide instead of overflowing it. */
   dialog.story[data-mode="geom"] .fimg[data-rotate] {
-    width: 85% !important;
+    width: calc(85% * var(--ar, 1)) !important;
     margin-left: auto;
     margin-right: auto;
   }

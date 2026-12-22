@@ -39,9 +39,12 @@ if (btn && menu) {
   });
 
   // Tabbing out of the last item closes it, so the panel cannot sit open over the art
-  // while focus is somewhere else entirely.
+  // while focus is somewhere else entirely. iOS Safari does not hand focus to a link on
+  // tap, so a tap on a nav item reports relatedTarget null; closing on that would hide
+  // the link mid-click and cancel the navigation. Only a known outside target closes.
   menu.addEventListener("focusout", (e) => {
     if (!isOpen()) return;
+    if (!e.relatedTarget) return;
     if (menu.contains(e.relatedTarget) || e.relatedTarget === btn) return;
     setOpen(false);
   });

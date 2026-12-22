@@ -451,3 +451,27 @@ rotated with uniform image scale; Đinh búa bottom margin; Cửa images 419x306
 419x295 at 112px gap; Lời ru 28 separators; all cleaned plates load with expected
 natural sizes; tree hover leaves scarf intact; pair label reads both names; no
 horizontal overflow on phone.
+
+
+### iOS About menu and Khăn layout — v1.0.42
+
+Two live reports from an iPhone:
+
+1. About page unreachable from the menu on iOS Safari. The disclosure panel closed on
+   `focusout` even when `relatedTarget` was null, which is what an iOS tap on a link
+   reports because Safari does not focus links on tap; the panel was hidden mid-tap and
+   the navigation never started. `menu.js` now ignores a focusout with no relatedTarget
+   and closes only for a known outside target. Playwright WebKit check: tap About in the
+   menu still reaches /about/, an outside focus target still closes the panel.
+2. Khăn chàng images at the wrong place and turned. `content/story-layouts.json` had
+   image 3 turned -90 by hand and image 4 shrunk to a "natural" portrait box, but the
+   Figma frame has no turn on image 3 and turns image 4 (node 216:5, rotation -1.5697
+   rad, i.e. 90 clockwise) inside an unturned box 891.2 high x 1217.4 wide. The node
+   rotation is now read from the Figma dump: for a quarter turn the holder takes the
+   swapped width/height at the same centre and the rotation is emitted in CSS sign
+   (Figma counts counterclockwise positive, so the sign flips). `fit: natural` is gone
+   for image 4 because the unturned box already matches the crop aspect (.7316 vs
+   .7320). On phones the turned holder scales by `calc(85% * var(--ar))` so the turned
+   plate stays 85% of the column (272 px at 390). Verified local desktop 1440 (image 4
+   footprint 1122x822 at 189,1533, image 3 upright) and phone 390 (image 4 272x199
+   centred, no overflow).

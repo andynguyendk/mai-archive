@@ -7,7 +7,7 @@ from drive_assets/figma/nodes-20261220.json so the page can lay them out exactly
 
 Run:  python3 scripts/story_layouts.py
 """
-import json, os
+import json, math, os
 from itertools import groupby
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -63,17 +63,32 @@ def image(node, plate=None, fit=None):
     f = node["fills"][0]
     bb = node["absoluteBoundingBox"]
     tr = f.get("imageTransform")
+    # A turned Figma node (the big Khăn plate, 216:5, sits at -90°) reports the axis-
+    # aligned box of the turned shape, while its imageTransform lives in the node's own
+    # space. Turn the box back for the holder and keep the same centre, so the CSS
+    # rotation lands the artwork exactly on the Figma footprint.
+    rot = node.get("rotation") or 0.0
+    fig_deg = round(math.degrees(rot)) if abs(rot) > 0.005 else 0
+    # Figma counts counterclockwise positive; CSS turns clockwise, so the sign flips.
+    css_deg = -fig_deg
+    x, y, w, h = bb["x"] - frame_bb["x"], bb["y"] - frame_bb["y"], bb["width"], bb["height"]
+    if abs(fig_deg) == 90:
+        w, h = h, w
+        x += (bb["width"] - w) / 2
+        y += (bb["height"] - h) / 2
     out = {
         "node": node["id"],
         "src": plate if plate is not None else ("decor" if node["name"] == "decor" else None),
-        "x": round(bb["x"] - frame_bb["x"], 1),
-        "y": round(bb["y"] - frame_bb["y"], 1),
-        "w": round(bb["width"], 1),
-        "h": round(bb["height"], 1),
+        "x": round(x, 1),
+        "y": round(y, 1),
+        "w": round(w, 1),
+        "h": round(h, 1),
         # Figma blends the watercolour scans with the paper (MULTIPLY); one
         # Khăn image carries its own alpha instead (PASS_THROUGH).
         "blend": node.get("blendMode", "PASS_THROUGH"),
     }
+    if css_deg:
+        out["rotate"] = css_deg
     if fit:
         out["fit"] = fit
     # A "natural" fit keeps the crop's source proportions inside the Figma box.
@@ -104,7 +119,7 @@ out["mai-dinh-bua"]["texts"][1]["y"] -= 105.0
 # ---------------- STORIES-Khăn (117:171) ----------------
 doc, frame_bb = frame("117:171")
 img_map = [
-    ("124:195", "1"), ("120:182", "2"), ("120:181", "3"), ("216:5", "4", "natural"),
+    ("124:195", "1"), ("120:182", "2"), ("120:181", "3"), ("216:5", "4"),
     ("120:185", "5"), ("122:190", "6"), ("122:188", "7"), ("122:192", "8"),
     ("122:191", "9"), ("122:189", "10"), ("287:103", "decor"),
 ]
@@ -119,8 +134,8 @@ out["mai-khan-chang"] = {
     "images": [image(find(doc, t[0]), t[1], t[2] if len(t) > 2 else None) for t in img_map],
     "texts": texts,
 }
-# Client round 2: the right-hand bust (image 3, node 120:181) is turned -90 degrees.
-out["mai-khan-chang"]["images"][2]["rotate"] = -90
+# The turn of the big plate (image 4) comes from the node's own Figma rotation above;
+# the right-hand bust (image 3, node 120:181) is not turned in the frame.
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")
