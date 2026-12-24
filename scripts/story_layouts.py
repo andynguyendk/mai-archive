@@ -135,9 +135,17 @@ out["mai-khan-chang"] = {
     "texts": texts,
 }
 # The turn of the big plate (image 4) comes from the node's own Figma rotation above.
-# Client round 2 follow-up: the right-hand bust (image 3, node 120:181) needs a
-# half turn so it reads the right way up on the page.
-out["mai-khan-chang"]["images"][2]["rotate"] = 180
+# Client round 2 follow-up: the big plate (image 4, node 216:5) is an upright portrait
+# in the delivery and only reads right with no turn; the frame's quarter turn lays it
+# on its side. Drop the rotation and fit the portrait artwork inside the landscape
+# footprint the frame gave the turned plate, so the spacing above and below is kept.
+im4 = out["mai-khan-chang"]["images"][3]
+cx, cy = im4["x"] + im4["w"] / 2, im4["y"] + im4["h"] / 2
+nh = im4["w"]  # height of the quarter-turned footprint
+nw = nh * (im4["w"] / im4["h"])
+im4.pop("rotate", None)
+im4.update(x=round(cx - nw / 2, 1), y=round(cy - nh / 2, 1),
+           w=round(nw, 1), h=round(nh, 1))
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")

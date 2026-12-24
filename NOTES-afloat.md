@@ -482,5 +482,11 @@ Two live reports from an iPhone:
 - About: the two Illustration names share an inline-block span (`.credit-names`) so both
   lines start at the same x under the label, instead of a hand-set `margin-left`; the
   contact label is bold like the credit labels in both languages.
-- Khăn chàng: image 3 (`120:181`) carries `rotate: 180` from `story_layouts.py`. Image 4
-  keeps its 90 degree turn.
+- Khăn chàng: the client corrected the earlier report — image 3 (`120:181`) stays
+  upright as delivered, and image 4 (`216:5`) is the one that was lying on its side.
+  The upright portrait reads right with no turn (hand entering from the bottom), so
+  `story_layouts.py` now drops the Figma quarter turn on image 4 and fits its portrait
+  crop (652.4x891.2 in the 1280 frame, same centre) inside the landscape footprint the
+  frame gave the turned plate, keeping the gaps above and below. The phone rule that
+  narrows turned plates to `85% * --ar` now targets only quarter-turned plates
+  (`data-rotate="90"` / `"270"`), so an upright plate takes the full column.
