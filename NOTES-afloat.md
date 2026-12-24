@@ -489,4 +489,7 @@ Two live reports from an iPhone:
   crop (652.4x891.2 in the 1280 frame, same centre) inside the landscape footprint the
   frame gave the turned plate, keeping the gaps above and below. The phone rule that
   narrows turned plates to `85% * --ar` now targets only quarter-turned plates
-  (`data-rotate="90"` / `"270"`), so an upright plate takes the full column.
+  (`data-rotate="90"` / `"270"` / `"-90"`), so an upright plate takes the full column.
+  A further client note turned image 4 a quarter counter-clockwise (`rotate: -90`); the
+  holder box stays the same and the rotation lands the plate landscape (822x601 at 1440)
+  centred on the old footprint.

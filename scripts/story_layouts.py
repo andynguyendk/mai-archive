@@ -146,6 +146,8 @@ nw = nh * (im4["w"] / im4["h"])
 im4.pop("rotate", None)
 im4.update(x=round(cx - nw / 2, 1), y=round(cy - nh / 2, 1),
            w=round(nw, 1), h=round(nh, 1))
+# Client follow-up: turn this plate a quarter counter-clockwise from upright.
+im4["rotate"] = -90
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")
