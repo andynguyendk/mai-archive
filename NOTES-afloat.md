@@ -524,3 +524,11 @@ Two live reports from an iPhone:
   "Chiều chều", "gập gềnh", "Mượu li", "bứt 1 sợi mây"), confirmed with Andy to fix or
   keep. The `<sup>1</sup>` on "đi biển" and the closing note are kept, the intro paragraph
   is unchanged; EN file untouched. Count stays 35 verse blocks, layout still figma.
+- Touch pan while zoomed, v1.0.47: `#stage` had `touch-action: pan-y pinch-zoom`, which
+  blocked horizontal panning and made a two-finger drag a no-op after a pinch zoom
+  (measured with CDP touch events at 390x844: pinch to 1.12x, two-finger drag left the
+  visual viewport at offsetLeft 21 / offsetTop 32; one-finger drag moved only y). Changed
+  to `pan-x pan-y pinch-zoom` (computed as `manipulation`). Re-measured: pinch to 3.92x,
+  two-finger drags move the viewport in all directions (offsetLeft 62 -> 3, offsetTop
+  94 -> 182) and one-finger drags pan both axes; tap still opens the story. The page is
+  exactly viewport height on a phone, so nothing scrolled before or after.

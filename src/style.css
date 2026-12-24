@@ -310,7 +310,7 @@ body {
    long-press affordances (the iOS callout and text selection) must not appear instead. */
 /* Allow pinch zoom on the painting as well as a vertical pan. The hold-to-peek
    gesture is cancelled by the picker if a second finger lands (see pick.js). */
-#stage { -webkit-touch-callout: none; -webkit-user-select: none; touch-action: pan-y pinch-zoom; }
+#stage { -webkit-touch-callout: none; -webkit-user-select: none; touch-action: pan-x pan-y pinch-zoom; }
 
 .obj:hover, .obj:focus-visible, .obj.picked {
   transform: rotate(var(--rot)) scale(1.09);
