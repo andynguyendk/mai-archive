@@ -105,6 +105,32 @@ export function renderScene(stage, scene, { onPick, edit = false } = {}) {
     stage.append(el);
     els.set(o.id, el);
   }
+  // Boxes are percentages, so an edge can land a fraction short of a pixel row and the
+  // last sliver of plate is clipped: bare paper then shows as a one-pixel bright seam
+  // along part of the object's edge (the wardrobe's bottom, the net's right side).
+  // Snap every edge outward to the device-pixel grid, at layout and on every resize,
+  // so a plate always covers the pixel rows its box owns. Overlap that this adds is
+  // between copies of the same frame, so it cannot change the resting picture.
+  if (!edit) {
+    const snap = () => {
+      const W = stage.clientWidth, H = stage.clientHeight;
+      if (!W || !H) return;
+      const dpr = window.devicePixelRatio || 1;
+      const q = (v, upto) => (upto ? Math.ceil(v * dpr) : Math.floor(v * dpr)) / dpr;
+      for (const o of scene.objects) {
+        const el = els.get(o.id);
+        if (!el) continue;
+        const l = q(o.x / 100 * W, false), t = q(o.y / 100 * H, false);
+        const r = q((o.x + o.w) / 100 * W, true), b = q((o.y + o.h) / 100 * H, true);
+        el.style.left = l + "px";
+        el.style.top = t + "px";
+        el.style.width = (r - l) + "px";
+        el.style.height = (b - t) + "px";
+      }
+    };
+    snap();
+    new ResizeObserver(snap).observe(stage);
+  }
   return els;
 }
 
