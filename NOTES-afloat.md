@@ -518,3 +518,9 @@ Two live reports from an iPhone:
   >40 diff 1.69% -> 0.27%; the cua seam is gone and scanning object edges at 1728,
   1440, 1280, 1024, 768 and 390 leaves only the natural right-edge canvas margin and
   the clipped bottom canvas edge. Editor (`edit: true`) keeps percentage boxes.
+- Lời ru text, v1.0.46: the client's revised copy of all 35 verses replaces the old
+  transcription in `content/stories/mai-loi-ru.vi.md`. Line-final commas/full stops and
+  the mid-verse semicolons are gone; spelling follows the client's copy exactly (including
+  "Chiều chều", "gập gềnh", "Mượu li", "bứt 1 sợi mây"), confirmed with Andy to fix or
+  keep. The `<sup>1</sup>` on "đi biển" and the closing note are kept, the intro paragraph
+  is unchanged; EN file untouched. Count stays 35 verse blocks, layout still figma.
