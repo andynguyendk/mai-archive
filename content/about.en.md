@@ -10,12 +10,12 @@ lang: en
 <p><strong>Translation</strong>: Lêna Bùi</p>
 <p><strong>Editing</strong>: Trà Nguyễn</p>
 <p><strong>Editorial assistant</strong>: Ngọc Phụng</p>
-<p><strong>Illustration</strong>: Nguyễn Đức Đạt<br><span class="co-credit">Nguyễn Kim Tố Lan</span></p>
+<p><strong>Illustration</strong>: <span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
 <p><strong>Sound design</strong>: Đào Tùng</p>
 <p><strong>Website &amp; graphic design</strong>: Uyên Minh</p>
 <p><strong>Website development</strong>: Andy</p>
 </div>
-<p class="contact">Contact: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
+<p class="contact"><strong>Contact</strong>: <a href="mailto:afloat.archive@gmail.com">afloat.archive@gmail.com</a></p>
 </div>
 
 <div class="ab-about">

@@ -866,7 +866,7 @@ body.about-page {
 .team-copy .about-credit-list p { margin: 0 0 1.485em; }
 .team-copy .about-credit-list p:last-child { margin-bottom: 0; }
 .team-copy strong { font-weight: 600; color: inherit; }
-.team-copy .co-credit { margin-left: 6.5em; }
+.team-copy .credit-names { display: inline-block; }
 .team-copy .contact {
   margin-top: 2.6em;
   font-size: 0.963em;

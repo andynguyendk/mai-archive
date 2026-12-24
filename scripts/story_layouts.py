@@ -134,8 +134,10 @@ out["mai-khan-chang"] = {
     "images": [image(find(doc, t[0]), t[1], t[2] if len(t) > 2 else None) for t in img_map],
     "texts": texts,
 }
-# The turn of the big plate (image 4) comes from the node's own Figma rotation above;
-# the right-hand bust (image 3, node 120:181) is not turned in the frame.
+# The turn of the big plate (image 4) comes from the node's own Figma rotation above.
+# Client round 2 follow-up: the right-hand bust (image 3, node 120:181) needs a
+# half turn so it reads the right way up on the page.
+out["mai-khan-chang"]["images"][2]["rotate"] = 180
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")
