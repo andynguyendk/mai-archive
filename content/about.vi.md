@@ -10,7 +10,7 @@ lang: vi
 <p><strong>Biên dịch</strong>: Lêna Bùi</p>
 <p><strong>Biên tập</strong>: Trà Nguyễn</p>
 <p><strong>Trợ lý biên tập</strong>: Ngọc Phụng</p>
-<p><strong>Minh hoạ</strong>: <span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
+<p class="credit-pair"><span class="credit-label"><strong>Minh hoạ</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
 <p><strong>Thiết kế Âm thanh</strong>: Đào Tùng</p>
 <p><strong>Thiết kế website &amp; Đồ hoạ</strong>: Uyên Minh</p>
 <p><strong>Phát triển website</strong>: Andy</p>

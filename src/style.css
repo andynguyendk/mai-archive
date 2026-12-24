@@ -868,7 +868,13 @@ body.about-page {
 .team-copy .about-credit-list p { margin: 0 0 1.485em; }
 .team-copy .about-credit-list p:last-child { margin-bottom: 0; }
 .team-copy strong { font-weight: 600; color: inherit; }
-.team-copy .credit-names { display: inline-block; }
+.team-copy .credit-pair {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.28em;
+  align-items: start;
+}
+.team-copy .credit-pair .credit-label { white-space: nowrap; }
 .team-copy .contact {
   margin-top: 2.6em;
   font-size: 0.963em;

@@ -10,7 +10,7 @@ lang: en
 <p><strong>Translation</strong>: Lêna Bùi</p>
 <p><strong>Editing</strong>: Trà Nguyễn</p>
 <p><strong>Editorial assistant</strong>: Ngọc Phụng</p>
-<p><strong>Illustration</strong>: <span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
+<p class="credit-pair"><span class="credit-label"><strong>Illustration</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
 <p><strong>Sound design</strong>: Đào Tùng</p>
 <p><strong>Website &amp; graphic design</strong>: Uyên Minh</p>
 <p><strong>Website development</strong>: Andy</p>

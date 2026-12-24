@@ -501,3 +501,9 @@ Two live reports from an iPhone:
   text/image overlap in either language, and switching language in the open reader
   picks the variant.
 - Build stamp bumped to v1.0.43; follow-up rounds no longer skip the on-page version.
+- About Illustration row, v1.0.44: the inline-block names span had pushed itself onto its
+  own line above the label. The row is now a two-column grid (label `max-content`, names
+  `1fr`, 0.28em gap), so "Minh hoạ:" / "Illustration:" sits on the first name's line and
+  the second name starts at the same x as the first. Checked vi/en at 1440 and 390: label
+  top equals first name top, both names share left 195.9 (desktop) / 98.5 (phone), label
+  left matches every other credit row, row height and gap to the next row unchanged.
