@@ -475,3 +475,12 @@ Two live reports from an iPhone:
    plate stays 85% of the column (272 px at 390). Verified local desktop 1440 (image 4
    footprint 1122x822 at 189,1533, image 3 upright) and phone 390 (image 4 272x199
    centred, no overflow).
+
+
+### Client round 2 follow-up (Dec 2026)
+
+- About: the two Illustration names share an inline-block span (`.credit-names`) so both
+  lines start at the same x under the label, instead of a hand-set `margin-left`; the
+  contact label is bold like the credit labels in both languages.
+- Khăn chàng: image 3 (`120:181`) carries `rotate: 180` from `story_layouts.py`. Image 4
+  keeps its 90 degree turn.
