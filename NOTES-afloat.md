@@ -507,3 +507,14 @@ Two live reports from an iPhone:
   the second name starts at the same x as the first. Checked vi/en at 1440 and 390: label
   top equals first name top, both names share left 195.9 (desktop) / 98.5 (phone), label
   left matches every other credit row, row height and gap to the next row unchanged.
+- Home 1px seams, v1.0.45: the scene's object boxes are percentages, so box edges land
+  on fractions (lucrezia-cua bottom 687.375 at 1728) and the browser clips the plate's
+  last sliver; where no other plate owns those frame pixels, bare paper shows as a
+  bright one-pixel line along part of the object's edge (measured: row 687 read 191 vs
+  the frame's 117). `renderScene` now snaps every box edge outward to the device-pixel
+  grid (floor left/top, ceil right/bottom, at devicePixelRatio) at layout and on stage
+  resize; overlap is between copies of the same frame, so the resting picture can only
+  move closer to the frame. 1728 vs the Figma frame: mean diff 5.07 -> 3.41, pixels
+  >40 diff 1.69% -> 0.27%; the cua seam is gone and scanning object edges at 1728,
+  1440, 1280, 1024, 768 and 390 leaves only the natural right-edge canvas margin and
+  the clipped bottom canvas edge. Editor (`edit: true`) keeps percentage boxes.
