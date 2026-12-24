@@ -7,7 +7,7 @@ from drive_assets/figma/nodes-20261220.json so the page can lay them out exactly
 
 Run:  python3 scripts/story_layouts.py
 """
-import json, math, os
+import copy, json, math, os
 from itertools import groupby
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -148,6 +148,12 @@ im4.update(x=round(cx - nw / 2, 1), y=round(cy - nh / 2, 1),
            w=round(nw, 1), h=round(nh, 1))
 # Client follow-up: turn this plate a quarter counter-clockwise from upright.
 im4["rotate"] = -90
+# English runs longer than Vietnamese: its first paragraph ends at frame y 1805.6, over
+# the plate's top at 1660.4. Give English its own geometry: push the plate down to
+# 1829.6 (24 clear of the paragraph, 33 above the next at 2515), all else unchanged.
+en = copy.deepcopy(out["mai-khan-chang"])
+en["images"][3]["y"] = round(en["images"][3]["y"] + 169.2, 1)
+out["mai-khan-chang"]["variants"] = {"en": en}
 
 # ---------------- STORY-lời ru (280:21) ----------------
 doc, frame_bb = frame("280:21")

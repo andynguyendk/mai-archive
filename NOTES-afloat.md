@@ -493,3 +493,11 @@ Two live reports from an iPhone:
   A further client note turned image 4 a quarter counter-clockwise (`rotate: -90`); the
   holder box stays the same and the rotation lands the plate landscape (822x601 at 1440)
   centred on the old footprint.
+- English overlap: the EN first paragraph is much longer than the Vietnamese one and ran
+  to frame y 1805.6, over the plate's top at 1660.4. `story_layouts.py` now also emits
+  `variants.en` for mai-khan-chang with image 4 pushed down 169.2 (top 1829.6, bottom
+  2482, 24 clear below the paragraph and 33 above the next at 2515); `renderGeom` reads
+  `geom.variants[lang]` when present. Checked vi and en at 390, 768, 1280 and 1440: no
+  text/image overlap in either language, and switching language in the open reader
+  picks the variant.
+- Build stamp bumped to v1.0.43; follow-up rounds no longer skip the on-page version.

@@ -89,6 +89,7 @@ const frameCqw = (v, fw) => `${(v / fw * 100).toFixed(4)}cqw`;
 // boxes. Positions are in frame pixels against the dialog's width, so the
 // 1280-wide frame scales as one piece.
 function renderGeom(geom, id, blocks, lang) {
+  geom = geom.variants?.[lang] ?? geom;
   const page = $("#r-figma");
   page.hidden = false;
   page.replaceChildren();
