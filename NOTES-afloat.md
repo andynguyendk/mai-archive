@@ -539,4 +539,9 @@ Two live reports from an iPhone:
 - Deploy moved to Cloudflare Pages' GitHub integration: the project builds `npm run build`
   from `main` on every push with output `dist` (no local wrangler uploads). The git-connected
   project has the same name `mai-archive` so the Porkbun CNAME for giuadong.com /
-  www.giuadong.com keeps pointing at `mai-archive.pages.dev`.
+  www.giuadong.com keeps pointing at `mai-archive.pages.dev`. Cutover done: the old
+  direct-upload project was deleted (after removing its custom domains), a new
+  `mai-archive` project was created through the API with the GitHub source, the two
+  custom domains were re-attached, and the next push built on Cloudflare's builder
+  (`github:push`, stages queued/initialize/clone_repo/build/deploy all success). Do not
+  run `wrangler pages deploy` against this project any more; pushes to main deploy it.
