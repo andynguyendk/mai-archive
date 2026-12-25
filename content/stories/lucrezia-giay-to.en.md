@@ -5,7 +5,7 @@ author: Lucrezia
 lang: en
 ---
 
-Lucrezia Canzutti Notes, June 2016
+LC Notes, June 2016
 
 As we sit in the front room of his floating home, Dao brings out a plastic folder full of papers - old, new, original or photocopied papers painstakingly collected and laminated to protect them from water. He scatters them on the wooden floor and starts arranging them in chronological order: a Lan Tay (immigration document) from the Sihanouk regime, an acknowledgement of temporary status from 1980, a Cambodian ID card from 1985, voting cards from 1992 and 1998, family and residence books, then again immigration documents and a recent letter from the government informing him that he has been registered as a ‘foreign immigrant’ in Cambodia.
 

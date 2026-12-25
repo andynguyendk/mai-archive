@@ -532,3 +532,7 @@ Two live reports from an iPhone:
   two-finger drags move the viewport in all directions (offsetLeft 62 -> 3, offsetTop
   94 -> 182) and one-finger drags pan both axes; tap still opens the story. The page is
   exactly viewport height on a phone, so nothing scrolled before or after.
+- Giấy tờ attribution, v1.0.48: the opening credit in `lucrezia-giay-to` is now initials
+  only, "LC Notes, June 2016" (en) and "Ghi chép của LC, tháng 6 năm 2016" (vi), replacing
+  "Lucrezia Canzutti Notes" / "Ghi chép của Lucrezia Canzutti". The About page still
+  carries the full name, as it should.
