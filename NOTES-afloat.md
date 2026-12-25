@@ -536,3 +536,7 @@ Two live reports from an iPhone:
   only, "LC Notes, June 2016" (en) and "Ghi chép của LC, tháng 6 năm 2016" (vi), replacing
   "Lucrezia Canzutti Notes" / "Ghi chép của Lucrezia Canzutti". The About page still
   carries the full name, as it should.
+- Deploy moved to Cloudflare Pages' GitHub integration: the project builds `npm run build`
+  from `main` on every push with output `dist` (no local wrangler uploads). The git-connected
+  project has the same name `mai-archive` so the Porkbun CNAME for giuadong.com /
+  www.giuadong.com keeps pointing at `mai-archive.pages.dev`.
