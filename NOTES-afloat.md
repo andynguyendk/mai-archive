@@ -565,3 +565,4 @@ Two live reports from an iPhone:
   story carries a byline now, the +1 block shift in scripts/story_layouts.py and the .fcredit
   block in app.js / style.css are gone and story-layouts.json is back to Figma block indices.
 - Scarf footnote wording, v1.0.53: Khăn chàng EN footnote (line 18) reads "We could not find any official record of this event" (was "could yet find").
+- Traffic beacon, v1.0.54: giuadong.com points at Pages from Porkbun DNS, so Cloudflare has no zone and injects nothing; added a Cloudflare Web Analytics site for the host (site_tag 4c7e3ad326824ae7a720775f2a0d2b11, auto_install false) and put the beacon snippet in src/index.html and src/about/index.html. Account Settings:Write token for site creation is CF_RUM_TOKEN in ~/.hermes/.env; reading the data still uses CF_PAGES_ANALYTICS.
