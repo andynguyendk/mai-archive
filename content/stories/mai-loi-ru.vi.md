@@ -5,8 +5,6 @@ author: Mai
 lang: vi
 ---
 
-<p class="credit">Ghi chép của MN</p>
-
 Mục này ghi lại vài lời ru mà người Việt có lẽ cảm thấy thân thuộc vì đã được nghe từ bà, từ mẹ, từ chị hoặc được học từ nhỏ. Một số đến từ ca dao, tục ngữ của vùng đất Nam Bộ. Một số là cải biên và các sáng tác mang dấu ấn địa phương, đặc biệt thú vị trong cách mà chúng vẽ nét cuộc sống và cái nhìn của người dân bằng âm thanh, tương đồng với cách người dân Việt gọi Tonlé Sap là “Biển Hồ”.
 
 <p class="verse">Biển hồ cực lắm em ơi<br>Bàn đêm xẻ cá, bàn ngày phơi khô</p>

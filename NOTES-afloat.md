@@ -558,3 +558,9 @@ Two live reports from an iPhone:
   it follows a language switch; page number and "By" stay out, the byline now lives at the
   top of each story). The hover name pill `.pickname` moves from z-index 6 to 2000 so no
   lifted object (1000) or chrome (1200) can draw over it.
+- Bylines cut down, v1.0.52: only four stories keep a byline (giấy tờ: "LC Notes, Summer 2016" /
+  "Ghi chép của LC, mùa hè năm 2016"; nón lá: "MN Notes, Summer 2024" / "Ghi chép của MN, mùa hè năm 2024";
+  nắp xoong: "MN Notes, Summer 2018" / "Ghi chép của MN, mùa hè năm 2018"; mờ neo: "MN Notes, no date" /
+  "Ghi chép của MN"). The other sixteen stories lost their [p class="credit"]. Since no Figma
+  story carries a byline now, the +1 block shift in scripts/story_layouts.py and the .fcredit
+  block in app.js / style.css are gone and story-layouts.json is back to Figma block indices.

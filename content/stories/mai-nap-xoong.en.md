@@ -5,7 +5,7 @@ author: Mai
 lang: en
 ---
 
-<p class="credit">MN Notes, 2018</p>
+<p class="credit">MN Notes, Summer 2018</p>
 
 One summer afternoon, by a large lake in Tay Ninh, Vietnam, I found myself sitting, dazed and uneasy, on a stilt house belonging to Út Lan—a structure perched precariously high, perhaps more than three meters off the ground. The supporting posts beneath the floor looked so slender that, as someone with a fear of heights, I felt anything but secure.
 

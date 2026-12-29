@@ -5,8 +5,6 @@ author: Mai
 lang: en
 ---
 
-<p class="credit">MN Notes</p>
-
 Back when we were children, whenever our mother returned home late from work, she would scramble to prepare a quick meal so we could make it to school on time.
 
 Her fried eggs were simple—just eggs and coarse salt—lacking the elaborate additions I would encounter later in life, such as scallions, tomatoes, mushrooms, meat, or other ingredients. Occasionally, I would wince when my teeth crunched down on a large, undissolved grain of salt. That sharp, stinging saltiness used to frustrate me. Little did I know that, many years later, I would come to learn of a very different meaning to salt.

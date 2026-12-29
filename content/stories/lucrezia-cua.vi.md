@@ -5,8 +5,6 @@ author: Lucrezia
 lang: vi
 ---
 
-<p class="credit">Ghi chép của LC</p>
-
 Năm 2018, chính quyền Campuchia phát động một chiến dịch toàn quốc nhằm cưỡng chế di dời các cộng đồng sống nổi, mà đại đa số là người gốc Việt. Chiến dịch được đẩy mạnh trong thời gian chuẩn bị cho Đại hội Thể thao Đông Nam Á năm 2023, với danh nghĩa bảo vệ môi trường và “làm đẹp” các đô thị và đường thủy của Campuchia.
 
 Tại một số cộng đồng, lực lượng chức năng Campuchia đã sử dụng bạo lực trong quá trình cưỡng chế di dời.

@@ -5,8 +5,6 @@ author: Mai
 lang: en
 ---
 
-<p class="credit">MN Notes</p>
-
 Around the sixth or seventh lunar month, when the waters of Tonle Sap begin to rise, fish swim into the thickets to spawn. In places like Mo Ghiệp and Bưng Xờ Tút the landscape is thick with forests, tangled undergrowth, and a network of canals. In the past, Vietnamese people used to spend their days in elevated, leaf-covered shelters called tum.
 
 Venturing into the forest, they carried a wooden fish carved from cà chắc (Shorea obtusa) or cứt mọt (Zollingeria dongnaiensis) timber as a decoy to lure the cá bông fish – or giant snakehead. They built their tum on large trees with sturdy branches and thick foliage, making sure that their shadow would not reflect on the water and betray their presence. They then tied the wooden decoy to a fishing line and lowered it into the water as bait. From their shelter, these hunters would wait, armed with a five-pronged spear. Some mimicked bird sounds, as cá bông are known to be drawn to birds - especially egrets. They follow their calls because smaller fish feed on their droppings.

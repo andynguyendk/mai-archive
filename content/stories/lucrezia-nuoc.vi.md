@@ -5,8 +5,6 @@ author: Lucrezia
 lang: vi
 ---
 
-<p class="credit">Ghi chép của LC</p>
-
 Các cộng đồng người Việt đã sống cùng-trên<sup>1</sup> mặt nước qua nhiều thế hệ. Những ghi chép từ cuối thế kỷ XIX mô tả các khu dân cư người Việt “quần tụ thành cả những làng trên sông […] hình thành những cộng đồng dân cư lớn”. Từ lâu, nước đã định hình nhịp sống và sự dịch chuyển của các cộng đồng sống nổi, những người nương theo dòng nước và luồng di cư theo mùa của cá mà tổ chức đời sống của mình.
 
 Những nhịp sống ấy bị xáo trộn đáng kể khi chính quyền Campuchia bắt đầu cưỡng chế di dời tất cả các cộng đồng sống nổi lên bờ.

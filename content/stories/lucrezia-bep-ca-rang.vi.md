@@ -5,8 +5,6 @@ author: Lucrezia
 lang: vi
 ---
 
-<p class="credit">Ghi chép của LC</p>
-
 Cuộc xung đột dọc biên giới giữa Thái Lan và Campuchia đã khơi dậy những ký ức về thời kỳ Khmer Đỏ cùng tất cả những đau thương mà giai đoạn ấy để lại. Khi dòng người tị nạn từ các vùng biên giới di chuyển vào sâu trong đất liền, những người Việt trong làng chứng kiến từng đoàn xe tải chở đầy những con người tuyệt vọng, không biết đến bao giờ mới được trở về quê hương. Những người Việt như trông thấy chính bản thân họ của năm mươi năm về trước.
 
 Họ giúp đỡ những người tị nạn trong khả năng của mình, bằng cách quyên góp lương thực hoặc những khoản tiền nhỏ. Nhưng đồng thời, họ cũng chuẩn bị cho khả năng chiến tranh xảy ra.

@@ -5,8 +5,6 @@ author: Lucrezia
 lang: en
 ---
 
-<p class="credit">LC Notes</p>
-
 In 2018, the Cambodian government launched a nationwide campaign to forcibly relocate floating communities, the vast majority of which are ethnic Vietnamese. The campaign, which gained significant momentum in the lead-up to the 2023 Southeast Asian Games, was justified in the name of environmental protection and the ‘beautification’ of Cambodian cities and waterways.
 
 In some communities, evictions were carried out violently by Cambodian authorities.

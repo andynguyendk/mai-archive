@@ -5,8 +5,6 @@ author: Mai
 lang: vi
 ---
 
-<p class="credit">Ghi chép của MN</p>
-
 Từ tháng 6 âm lịch, nước ở Biển Hồ bắt đầu dâng lên, đó là mùa cá bơi vào lùm đẻ trứng.
 
 Mo Ghiệp, Bưng Xờ Tút là xứ xở của rừng, với những lùm bụi, kênh rạch, ở đó không có sông lớn, là xứ của những người ngồi tum một thời.

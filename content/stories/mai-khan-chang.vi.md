@@ -5,8 +5,6 @@ author: Mai
 lang: vi
 ---
 
-<p class="credit">Ghi chép của MN</p>
-
 Người Miên gọi khăn này là Cà Ma, còn người Việt thì gọi là Khăn Chàng. Khăn có nhiều màu khác nhau, được đàn ông và đàn bà cột đầu che nắng theo những cách khác nhau. Đàn bà bầu đẻ thì dùng để quấn quanh đầu, cổ và tai mình để tránh gió những tháng đầu, khi con lớn hơn, họ dùng khăn địu con trên ngực, cho con áp gần vú mẹ.
 
 Bà Năm Hải đã chỉ cho tôi công thức nấu cơm bằng cái khăn này. Bà được nghe lại từ bà cố nội, người đã chạy từ Việt Nam đến Campuchia trong nạn giặc Láng Cháy vào gần cuối thế kỉ 19 (*).
