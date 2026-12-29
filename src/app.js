@@ -229,6 +229,7 @@ function open(id, push = true) {
   if (!hit) return;
   const { s, used, plates, accent, layout, font, geom, blocks, plateRotate } = hit;
   current = id;
+  $("#r-title").textContent = s.title;
   // The notice is phrased for the reader: their language is the one missing.
   $("#r-note").textContent = used === lang ? "" : NOTICE[lang];
   $("#r-note").hidden = used === lang;

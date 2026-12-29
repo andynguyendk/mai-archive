@@ -553,3 +553,8 @@ Two live reports from an iPhone:
   the byline as the first line of body text; the three Figma layouts get it as `.fcredit`
   above the first text box (block 0), so the frame block indices in story_layouts.py shift
   by one and the frame text boxes keep their Figma positions.
+- Story header title + top layer, v1.0.51: the story popup puts the object name back in its
+  sticky top bar (`.dlg-head` -> `.dlg-titles` h2#r-title, set in `open()` from `s.title`, so
+  it follows a language switch; page number and "By" stay out, the byline now lives at the
+  top of each story). The hover name pill `.pickname` moves from z-index 6 to 2000 so no
+  lifted object (1000) or chrome (1200) can draw over it.

@@ -374,7 +374,7 @@ dialog.story .dlg-head {
   padding: 14px 28px 16px;
   background: linear-gradient(rgba(251, 248, 241, 0.94) 62%, rgba(251, 248, 241, 0));
 }
-.dlg-titles { min-width: 0; display: flex; align-items: baseline; gap: 0.9em; flex-wrap: wrap; }
+.dlg-titles { min-width: 0; flex: 1 1 auto; display: flex; align-items: baseline; gap: 0.9em; flex-wrap: wrap; }
 dialog.story .dlg-head .id {
   font: 600 0.66rem/1 var(--f-ui);
   letter-spacing: 0.2em;
@@ -798,7 +798,7 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
   transform: translateX(-50%) translateY(4px);
   width: max-content;
   max-width: 70vw;
-  z-index: 6;
+  z-index: 2000;   /* above the lifted object (1000) and the chrome (1200) */
   margin: 0;
   pointer-events: none;
   font: 500 0.78rem/1 var(--f-ui);
