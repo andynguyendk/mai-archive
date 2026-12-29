@@ -5,7 +5,7 @@ author: Mai
 lang: en
 ---
 
-Mai Notes, Summer 2024
+<p class="credit">MN Notes, Summer 2024</p>
 
 While sitting together in the National Archives of Cambodia, Lu showed me some striking black-and-white photographs of the Mekong waterways, taken around the 1960s. In a few of the images, one could catch glimpses of people wearing conical hats. Lu asked me, “Do you think those are Vietnamese people?”
 

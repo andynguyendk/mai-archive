@@ -5,7 +5,7 @@ author: Mai
 lang: vi
 ---
 
-Ghi chép của Mai, năm 2018
+<p class="credit">Ghi chép của MN, năm 2018</p>
 
 Một buổi chiều hè, ven một cái hồ lớn tại Tây Ninh, Việt Nam, lúc đó tôi đang ngồi ngáo ngơ trên một cái nhà sàn cao lênh khênh (có lẽ là khoảng hơn 3m) của Út Lan. Những cái cột chống đỡ bên dưới sàn trông khá nhỏ khiến một đứa sợ độ cao như tôi không thấy vững tâm một chút nào.
 

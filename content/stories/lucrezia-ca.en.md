@@ -5,6 +5,8 @@ author: Lucrezia
 lang: en
 ---
 
+<p class="credit">LC Notes</p>
+
 When Vietnamese communities first moved to Cambodia, fish in the Tonle Sap and Mekong waters were incredibly abundant. Twice a year, the Tonle Sap River reverses its course as the Mekong swells during the rainy season - pushing water, fish and nutrients back into the lake. This seasonal ‘flood pulse’ causes the lake to expand up to six times its dry-season size, flooding the surrounding forests and creating vital spawning and feeding grounds for fish. This unique phenomenon makes the Tonle Sap one of the most productive fisheries in the world, and was one of the reasons many Vietnamese returned to Cambodia after the Khmer Rouge. The abundance of Cambodia’s waters allowed them to feed their families and earn much more than they ever could in Vietnam, where people struggled to make a living in the ruins of the American war.
 
 In recent years, however, fish stocks have declined dramatically. Some species have become very rare or have disappeared altogether – especially megafishes such as the giant barb, the giant Mekong catfish, or the giant snakehead.

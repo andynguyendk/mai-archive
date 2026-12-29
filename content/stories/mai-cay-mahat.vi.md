@@ -5,6 +5,8 @@ author: Mai
 lang: vi
 ---
 
+<p class="credit">Ghi chép của MN</p>
+
 Từng có một xứ sở tên là Ma Hát, nơi hồn ma của các thai phụ còn lảng vảng và hát ru con. Những người làm nghề giăng lưới, giăng câu đến ngày nay còn lưu truyền nhiều câu chuyện đáng sợ về vùng đất này.
 
 Ma Hát trong quá khứ xa xưa có nhiều cây rừng khổng lồ to bằng hai đến ba người ôm. Mùa nước lên, xác người chết được đóng vào hàng và gác lên cây, chờ đến khi nước giựt, bày bờ thì hạ xuống chôn hoặc đốt.

@@ -5,7 +5,7 @@ author: Mai
 lang: vi
 ---
 
-Ghi chép của Mai
+<p class="credit">Ghi chép của MN</p>
 
 Những ngày chúng tôi còn nhỏ, mỗi khi tan làm về trễ, mẹ thường cuống quýt nấu cho chúng tôi ăn vội để còn kịp đến trường.
 

@@ -204,5 +204,25 @@ out["mai-loi-ru"] = {
     },
 }
 
+# Every story now opens with the author credit line (a <p> before the first
+# paragraph), so each story has one extra leading block, every frozen Figma block
+# index moves up by one. Block 0 (the credit) is drawn above the first text box by app.js.
+def _shift(blocks, n=1):
+    if isinstance(blocks, dict):
+        return {k: _shift(v, n) for k, v in blocks.items()}
+    return [i + n for i in blocks]
+
+def _shift_geom(g):
+    for t in g.get("texts", []):
+        t["blocks"] = _shift(t["blocks"])
+    if "flow" in g:
+        g["flow"]["blocks"] = _shift(g["flow"]["blocks"])
+        g["flow"]["thenBlocks"] = _shift(g["flow"]["thenBlocks"])
+
+for g in out.values():
+    _shift_geom(g)
+    for v in (g.get("variants") or {}).values():
+        _shift_geom(v)
+
 json.dump(out, open(OUT, "w"), ensure_ascii=False, indent=1)
 print("wrote", OUT, "stories:", list(out))

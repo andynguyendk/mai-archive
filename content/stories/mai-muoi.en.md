@@ -5,7 +5,7 @@ author: Mai
 lang: en
 ---
 
-Mai Notes
+<p class="credit">MN Notes</p>
 
 Back when we were children, whenever our mother returned home late from work, she would scramble to prepare a quick meal so we could make it to school on time.
 

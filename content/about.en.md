@@ -5,12 +5,12 @@ lang: en
 
 <div class="ab-team">
 <h1>THE TEAM</h1>
-<p class="team-credit"><strong>Co-research &amp; Curatorship:</strong><br><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
+<p class="team-credit"><strong>Co-founders:</strong><br><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
 <div class="about-credit-list">
 <p><strong>Translation</strong>: Lêna Bùi</p>
 <p><strong>Editing</strong>: Trà Nguyễn</p>
 <p><strong>Editorial assistant</strong>: Ngọc Phụng</p>
-<p class="credit-pair"><span class="credit-label"><strong>Illustration</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
+<p class="credit-pair"><span class="credit-label"><strong>Graphic storytellers</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
 <p><strong>Sound design</strong>: Đào Tùng</p>
 <p><strong>Website &amp; graphic design</strong>: Uyên Minh</p>
 <p><strong>Website development</strong>: Andy</p>

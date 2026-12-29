@@ -96,6 +96,19 @@ function renderGeom(geom, id, blocks, lang) {
   page.style.height = "";
   const fw = geom.frameW;
   const items = [];
+  // Block 0 is the author credit (LC Notes / MN Notes). The Figma frames have no box
+  // for it, so it sits just above the first text box, in that box's column and type.
+  const firstText = [...geom.texts].sort((a, b) => a.y - b.y)[0];
+  if (blocks[0] && firstText) {
+    const fam = firstText.font === "Bellota Text"
+      ? '"Bellota Text", "Palatino Linotype", Palatino, Georgia, serif'
+      : `"${firstText.font}", Georgia, serif`;
+    const cr = document.createElement("div");
+    cr.className = "fcredit";
+    cr.style.cssText = `left:${frameCqw(firstText.x, fw)};top:${frameCqw(firstText.y - 7, fw)};width:${frameCqw(firstText.w, fw)};font-family:${fam};font-weight:${firstText.weight ?? 400};font-size:${frameCqw(firstText.fs * 0.68, fw)};line-height:1.25;color:${firstText.color};`;
+    cr.innerHTML = blocks[0];
+    items.push({ y: firstText.y - 7, el: cr });
+  }
   for (const im of geom.images) {
     const holder = document.createElement("div");
     holder.className = "fimg" + (im.src === "decor" ? " fimg--decor" : "");

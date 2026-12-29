@@ -5,6 +5,8 @@ author: Lucrezia
 lang: vi
 ---
 
+<p class="credit">Ghi chép của LC</p>
+
 Khi những cộng đồng người Việt đầu tiên đến Campuchia sinh sống, nguồn cá ở Biển Hồ và sông Mekong vô cùng dồi dào. Dòng chảy của sông Tonlé Sap đổi chiều hai lần mỗi năm. Vào mùa mưa, khi nước sông Mekong dâng cao, dòng nước đổ ngược cá và dưỡng chất vào Biển Hồ. Nhịp lũ theo mùa này khiến diện tích mặt hồ mở rộng gấp sáu lần so với mùa khô, làm ngập những cánh rừng xung quanh, tạo nên môi trường sinh sản và kiếm ăn thiết yếu cho các loài cá. Hiện tượng độc đáo này khiến Biển Hồ trở thành một trong những ngư trường có sản lượng cao nhất thế giới, và cũng là một trong những lý do nhiều người Việt trở lại Campuchia sau thời Khmer Đỏ. Nguồn thủy sản dồi dào của Campuchia giúp họ nuôi sống gia đình và có thu nhập cao hơn nhiều so với những gì họ có thể kiếm được ở Việt Nam, nơi người dân còn chật vật mưu sinh giữa những đổ nát sau cuộc chiến tranh chống Mỹ.
 
 Tuy nhiên, trong những năm gần đây, nguồn cá đã suy giảm nghiêm trọng. Một số loài trở nên rất hiếm hoặc đã biến mất hoàn toàn, đặc biệt là các loài cá có kích thước lớn như cá hô, cá tra dầu hay cá lóc bông.

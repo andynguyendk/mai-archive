@@ -5,7 +5,7 @@ author: Mai
 lang: en
 ---
 
-Mai Notes
+<p class="credit">MN Notes</p>
 
 As the waters of the Tonle Sap rise, the floating houses begin their slow retreat toward the shore, moving in sync with the rising tide. Smaller boats lead the way, followed by larger houses and shops. It’s like a race: no one wants to be left behind. The further one remains from the shore, the rougher the waves, and the greater the risk of damage. Depending on the water depth and the size of the dwelling, the residents manoeuvre their homes by hand or motorized boats. When the water becomes too shallow, they drop an anchor, waiting for the water to rise again before resuming their journey. Navigating past grasslands, thickets of Mimosa pigra, and trees large and small, they finally reach their designated spots. This entire process of retreating toward the shore typically lasts two to three months, dictated by the rhythms of the Mekong.
 

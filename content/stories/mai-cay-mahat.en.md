@@ -5,6 +5,8 @@ author: Mai
 lang: en
 ---
 
+<p class="credit">MN Notes</p>
+
 There once existed a place called Ma Hát (singing ghosts), where the spirits of women who died while pregnant were said to linger, singing lullabies to their unborn children. To this day, people recount chilling tales about this land. Ma Hát was covered in massive forest trees - so large that it would take two or three people to encircle their trunks. During the flood season, the bodies of the deceased were placed inside makeshift wooden caskets, which were hoisted up and secured onto the branches of these trees.
 
 > "They were positioned horizontally, just as they would be if they were on the ground. The casket would rest across the tree branches; they would tie both ends securely to ensure they stayed put on the sturdy limbs. By keeping them suspended, they prevented the caskets from being submerged in the floodwaters. Once the floodwaters receded and the riverbanks were exposed with the dry season, the caskets would be lowered to the ground for burial or cremation. Most were buried right there, as people were too poor to transport them elsewhere."

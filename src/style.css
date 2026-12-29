@@ -575,6 +575,8 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
 .fimg { position: absolute; overflow: hidden; }
 .fimg img { display: block; }
 .ftext { position: absolute; }
+.fcredit { position: absolute; transform: translateY(-100%); }
+.fcredit p { margin: 0; padding: 0; border: 0; }
 .ftext p, .ftext blockquote { margin: 0; padding: 0; border: 0; }
 .ftext blockquote { font-style: italic; }
 .ftext .notes { margin: 0; padding: 0; border: 0; }
@@ -626,6 +628,7 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
   }
   dialog.story[data-mode="geom"] .fimg,
   dialog.story[data-mode="geom"] .ftext,
+  dialog.story[data-mode="geom"] .fcredit,
   dialog.story[data-mode="geom"] .fflow {
     position: static !important;
     left: auto !important;
@@ -653,6 +656,12 @@ dialog.story[data-mode="geom"] .st-end { display: none !important; }
     width: 44% !important;
     max-width: 190px;
     margin: 10px 0 10px 4%;
+  }
+  dialog.story[data-mode="geom"] .fcredit {
+    transform: none !important;
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+    margin: 0 0 0.4rem;
   }
   dialog.story[data-mode="geom"] .ftext {
     font-size: 1.05rem !important;

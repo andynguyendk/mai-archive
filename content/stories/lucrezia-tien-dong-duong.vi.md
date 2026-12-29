@@ -5,6 +5,8 @@ author: Lucrezia
 lang: vi
 ---
 
+<p class="credit">Ghi chép của LC</p>
+
 Vào cuối thế kỷ XIX, người Pháp đã phát hành một loại tiền tệ mới, dự định lưu hành trên toàn bộ các xứ thuộc địa Đông Dương. Tờ tiền mệnh giá 100 đồng (piastre) khắc họa hình ảnh ba người phụ nữ trong trang phục truyền thống của Lào, Campuchia và Việt Nam. Thỉnh thoảng, chúng tôi bắt gặp những tờ tiền cũ này trong nhà của những người Việt ở đây. Chúng được cất giữ cẩn thận trong các tập hồ sơ hoặc trưng bày trong tủ kính. Chúng đã được truyền lại qua nhiều thế hệ, sống sót qua những bạo loạn, các cuộc di dời và cả thời kỳ bãi bỏ tiền tệ dưới chế độ Khmer Đỏ.
 
 Những ký ức về thời kỳ Pháp thuộc hiếm khi được nhắc đến trong các cộng đồng mà chúng tôi ghé thăm. Tuy nhiên, có một câu chuyện thuộc thời kỳ này xảy ra tại núi Kaep, tỉnh Kampong Chhnang mà chúng tôi từng được nghe kể như sau:

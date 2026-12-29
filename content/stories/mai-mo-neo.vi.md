@@ -5,7 +5,7 @@ author: Mai
 lang: vi
 ---
 
-Ghi chép của Mai
+<p class="credit">Ghi chép của MN</p>
 
 <em>Lui dô - lui ra</em>
 

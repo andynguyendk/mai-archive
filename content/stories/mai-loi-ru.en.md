@@ -5,6 +5,8 @@ author: Mai
 lang: en
 ---
 
+<p class="credit">MN Notes</p>
+
 This section brings together a few lullabies that may feel familiar to Vietnamese readers, having heard them from their grandmothers, mothers or older sisters, or having learnt them as children. Some draw on folk tales and proverbs from southern Vietnam. Others are adaptations and compositions with a distinctly local character, particularly interesting in the way they paint, through sound, a picture of people’s lives and their ways of seeing the world: immediate, descriptive, and relational, much like the way Vietnamese people refer to Tonle Sap as “a lake as big as the sea” (Biển Hồ).
 
 <p class="verse">Life on Great Lake is hard, my dear<br>By night, we fillet the catch; by day, we lay them out to dry.</p>

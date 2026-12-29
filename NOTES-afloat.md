@@ -545,3 +545,11 @@ Two live reports from an iPhone:
   custom domains were re-attached, and the next push built on Cloudflare's builder
   (`github:push`, stages queued/initialize/clone_repo/build/deploy all success). Do not
   run `wrangler pages deploy` against this project any more; pushes to main deploy it.
+- About + bylines, v1.0.50: About team credit reads Co-founders / Đồng sáng lập and the
+  illustration credit reads Graphic storytellers / Kể chuyện bằng hình ảnh. Every story now
+  opens with a `<p class="credit">` byline: LC Notes (Ghi chép của LC) for Lucrezia's pieces,
+  MN Notes (Ghi chép của MN) for Mai's, both languages; the older "Mai Notes"/"Ghi chép của
+  Mai" lines were normalised to MN, and giấy tờ keeps its June 2016 date. Rule layouts show
+  the byline as the first line of body text; the three Figma layouts get it as `.fcredit`
+  above the first text box (block 0), so the frame block indices in story_layouts.py shift
+  by one and the frame text boxes keep their Figma positions.

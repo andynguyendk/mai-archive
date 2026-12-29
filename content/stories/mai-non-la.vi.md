@@ -5,7 +5,7 @@ author: Mai
 lang: vi
 ---
 
-Ghi chép của Mai, mùa hè năm 2024
+<p class="credit">Ghi chép của MN, mùa hè năm 2024</p>
 
 Trong một buổi chiều, khi ngồi cùng nhau trong National Archive of Cambodia, Lu đã chỉ cho tôi những hình ảnh đen trắng rất đẹp về sông nước Mekong. Chúng được chụp vào khoảng những năm 1960. Trong một số bức ảnh, thấp thoáng những người đội nón lá. Lu hỏi tôi: “Bạn có nghĩ đó là người Việt Nam không?”
 

@@ -5,12 +5,12 @@ lang: vi
 
 <div class="ab-team">
 <h1>ĐỘI NGŨ</h1>
-<p class="team-credit"><strong>Đồng nghiên cứu &amp; Giám tuyển:</strong><br><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
+<p class="team-credit"><strong>Đồng sáng lập:</strong><br><br><button type="button" class="bio-link" data-bio="0">Lucrezia Canzutti</button><br><br><button type="button" class="bio-link" data-bio="1">Nguyễn Thị Thanh Mai</button></p>
 <div class="about-credit-list">
 <p><strong>Biên dịch</strong>: Lêna Bùi</p>
 <p><strong>Biên tập</strong>: Trà Nguyễn</p>
 <p><strong>Trợ lý biên tập</strong>: Ngọc Phụng</p>
-<p class="credit-pair"><span class="credit-label"><strong>Minh hoạ</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
+<p class="credit-pair"><span class="credit-label"><strong>Kể chuyện bằng hình ảnh</strong>:</span><span class="credit-names">Nguyễn Đức Đạt<br>Nguyễn Kim Tố Lan</span></p>
 <p><strong>Thiết kế Âm thanh</strong>: Đào Tùng</p>
 <p><strong>Thiết kế website &amp; Đồ hoạ</strong>: Uyên Minh</p>
 <p><strong>Phát triển website</strong>: Andy</p>

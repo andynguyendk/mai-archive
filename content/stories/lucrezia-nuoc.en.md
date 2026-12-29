@@ -5,6 +5,8 @@ author: Lucrezia
 lang: en
 ---
 
+<p class="credit">LC Notes</p>
+
 Vietnamese communities have lived “with-on”<sup>1</sup> the water for generations. Accounts from the late nineteenth century describe Vietnamese settlements that “populate[d] entire villages on the rivers […] forming important colonies.” Water has long shaped the rhythms and movements of floating communities, who have oriented their lives to seasonal water flows and fish migrations.
 
 These rhythms were significantly disrupted when the Cambodian government began forcibly relocating all floating communities onto land.

@@ -5,7 +5,7 @@ author: Lucrezia
 lang: vi
 ---
 
-Ghi chép của LC, tháng 6 năm 2016
+<p class="credit">Ghi chép của LC, tháng 6 năm 2016</p>
 
 Khi chúng tôi ngồi ở gian trước trong căn nhà nổi của ông Đào, ông mang ra một tập hồ sơ bằng nhựa đựng đầy giấy tờ – cả cũ lẫn mới, bản gốc lẫn bản sao, được ông cẩn thận thu thập và ép nhựa để chống nước. Ông trải chúng ra sàn gỗ rồi bắt đầu sắp xếp theo trình tự thời gian: một tờ “Lăn Tay” (giấy tờ nhập cư) từ thời chính quyền Sihanouk, một giấy xác nhận tình trạng tạm trú từ năm 1980, một thẻ căn cước Campuchia từ năm 1985, thẻ cử tri  từ 1992 - 1998, sổ gia đình và sổ cư trú, rồi lại đến các giấy tờ nhập cư khác và một lá thư gần đây từ chính phủ thông báo rằng ông đã được đăng ký là “người nhập cư nước ngoài” tại Campuchia.
 

@@ -5,6 +5,8 @@ author: Mai
 lang: en
 ---
 
+<p class="credit">MN Notes</p>
+
 The Vietnamese name for the Cambodian traditional scarf Krama is khăn chàng. The scarf plays a central role in Cambodian culture, but it also holds a deep significance for the Vietnamese minority in the Kingdom. Like their Khmer neighbours, the Vietnamese wear it on their head to block the sun; women wrap it around their head, neck and ears to protect them from the wind in the first months of pregnancy. And when babies are older, they use it to carry them on their chest, keeping them close to their mothers’ breast. The Vietnamese also use the krama to cook rice: Mrs. Năm Hải shared a recipe that had been passed down to her by her great-grandmother, who had fled from Vietnam to Cambodia during the so-called Láng Cháy unrest at the end of the 19th century (*).
 
 The traditional Khmer krama thus features in the daily lives of the Vietnamese minority.
