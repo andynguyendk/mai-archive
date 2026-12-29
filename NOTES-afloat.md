@@ -564,3 +564,4 @@ Two live reports from an iPhone:
   "Ghi chép của MN"). The other sixteen stories lost their [p class="credit"]. Since no Figma
   story carries a byline now, the +1 block shift in scripts/story_layouts.py and the .fcredit
   block in app.js / style.css are gone and story-layouts.json is back to Figma block indices.
+- Scarf footnote wording, v1.0.53: Khăn chàng EN footnote (line 18) reads "We could not find any official record of this event" (was "could yet find").

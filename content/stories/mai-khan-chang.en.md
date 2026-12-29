@@ -15,5 +15,5 @@ In 1975, the Khmer Rouge started to expel Vietnamese people to Vietnam. A man re
 
 <div class="notes">
 <span class="notes-head">Notes</span>
-<p>(*) We could yet find any official record of this event. According to villagers, it refers to a violent incident that broke out near the border and caused many Vietnamese civilians to flee to Cambodia.</p>
+<p>(*) We could not find any official record of this event. According to villagers, it refers to a violent incident that broke out near the border and caused many Vietnamese civilians to flee to Cambodia.</p>
 </div>
